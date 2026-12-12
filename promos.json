@@ -1358,5 +1358,164 @@
   ],
   "condicoes": "Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "hoteis": []
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-ISL-0223",
+  "titulo": "Islândia: Grande Aventura",
+  "imagem": "img/islandia-grande-aventura.jpg",
+  "alt": "Islândia, grande aventura na terra dos vulcões e glaciares, 23 fevereiro 2027, desde 3165€",
+  "etiqueta": "Saída exclusiva 23 fev 2027 • Acompanhante",
+  "preco_desde": 3165,
+  "resumo": "Grande aventura na terra dos vulcões e glaciares: auroras boreais, Jökulsárlón, Snæfellsnes, costa sul, Círculo Dourado, Lava Show e Blue Lagoon. Saída de Lisboa a 23 de fevereiro de 2027 com acompanhante durante toda a viagem.",
+  "detalhes_html": "<p><b>Partida exclusiva a 23 de fevereiro de 2027</b>, de Lisboa, com voos Icelandair. 6 dias / 5 noites com 6 refeições e delegado acompanhante durante toda a viagem.</p><p><b>Destaques</b>: auroras boreais (sempre que o tempo o permita) • Lagoa Glaciar Jökulsárlón e Praia dos Diamantes • Península de Snæfellsnes e a montanha Kirkjufell • Costa Sul: cascatas Seljalandsfoss e Skógafoss, praia negra de Reynisfjara • Círculo Dourado: Þingvellir (UNESCO), Geysir e Gullfoss • Lava Show, lava real em total segurança • Blue Lagoon com entrada e Pacote Conforto incluídos.</p>",
+  "tipos": [
+   "Neve",
+   "Grupos"
+  ],
+  "paises": [
+   "Islândia"
+  ],
+  "termina": "2027-02-23",
+  "partidas": [
+   "2027-02-23"
+  ],
+  "guias": [
+   "islandia"
+  ],
+  "noites": "5 noites",
+  "regime": "6 refeições",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, taxas de aeroporto incluídas",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer"
+  ],
+  "inclui": [
+   "Voos Icelandair a partir de Lisboa",
+   "5 noites de alojamento",
+   "6 refeições",
+   "Delegado acompanhante durante toda a viagem",
+   "Entrada na Blue Lagoon com Pacote Conforto",
+   "Lava Show",
+   "Taxas de aeroporto"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-QUE-0322",
+  "titulo": "Quénia e Mombaça",
+  "imagem": "img/quenia-e-mombaca.jpg",
+  "alt": "Quénia e Mombaça, safari e praia, 22 março 2027, desde 3805€",
+  "etiqueta": "Saída exclusiva 22 mar 2027 • Acompanhante",
+  "preco_desde": 3805,
+  "resumo": "Do coração da savana ao encanto do Índico: safari no Masai Mara, Lago Naivasha e Amboseli, comboio Madaraka Express e 5 noites de praia em Mombaça com tudo incluído. Saída a 22 de março de 2027 com acompanhante.",
+  "detalhes_html": "<p><b>Partida exclusiva a 22 de março de 2027</b>, do Porto e de Lisboa, com voos Turkish Airlines. 11 dias / 10 noites com 8 refeições no safari e tudo incluído em Mombaça. Delegado acompanhante durante toda a viagem.</p><p><b>Destaques</b>: Masai Mara em busca dos Big Five • passeio de barco no Lago Naivasha, entre hipopótamos e aves • Parque Nacional de Amboseli, com manadas de elefantes e o Kilimanjaro ao fundo • viagem panorâmica no comboio Madaraka Express até à costa • 5 noites em tudo incluído nas praias de Mombaça.</p>",
+  "tipos": [
+   "Praia",
+   "Grupos"
+  ],
+  "paises": [
+   "Quénia"
+  ],
+  "termina": "2027-03-22",
+  "partidas": [
+   "2027-03-22"
+  ],
+  "guias": [
+   "quenia"
+  ],
+  "noites": "10 noites",
+  "regime": "8 refeições no safari + tudo incluído em Mombaça",
+  "partida": "Porto ou Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, taxas de aeroporto incluídas",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer"
+  ],
+  "inclui": [
+   "Voos Turkish Airlines a partir do Porto ou Lisboa",
+   "Safaris em 4x4 no Masai Mara e em Amboseli",
+   "Passeio de barco no Lago Naivasha",
+   "Comboio Madaraka Express",
+   "5 noites em Mombaça em tudo incluído",
+   "8 refeições no circuito",
+   "Delegado acompanhante durante toda a viagem",
+   "Taxas de aeroporto"
+  ],
+  "nao_inclui": [
+   "Autorização eletrónica de viagem (eTA)",
+   "Confirme o restante na cotação"
+  ],
+  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-CRO-0801",
+  "titulo": "Croácia e Eslovénia",
+  "imagem": "img/croacia-e-eslovenia.jpg",
+  "alt": "Croácia e Eslovénia, partidas 10 junho e 1 agosto 2027, desde 2385€",
+  "etiqueta": "Saídas exclusivas 10 jun e 1 ago • Acompanhante",
+  "preco_desde": 2385,
+  "resumo": "Entre o encanto dos Alpes e o azul do Adriático: Zagreb, Bled, Ljubljana, Postojna, Pula, Rijeka, Plitvice, Zadar, Trogir, Split e Dubrovnik, com acompanhante durante toda a viagem.",
+  "detalhes_html": "<p><b>Partidas exclusivas a 10 de junho e 1 de agosto de 2027</b>, do Porto e de Lisboa, com voos Lufthansa. 7 dias / 6 noites com 11 refeições e delegado acompanhante durante toda a viagem.</p><p><b>Roteiro</b>: Zagreb • Bled • Ljubljana • Postojna • Pula • Rijeka • Plitvice • Zadar • Trogir • Split • Dubrovnik.</p><p><b>Destaques</b>: Lago de Bled e o seu castelo medieval • comboio subterrâneo nas Grutas de Postojna • lagos e cascatas de Plitvice com travessia de barco • legado romano de Pula e Split e Trogir medieval • Fortaleza de Klis, cenário de Game of Thrones, e os sabores da Dalmácia • Dubrovnik, a Pérola do Adriático.</p>",
+  "tipos": [
+   "Cultura",
+   "Grupos"
+  ],
+  "paises": [
+   "Croácia",
+   "Eslovénia"
+  ],
+  "termina": "2027-08-01",
+  "partidas": [
+   "2027-06-10",
+   "2027-08-01"
+  ],
+  "guias": [
+   "croacia-eslovenia"
+  ],
+  "noites": "6 noites",
+  "regime": "11 refeições",
+  "partida": "Porto ou Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, taxas de aeroporto incluídas",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer"
+  ],
+  "inclui": [
+   "Voos Lufthansa a partir do Porto ou Lisboa",
+   "6 noites de alojamento",
+   "11 refeições",
+   "Travessia de barco em Plitvice e comboio nas Grutas de Postojna",
+   "Delegado acompanhante durante toda a viagem",
+   "Taxas de aeroporto"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
  }
 ]

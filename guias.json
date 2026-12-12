@@ -1425,5 +1425,122 @@
    "embaixada": "Embaixada de Portugal em Rabat (confirmar na lista oficial)",
    "hospital": "Clínicas privadas em Oujda (o seguro de viagem indica a rede)."
   }
+ },
+ {
+  "id": "quenia",
+  "nome": "Quénia e Mombaça",
+  "pais": "Quénia",
+  "meses": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3
+  ],
+  "melhor": "Janeiro a março e junho a outubro (estações secas), as melhores para safari. A grande migração no Masai Mara é de julho a outubro.",
+  "clima": "Planaltos com dias quentes (24 a 28 °C) e noites frescas; costa de Mombaça quente e húmida (30 °C). Leve roupa em tons neutros para safari, agasalho para as manhãs, chapéu e protetor solar.",
+  "documentos": "Passaporte válido pelo menos 6 meses, com páginas livres. Autorização eletrónica de viagem (eTA) obrigatória, pedida online antes da partida.",
+  "saude": "Consulte uma consulta do viajante: profilaxia da malária recomendada; certificado de febre-amarela pode ser exigido conforme o itinerário. Beba água engarrafada e use repelente.",
+  "moeda": "Xelim queniano (KES). Dólares e cartões aceites em hotéis e lodges.",
+  "eletricidade": "Tomadas tipo G (britânicas), 240 V: leve adaptador.",
+  "visitar": [
+   "Reserva Nacional Masai Mara",
+   "Lago Naivasha (passeio de barco)",
+   "Parque Nacional de Amboseli, com vista do Kilimanjaro",
+   "Comboio Madaraka Express até à costa",
+   "Praias de Mombaça e Diani"
+  ],
+  "comer": [
+   "Nyama choma (carne grelhada)",
+   "Ugali",
+   "Sukuma wiki",
+   "Pilau da costa suaíli"
+  ],
+  "fontes": [
+   [
+    "Magical Kenya (turismo oficial)",
+    "https://magicalkenya.com/"
+   ],
+   [
+    "Portal das Comunidades – Conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "999 ou 112",
+   "embaixada": "Embaixada de Portugal em Nairobi (confirmar na lista oficial)",
+   "hospital": "Nairobi Hospital; em Mombaça, Aga Khan Hospital."
+  }
+ },
+ {
+  "id": "croacia-eslovenia",
+  "nome": "Croácia e Eslovénia",
+  "pais": "Croácia",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Maio a setembro; junho e setembro são mais tranquilos que julho e agosto.",
+  "clima": "Verão quente na costa dálmata (28 a 32 °C) e mais ameno nos Alpes eslovenos e em Plitvice. Leve calçado confortável para caminhar e um casaco leve.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro nos dois países.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Lago de Bled e o seu castelo",
+   "Ljubljana",
+   "Grutas de Postojna (comboio subterrâneo)",
+   "Parque Nacional dos Lagos de Plitvice",
+   "Pula e o anfiteatro romano",
+   "Zadar, Trogir e Split (Palácio de Diocleciano)",
+   "Fortaleza de Klis",
+   "Dubrovnik, a Pérola do Adriático"
+  ],
+  "comer": [
+   "Peka (carne ou polvo no forno)",
+   "Bolo de creme de Bled (kremšnita)",
+   "Peixe e marisco da Dalmácia",
+   "Trufas da Ístria"
+  ],
+  "fontes": [
+   [
+    "Croatia Full of Life (turismo oficial)",
+    "https://croatia.hr/"
+   ],
+   [
+    "Slovenia (turismo oficial)",
+    "https://www.slovenia.info/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixadas de Portugal em Zagreb e Liubliana (confirmar na lista oficial)",
+   "hospital": "KBC Split; Hospital Geral de Dubrovnik; UKC Ljubljana."
+  }
  }
 ]
