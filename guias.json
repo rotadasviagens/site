@@ -1542,5 +1542,69 @@
    "embaixada": "Embaixadas de Portugal em Zagreb e Liubliana (confirmar na lista oficial)",
    "hospital": "KBC Split; Hospital Geral de Dubrovnik; UKC Ljubljana."
   }
+ },
+ {
+  "id": "argentina-chile",
+  "nome": "Argentina e Chile",
+  "pais": "Argentina",
+  "meses": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3
+  ],
+  "melhor": "Outubro a abril (primavera e verão austral), a melhor época para a Patagónia e os Lagos Andinos. Buenos Aires e Santiago visitam-se todo o ano.",
+  "clima": "Estações invertidas em relação a Portugal. Na Patagónia o tempo muda depressa, com vento forte e 10 a 20 °C no verão austral; Buenos Aires é quente e húmida no verão. Leve roupa por camadas, corta-vento e calçado de caminhada.",
+  "documentos": "Passaporte válido. Não precisa de visto para estadias turísticas até 90 dias na Argentina, no Chile e no Uruguai.",
+  "saude": "Não há vacinas obrigatórias para estes roteiros. Leve protetor solar forte (radiação UV elevada no sul) e medicação habitual.",
+  "moeda": "Peso argentino (ARS), peso chileno (CLP) e peso uruguaio (UYU). Cartões aceites nas cidades; leve algum dinheiro em notas pequenas.",
+  "eletricidade": "Argentina tipo C e I, Chile tipo C e L, 220 V: leve adaptador universal.",
+  "visitar": [
+   "Buenos Aires e o bairro de La Boca",
+   "Glaciar Perito Moreno, El Calafate",
+   "Parque Nacional Torres del Paine",
+   "Ushuaia e o Canal Beagle",
+   "Travessia dos Lagos Andinos e Bariloche",
+   "Puerto Varas e o Vulcão Osorno",
+   "Colónia do Sacramento, Uruguai"
+  ],
+  "comer": [
+   "Asado argentino",
+   "Empanadas",
+   "Dulce de leche",
+   "Curanto e mariscos chilenos",
+   "Vinho Malbec e Carménère"
+  ],
+  "fontes": [
+   [
+    "Argentina Travel (turismo oficial)",
+    "https://www.argentina.travel/"
+   ],
+   [
+    "Chile Travel (turismo oficial)",
+    "https://chile.travel/"
+   ],
+   [
+    "Portal das Comunidades – Conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Argentina 911 • Chile 133 (polícia) / 131 (ambulância)",
+   "embaixada": "Embaixadas de Portugal em Buenos Aires e Santiago (confirmar na lista oficial)",
+   "hospital": "Hospital Alemán (Buenos Aires); Clínica Alemana (Santiago)."
+  }
  }
 ]

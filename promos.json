@@ -1517,5 +1517,94 @@
    "Confirme na cotação"
   ],
   "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-ART-0630",
+  "id": "artico-4-viagens",
+  "titulo": "Ártico: 4 viagens com auroras boreais",
+  "imagem": "img/artico-4-viagens.jpg",
+  "alt": "Ártico, quatro viagens com auroras boreais, desde 1920€",
+  "etiqueta": "Partidas garantidas • Lapónia, Noruega e Islândia",
+  "preco_desde": 1920,
+  "resumo": "Quatro viagens a um mundo de gelo e aventura, todas com partidas garantidas: Lapónia Finlandesa, Tromsø e Lofoten, e duas rotas pela Islândia.",
+  "detalhes_html": "<p><b>Aventura na Lapónia Finlandesa</b> • 5 dias • desde 1.920€: Rovaniemi, Aldeia do Pai Natal, Zoo Polar, passeio em trenó de huskies e renas, caça às auroras boreais.</p><p><b>Magia Ártica</b> • 6 dias • desde 2.150€: Tromsø, Ilhas Lofoten, Sortland, Harstad, Parque Polar e caça às auroras boreais.</p><p><b>Islândia Mágica</b> • 8 dias • desde 2.460€: Reiquiavique, Península de Snæfellsnes, Círculo Dourado, Lagoa Secreta, Costa Sul, Skaftafell, glaciar Skaftafellsjökull, Lagoa Glaciar Jökulsárlón, Mýrdal, Hveradalir.</p><p><b>Islândia Boreal</b> • 8 dias • desde 2.899€: Reiquiavique, Península de Snæfellsnes, Círculo Dourado, Costa Sul, Lagoa Glaciar Jökulsárlón, Península de Reykjanes, Lagoa Azul.</p><p>Todas com partidas garantidas. Peça-nos o programa completo e as datas.</p>",
+  "tipos": [
+   "Neve"
+  ],
+  "paises": [
+   "Finlândia",
+   "Noruega",
+   "Islândia"
+  ],
+  "termina": "2027-06-30",
+  "guias": [
+   "laponia",
+   "tromso-lofoten",
+   "islandia"
+  ],
+  "noites": "4 a 7 noites",
+  "regime": "Conforme programa",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa, conforme a viagem escolhida",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Programas com partidas garantidas",
+   "Detalhe de voos, hotéis e refeições no programa de cada viagem"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-ARG-0630",
+  "titulo": "Argentina e Chile",
+  "imagem": "img/argentina-e-chile.jpg",
+  "alt": "Argentina e Chile, quatro viagens com partidas garantidas, desde 2599€",
+  "etiqueta": "Partidas garantidas • Patagónia e Andes",
+  "preco_desde": 2599,
+  "resumo": "Entre tango e cordilheiras: quatro viagens com partidas garantidas pela Argentina, Chile e Uruguai, de Buenos Aires à Patagónia, glaciares e Lagos Andinos.",
+  "detalhes_html": "<p><b>Uruguai e Argentina</b> • 10 dias • desde 2.599€: Montevideu, Colónia do Sacramento, Buenos Aires.</p><p><b>Patagónia Clássica</b> • 10 dias • desde 2.920€: Buenos Aires, Ushuaia, Parque Nacional Tierra del Fuego, navegação pelo Canal Beagle, El Calafate, Glaciar Perito Moreno.</p><p><b>Vulcões e Glaciares</b> • 10 dias • desde 2.945€: Santiago, Puerto Varas, Vulcão Osorno, P. N. Vicente Pérez Rosales, Saltos do Petrohué, Puerto Natales, Torres del Paine.</p><p><b>Patagónia e Lagos Andinos</b> • 13 dias • desde 3.575€: Buenos Aires, El Calafate, Glaciar Perito Moreno, Puerto Natales, Parque Nacional Torres del Paine, Puerto Varas, Travessia dos Lagos Andinos, Bariloche.</p><p>Todas com partidas garantidas. Há mais combinações disponíveis: peça-nos o programa completo.</p>",
+  "tipos": [
+   "Cultura"
+  ],
+  "paises": [
+   "Argentina",
+   "Chile",
+   "Uruguai"
+  ],
+  "termina": "2027-06-30",
+  "guias": [
+   "argentina-chile"
+  ],
+  "noites": "7 a 10 noites",
+  "regime": "Conforme programa",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa, conforme a viagem escolhida",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Programas com partidas garantidas",
+   "Detalhe de voos, hotéis e refeições no programa de cada viagem"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
  }
 ]
