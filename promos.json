@@ -1221,5 +1221,142 @@
    "Confirme na cotação"
   ],
   "condicoes": "Lugares limitados por partida, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "ref": "RV-SAI-0911",
+  "titulo": "Saïdia 2027",
+  "imagem": "img/saidia-2027.jpg",
+  "alt": "Saïdia, Marrocos, verão 2027, 8 dias desde 795€",
+  "etiqueta": "Verão 2027 • Voos diretos do Porto",
+  "preco_desde": 795,
+  "resumo": "Férias de praia na costa mediterrânica de Marrocos, com tudo incluído: quilómetros de areia, ambiente descontraído e o encanto de um destino marroquino. Voos diretos do Porto.",
+  "detalhes_html": "<p>Voos diretos do Porto (Air Horizont). <b>Partidas aos sábados, de 5 de junho a 11 de setembro de 2027.</b> 8 dias / 7 noites.</p><p><b>Hotéis disponíveis</b>: Be Live Collection Saïdia, Iberostar Waves Saïdia e Radisson Blu Resort Saïdia Beach.</p><p>Desde 795€ por pessoa. Lugares limitados por partida.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "Marrocos"
+  ],
+  "termina": "2027-09-11",
+  "guias": [
+   "saidia"
+  ],
+  "noites": "7 noites",
+  "regime": "Tudo incluído",
+  "partida": "Porto (sábados)",
+  "preco_nota": "por pessoa",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes"
+  ],
+  "inclui": [
+   "Voo direto Porto / Oujda / Porto",
+   "7 noites no hotel escolhido"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Lugares limitados por partida, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "hoteis": [
+   {
+    "nome": "Be Live Collection Saïdia",
+    "url": "https://www.google.com/maps/search/Be+Live+Collection+Saidia"
+   },
+   {
+    "nome": "Iberostar Waves Saïdia",
+    "url": "https://www.google.com/maps/search/Iberostar+Waves+Saidia"
+   },
+   {
+    "nome": "Radisson Blu Resort Saïdia Beach",
+    "url": "https://www.google.com/maps/search/Radisson+Blu+Resort+Saidia+Beach"
+   }
+  ]
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "ref": "RV-CRE-0906",
+  "titulo": "Creta 2027",
+  "imagem": "img/creta-2027.jpg",
+  "alt": "Creta, verão 2027, 8 dias desde 949€, voos diretos de Lisboa",
+  "etiqueta": "Verão 2027 • Voos diretos de Lisboa",
+  "preco_desde": 949,
+  "resumo": "Creta está de volta: voos diretos de Lisboa para Chania, perto de algumas das praias mais emblemáticas da ilha, e hotéis para todos os perfis. Combinados com outras ilhas gregas.",
+  "detalhes_html": "<p>Voos diretos de Lisboa para Chania (Aegean Airlines). <b>Partidas às segundas-feiras, de 7 de junho a 6 de setembro de 2027.</b> 8 dias / 7 noites, com opção de 15 dias / 14 noites.</p><p>Vasta seleção de hotéis e ainda: <b>Pacote Excellence</b>, para uma experiência diferenciada; <b>combinados com Naxos, Paros, Santorini ou Mykonos</b>; e estadias de 14 noites.</p><p>Desde 949€ por pessoa. Lugares limitados por partida.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "Grécia"
+  ],
+  "termina": "2027-09-06",
+  "guias": [
+   "creta"
+  ],
+  "noites": "7 ou 14 noites",
+  "regime": "Conforme hotel",
+  "partida": "Lisboa (segundas-feiras)",
+  "preco_nota": "por pessoa",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Voo direto Lisboa / Chania / Lisboa",
+   "Alojamento no hotel escolhido"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Lugares limitados por partida, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "hoteis": []
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "ref": "RV-COR-0906",
+  "titulo": "Corfu 2027",
+  "imagem": "img/corfu-2027.jpg",
+  "alt": "Corfu, verão 2027, 8 dias desde 949€, voos diretos do Porto",
+  "etiqueta": "Verão 2027 • Voos diretos do Porto",
+  "preco_desde": 949,
+  "resumo": "Uma ilha onde o verde das paisagens encontra o azul do Mar Jónico: praias de águas cristalinas, pequenas enseadas e vilas cheias de charme. Voos diretos do Porto.",
+  "detalhes_html": "<p>Voos diretos do Porto para Corfu (TAP Air Portugal). <b>Partidas às segundas-feiras, de 7 de junho a 6 de setembro de 2027.</b> 8 dias / 7 noites.</p><p>Oferta hoteleira diversificada: férias em família, descanso à beira-mar ou uma estadia para explorar a ilha.</p><p>Desde 949€ por pessoa.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "Grécia"
+  ],
+  "termina": "2027-09-06",
+  "guias": [
+   "corfu"
+  ],
+  "noites": "7 noites",
+  "regime": "Conforme hotel",
+  "partida": "Porto (segundas-feiras)",
+  "preco_nota": "por pessoa",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Voo direto Porto / Corfu / Porto (TAP)",
+   "Alojamento no hotel escolhido"
+  ],
+  "nao_inclui": [
+   "Confirme na cotação"
+  ],
+  "condicoes": "Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "hoteis": []
  }
 ]

@@ -1264,5 +1264,166 @@
    "embaixada": "Embaixada de Portugal em Roma (confirmar na lista oficial)",
    "hospital": "Ospedale di Olbia e Ospedale Civile di Sassari."
   }
+ },
+ {
+  "id": "creta",
+  "nome": "Creta",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Junho a setembro para praia; junho e setembro são mais tranquilos e o mar já está quente.",
+  "clima": "Verão quente e seco, 28 a 32 °C, com vento meltemi frequente. Leve protetor solar, chapéu e calçado para caminhar.",
+  "visitar": [
+   "Praia e lagoa de Balos",
+   "Praia de Elafonissi",
+   "Cidade velha e porto veneziano de Chania",
+   "Palácio de Cnossos",
+   "Desfiladeiro de Samaria",
+   "Rethymno"
+  ],
+  "comer": [
+   "Dakos",
+   "Queijo graviera",
+   "Azeite e azeitonas cretenses",
+   "Raki (tsikoudia)"
+  ],
+  "fontes": [
+   [
+    "Visit Greece (turismo oficial)",
+    "https://www.visitgreece.gr/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Atenas (confirmar na lista oficial)",
+   "hospital": "Hospital Geral de Chania."
+  },
+  "pais": "Grécia",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas."
+ },
+ {
+  "id": "corfu",
+  "nome": "Corfu",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Junho a setembro para praia; maio e outubro são bons para passeios.",
+  "clima": "Verão quente, 27 a 31 °C, mais verde e com mais chuva no inverno do que outras ilhas gregas. Leve protetor solar e roupa leve.",
+  "visitar": [
+   "Cidade velha de Corfu (UNESCO)",
+   "Paleokastritsa",
+   "Palácio Achilleion",
+   "Canal d'Amour, Sidari",
+   "Fortalezas velha e nova",
+   "Monte Pantokrator"
+  ],
+  "comer": [
+   "Pastitsada",
+   "Sofrito",
+   "Bourdeto",
+   "Kumquat de Corfu"
+  ],
+  "fontes": [
+   [
+    "Visit Greece (turismo oficial)",
+    "https://www.visitgreece.gr/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Atenas (confirmar na lista oficial)",
+   "hospital": "Hospital Geral de Corfu."
+  },
+  "pais": "Grécia",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas."
+ },
+ {
+  "id": "saidia",
+  "nome": "Saïdia",
+  "pais": "Marrocos",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Junho a setembro para praia no Mediterrâneo.",
+  "clima": "Verão quente e seco, 28 a 33 °C, com brisa do mar. Leve protetor solar e roupa leve; para visitas fora do resort, roupa que cubra ombros e joelhos.",
+  "documentos": "Passaporte válido pelo menos 6 meses. Não precisa de visto para estadias turísticas até 90 dias.",
+  "saude": "Beba água engarrafada. Não há vacinas obrigatórias.",
+  "moeda": "Dirham marroquino (MAD). Só pode ser trocado em Marrocos.",
+  "eletricidade": "Tomadas tipo C e E, 220 V.",
+  "visitar": [
+   "Praia de Saïdia (cerca de 14 km de areia)",
+   "Marina de Saïdia",
+   "Reserva natural da foz do Moulouya",
+   "Montanhas de Beni Snassen e Gruta do Camelo",
+   "Oujda e a sua medina"
+  ],
+  "comer": [
+   "Tajine",
+   "Cuscuz",
+   "Peixe grelhado",
+   "Chá de menta"
+  ],
+  "fontes": [
+   [
+    "Visit Morocco (turismo oficial)",
+    "https://www.visitmorocco.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "19 (polícia) • 15 (bombeiros/ambulância)",
+   "embaixada": "Embaixada de Portugal em Rabat (confirmar na lista oficial)",
+   "hospital": "Clínicas privadas em Oujda (o seguro de viagem indica a rede)."
+  }
  }
 ]
