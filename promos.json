@@ -505,5 +505,59 @@
   "condicoes": "Novas reservas de 9 a 31 de dezembro de 2026, para partidas em 2027. Não acumulável com outras promoções.",
   "img_w": 720,
   "img_h": 900
+ },
+ {
+  "ref": "RV-TUR-1231",
+  "titulo": "Turquia Mágica",
+  "imagem": "img/turquia-magica.jpg",
+  "alt": "Cartaz Turquia Mágica, 10 dias desde 1.445€",
+  "etiqueta": "Partidas aos sábados em 2027",
+  "preco_desde": 1445,
+  "destaque": null,
+  "resumo": "Circuito completo de 10 dias pela Turquia, das maravilhas de Istambul à lendária Tróia, com Capadócia e Pérgamo. Voos de Lisboa e Porto.",
+  "detalhes_html": "<p><b>Novo programa 2027</b>: Istambul, Capadócia, Pérgamo, Tróia, Canakkale e mais.</p><ul><li>4 noites em Istambul + 5 noites de circuito em autocarro ou minibus com ar condicionado</li><li>Voos Turkish Airlines de Lisboa ou do Porto</li><li>Partidas aos sábados</li></ul><p><b>Desde 1.445€ por pessoa em quarto duplo</b>, preço obtido em pesquisa para saída de Lisboa a 6 de março de 2027, em classe P, com tarifas dinâmicas.</p>",
+  "tipos": [
+   "Cultura"
+  ],
+  "paises": [
+   "Turquia"
+  ],
+  "termina": "2027-12-31",
+  "guias": [
+   "turquia"
+  ],
+  "noites": "9 noites",
+  "regime": "Refeições conforme itinerário",
+  "partida": "Lisboa ou Porto",
+  "preco_nota": "por pessoa em quarto duplo",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos Turkish Airlines em classe turística Lisboa ou Porto / Istambul / Lisboa ou Porto",
+   "4 noites em Istambul + 5 noites de circuito, conforme itinerário",
+   "Circuito em autocarro ou minibus com ar condicionado",
+   "Refeições e visitas de acordo com o itinerário",
+   "Guia local acompanhante em espanhol durante as visitas",
+   "Todos os transferes",
+   "Seguro de viagem e assistência local",
+   "Taxas de aeroporto, segurança e combustível (sujeitas a alteração até à emissão dos bilhetes)"
+  ],
+  "nao_inclui": [
+   "Despesas de reserva: 15€",
+   "Gratificações (obrigatórias)",
+   "Bebidas às refeições",
+   "Extras de caráter pessoal",
+   "Tudo o que não esteja indicado como incluído"
+  ],
+  "condicoes": "Partidas aos sábados de Lisboa e do Porto. Preço \"desde\" com base em tarifas dinâmicas, sujeito a alteração e disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": []
  }
 ]

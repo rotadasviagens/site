@@ -655,5 +655,63 @@
    "embaixada": "Embaixada de Portugal em Oslo",
    "hospital": "Hospital Universitário do Norte da Noruega (UNN), em Tromsø."
   }
+ },
+ {
+  "id": "turquia",
+  "nome": "Turquia (Istambul e Capadócia)",
+  "pais": "Turquia",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril a junho e setembro a outubro, com temperaturas amenas para circuitos. Julho e agosto são quentes no interior e na costa.",
+  "clima": "Istambul tem invernos frescos e chuvosos (5 a 10 °C) e verões quentes. A Capadócia, no planalto, é fria no inverno (pode nevar) e seca e quente no verão.",
+  "documentos": "Cidadãos portugueses não precisam de visto para estadias turísticas curtas. Leve passaporte com validade de pelo menos 150 dias à data de entrada e confirme as regras atuais no Portal das Comunidades antes de viajar.",
+  "saude": "Não há vacinas obrigatórias. Recomenda-se seguro de viagem (o Cartão Europeu de Seguro de Doença não é válido na Turquia). Beba água engarrafada.",
+  "moeda": "Lira turca (TRY). Cartões aceites em hotéis e lojas; leve algum dinheiro para mercados e gorjetas.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Santa Sofia e Mesquita Azul, em Istambul",
+   "Palácio de Topkapi",
+   "Grande Bazar e Bazar das Especiarias",
+   "Passeio de barco no Bósforo",
+   "Paisagens e cidades subterrâneas da Capadócia",
+   "Ruínas de Tróia e de Pérgamo"
+  ],
+  "comer": [
+   "Kebabs e köfte (almôndegas)",
+   "Meze (entradas variadas)",
+   "Baklava e delícias turcas (lokum)",
+   "Chá e café turco"
+  ],
+  "fontes": [
+   [
+    "Go Türkiye (turismo oficial)",
+    "https://goturkiye.com/"
+   ],
+   [
+    "Portal das Comunidades Portuguesas",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Ancara; consulados honorários em Istambul, Izmir e Antalya (confirmar na lista oficial). Emergência consular: gec@mne.pt",
+   "hospital": "Hospitais públicos e privados nas grandes cidades; em Istambul, por exemplo, o Hospital Universitário de Istambul (Çapa)."
+  }
  }
 ]
