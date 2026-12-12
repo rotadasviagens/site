@@ -827,5 +827,279 @@
    "embaixada": "Portugal não tem embaixada residente; confirmar o posto competente na lista oficial. Emergência consular: gec@mne.pt",
    "hospital": "Indira Gandhi Memorial Hospital e ADK Hospital, em Malé. Os resorts têm médico ou acesso rápido a cuidados."
   }
+ },
+ {
+  "id": "fatima-obidos",
+  "nome": "Fátima e Óbidos",
+  "pais": "Portugal",
+  "meses": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3
+  ],
+  "melhor": "Primavera e outono para passear com conforto. Em dezembro, Óbidos Vila Natal e as celebrações de Natal em Fátima dão um encanto especial.",
+  "clima": "Inverno fresco e húmido no Centro, com noites entre 3 e 8 °C. Leve casaco, guarda-chuva e calçado confortável.",
+  "documentos": "Cartão de Cidadão válido.",
+  "saude": "Serviço Nacional de Saúde. Linha SNS 24: 808 24 24 24.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo F, 230 V.",
+  "visitar": [
+   "Santuário de Fátima e Basílica da Santíssima Trindade",
+   "Valinhos e Casa dos Pastorinhos (Aljustrel)",
+   "Vila de Óbidos, muralhas e Rua Direita",
+   "Nazaré e o Sítio da Nazaré",
+   "Centro histórico de Santarém",
+   "Tomar, cidade nabantina"
+  ],
+  "comer": [
+   "Ginjinha de Óbidos em copo de chocolate",
+   "Pão de ló e doçaria conventual",
+   "Peixe e marisco na Nazaré",
+   "Doçaria regional de Santarém"
+  ],
+  "fontes": [
+   [
+    "Santuário de Fátima",
+    "https://www.fatima.pt/"
+   ],
+   [
+    "Visit Portugal",
+    "https://www.visitportugal.com/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Não aplicável (Portugal)",
+   "hospital": "Centro Hospitalar de Leiria (Hospital de Santo André) e Hospital de Santarém."
+  }
+ },
+ {
+  "id": "madrid",
+  "nome": "Madrid e Toledo",
+  "pais": "Espanha",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3
+  ],
+  "melhor": "Primavera e outono. No fim de ano, a passagem na Puerta del Sol com as 12 uvas é uma tradição muito animada.",
+  "clima": "Inverno seco e frio, com noites perto de 0 °C e dias de 8 a 12 °C. Leve casaco quente, gorro e luvas para a noite de passagem de ano.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Puerta del Sol e Plaza Mayor",
+   "Palácio Real e Catedral da Almudena",
+   "Museu do Prado e Paseo del Arte",
+   "Parque do Retiro",
+   "Toledo: catedral, judiaria e vista do Mirador del Valle",
+   "Gran Vía iluminada"
+  ],
+  "comer": [
+   "Chocolate com churros",
+   "Bocadillo de calamares",
+   "Cocido madrileño",
+   "Mazapán de Toledo"
+  ],
+  "fontes": [
+   [
+    "Turismo de Madrid",
+    "https://www.esmadrid.com/"
+   ],
+   [
+    "Turismo de Toledo",
+    "https://turismo.toledo.es/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Madrid (confirmar na lista oficial)",
+   "hospital": "Hospital Universitario La Paz e Hospital Gregorio Marañón, em Madrid."
+  }
+ },
+ {
+  "id": "galiza",
+  "nome": "Galiza e Santiago de Compostela",
+  "pais": "Espanha",
+  "meses": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2
+  ],
+  "melhor": "Maio a setembro para tempo ameno. Em 2027, Ano Santo Jacobeu, Santiago tem celebrações especiais e a Porta Santa aberta.",
+  "clima": "Inverno chuvoso e ameno, entre 5 e 13 °C. Leve impermeável, guarda-chuva e calçado que aguente chuva.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V.",
+  "visitar": [
+   "Catedral de Santiago e Praça do Obradoiro",
+   "Cidade velha de Santiago (Património Mundial da UNESCO)",
+   "O Grove e a ria de Arousa",
+   "Combarro e os seus espigueiros",
+   "Centro histórico de Pontevedra",
+   "Padrón"
+  ],
+  "comer": [
+   "Polvo à galega",
+   "Pimentos de Padrón",
+   "Empanada galega",
+   "Tarta de Santiago"
+  ],
+  "fontes": [
+   [
+    "Turismo de Galicia",
+    "https://www.turismo.gal/"
+   ],
+   [
+    "Santiago Turismo",
+    "https://www.santiagoturismo.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Consulado-Geral de Portugal em Vigo (confirmar na lista oficial)",
+   "hospital": "Complexo Hospitalar Universitário de Santiago de Compostela."
+  }
+ },
+ {
+  "id": "madeira",
+  "nome": "Madeira",
+  "pais": "Portugal",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "melhor": "Todo o ano, com clima ameno. Destaques: fogo de artifício do fim de ano (dos maiores do mundo) e Festa da Flor na primavera.",
+  "clima": "Ameno todo o ano, entre 16 e 22 °C no inverno junto ao mar. Mais fresco e húmido nas serras. Leve um casaco leve e calçado para levadas.",
+  "documentos": "Cartão de Cidadão válido.",
+  "saude": "Serviço Regional de Saúde. Linha SNS 24 Madeira: 800 24 24 20.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo F, 230 V.",
+  "visitar": [
+   "Funchal: Zona Velha e Mercado dos Lavradores",
+   "Teleférico e Jardim Botânico",
+   "Fogo de artifício de fim de ano na baía do Funchal",
+   "Cabo Girão",
+   "Levadas e Pico do Areeiro",
+   "Porto Moniz e as piscinas naturais"
+  ],
+  "comer": [
+   "Espetada em pau de louro",
+   "Bolo do caco com manteiga de alho",
+   "Peixe-espada preto com banana",
+   "Poncha e bolo de mel"
+  ],
+  "fontes": [
+   [
+    "Visit Madeira",
+    "https://www.visitmadeira.com/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Não aplicável (Portugal)",
+   "hospital": "Hospital Dr. Nélio Mendonça, no Funchal."
+  }
+ },
+ {
+  "id": "paris",
+  "nome": "Paris e Disneyland Paris",
+  "pais": "França",
+  "meses": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3
+  ],
+  "melhor": "Primavera e setembro. Em dezembro, iluminações de Natal na cidade e espetáculos de Natal no parque.",
+  "clima": "Inverno frio e húmido, entre 2 e 8 °C. Leve casaco quente, gorro, luvas e calçado confortável para muitas horas a pé.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo E, 230 V (as fichas portuguesas normais encaixam).",
+  "visitar": [
+   "Disneyland Paris: parques e espetáculos de Natal",
+   "Torre Eiffel e Trocadéro",
+   "Champs-Élysées iluminados",
+   "Notre-Dame e Île de la Cité",
+   "Montmartre e Sacré-Cœur",
+   "Museu do Louvre"
+  ],
+  "comer": [
+   "Crepes e croissants",
+   "Croque-monsieur",
+   "Macarons",
+   "Chocolate quente"
+  ],
+  "fontes": [
+   [
+    "Paris je t'aime (turismo oficial)",
+    "https://parisjetaime.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Paris (confirmar na lista oficial)",
+   "hospital": "Grand Hôpital de l'Est Francilien (Jossigny), perto do parque."
+  }
  }
 ]

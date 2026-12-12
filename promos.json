@@ -613,5 +613,323 @@
   "img_w": 864,
   "img_h": 1080,
   "hoteis": []
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [
+   {
+    "nome": "Hotel Santa Maria (Fátima)",
+    "url": "https://www.google.com/maps/search/Hotel+Santa+Maria+F%C3%A1tima"
+   }
+  ],
+  "ultimos": true,
+  "ref": "RV-NAT-1224",
+  "titulo": "Natal em Fátima com Óbidos",
+  "imagem": "img/natal-em-fatima-com-obidos.jpg",
+  "alt": "Natal em Fátima com Óbidos, 2 dias desde 250€, partida 24 de dezembro",
+  "etiqueta": "Partida 24 dez • Partida garantida",
+  "preco_desde": 250,
+  "resumo": "Natal diferente em Fátima, com Jantar de Consoada, Almoço de Natal e passagem por Santarém, Tomar, Nazaré e Óbidos Vila Natal. Viagem em autocarro com guia.",
+  "detalhes_html": "<p><b>Dia 24 dez</b>: Lisboa, Santarém (zona histórica e Sé), Golegã e Tomar. Chegada a Fátima, almoço, visita a Valinhos e Casa dos Pastorinhos. <b>Jantar de Consoada</b>, possibilidade de assistir à Missa do Galo e mesa de iguarias natalícias no hotel.</p><p><b>Dia 25 dez</b>: manhã livre, <b>Almoço de Natal</b>. Nazaré (Sítio, se transitável) e Óbidos Vila Natal. Regresso a Lisboa.</p><p>Hotel Santa Maria 4* em Fátima (ou similar).</p><p><b>Preços por pessoa</b>: duplo 250€ • individual 275€.</p>",
+  "tipos": [
+   "Escapadas",
+   "Grupos"
+  ],
+  "paises": [
+   "Portugal"
+  ],
+  "termina": "2026-12-24",
+  "guias": [
+   "fatima-obidos"
+  ],
+  "noites": "1 noite",
+  "regime": "Pequeno-almoço + 3 refeições com água e vinho",
+  "partida": "Lisboa (autocarro)",
+  "preco_nota": "por pessoa em quarto duplo (individual 275€)",
+  "icones": [
+   "hotel",
+   "refeicoes",
+   "seguro"
+  ],
+  "inclui": [
+   "Transporte em autocarro de turismo",
+   "1 noite no Hotel Santa Maria 4* em Fátima (ou similar) com pequeno-almoço",
+   "3 refeições com água e vinho (almoço, Jantar de Consoada e Almoço de Natal)",
+   "Guia acompanhante",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Tudo o que não esteja incluído no programa"
+  ],
+  "condicoes": "Partida garantida a 24 de dezembro. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-24"
+  ]
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [
+   {
+    "nome": "Hotel Exe Plaza (Madrid)",
+    "url": "https://www.google.com/maps/search/Hotel+Exe+Plaza+Madrid"
+   }
+  ],
+  "ultimos": true,
+  "ref": "RV-FIM-1230",
+  "titulo": "Fim de Ano em Madrid com Toledo",
+  "imagem": "img/fim-de-ano-em-madrid-com-toledo.jpg",
+  "alt": "Fim de Ano em Madrid com Toledo, 4 dias desde 655€, partida 30 de dezembro",
+  "etiqueta": "Partida 30 dez • Partida garantida",
+  "preco_desde": 655,
+  "resumo": "Passagem de ano na animada Madrid, com panorâmica guiada da cidade e visita a Toledo, a cidade das três culturas. Viagem em autocarro com guia.",
+  "detalhes_html": "<p><b>30 dez</b>: Lisboa, Évora, Badajoz e Trujillo até Madrid. <b>31 dez</b>: panorâmica de Madrid com guia local, tarde livre. <b>1 jan</b>: manhã livre, de tarde visita pedonal a Toledo com guia local. <b>2 jan</b>: regresso por Mérida e Elvas.</p><p>Hotel Exe Plaza 4* em Madrid (ou similar). Saídas às 08h00 de Lisboa e 09h00 de Setúbal.</p><p><b>Preços por pessoa</b>: duplo 655€ • individual 995€.</p><p>Nota: não inclui jantar nem Réveillon, que em Madrid se festeja tradicionalmente nas ruas do centro.</p>",
+  "tipos": [
+   "Cultura",
+   "Grupos"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "termina": "2026-12-30",
+  "guias": [
+   "madrid"
+  ],
+  "noites": "3 noites",
+  "regime": "Alojamento e pequeno-almoço",
+  "partida": "Lisboa ou Setúbal (autocarro)",
+  "preco_nota": "por pessoa em quarto duplo (individual 995€)",
+  "icones": [
+   "hotel",
+   "seguro"
+  ],
+  "inclui": [
+   "Transporte em autocarro de turismo",
+   "3 noites no Hotel Exe Plaza 4* em Madrid (ou similar) com pequeno-almoço",
+   "Guia acompanhante",
+   "Visitas com guia local a Madrid e Toledo",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Jantar e Réveillon",
+   "Tudo o que não esteja incluído no programa"
+  ],
+  "condicoes": "Partida garantida a 30 de dezembro. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-30"
+  ]
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [
+   {
+    "nome": "Hotel Scala (Padrón)",
+    "url": "https://www.google.com/maps/search/Hotel+Scala+Padr%C3%B3n"
+   }
+  ],
+  "ultimos": true,
+  "ref": "RV-GAL-1230",
+  "titulo": "Fim de Ano na Galiza com Santiago",
+  "imagem": "img/fim-de-ano-na-galiza-com-santiago.jpg",
+  "alt": "Fim de Ano na Galiza com Santiago, 4 dias desde 660€, partida 30 de dezembro",
+  "etiqueta": "Partida 30 dez • Ano Jacobeu 2027",
+  "preco_desde": 660,
+  "resumo": "Passagem de ano na Galiza com Jantar de Gala e Réveillon com música ao vivo, rias Baixas e Santiago de Compostela no primeiro dia do Ano Santo Jacobeu 2027.",
+  "detalhes_html": "<p><b>30 dez</b>: Lisboa, Coimbra, Porto, Valença e Padrón. Jantar. <b>31 dez</b>: Vilagarcía de Arousa, Cambados, O Grove, Combarro e Pontevedra. <b>Jantar de Gala e Réveillon</b> com música ao vivo e DJ. <b>1 jan</b>: Almoço buffet de Ano Novo e visita a Santiago de Compostela com guia local no primeiro dia do Ano Santo Jacobeu 2027. Jantar. <b>2 jan</b>: Tui, Braga e Coimbra até Lisboa.</p><p>Hotel Scala 3* em Padrón (ou similar).</p><p><b>Preços por pessoa</b>: duplo 660€ • individual 765€.</p>",
+  "tipos": [
+   "Cultura",
+   "Grupos"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "termina": "2026-12-30",
+  "guias": [
+   "galiza"
+  ],
+  "noites": "3 noites",
+  "regime": "Pequeno-almoço + 4 refeições com água e vinho",
+  "partida": "Lisboa (autocarro)",
+  "preco_nota": "por pessoa em quarto duplo (individual 765€)",
+  "icones": [
+   "hotel",
+   "refeicoes",
+   "seguro"
+  ],
+  "inclui": [
+   "Transporte em autocarro de turismo",
+   "3 noites no Hotel Scala 3* em Padrón (ou similar) com pequeno-almoço",
+   "4 refeições com água e vinho, incluindo Jantar de Gala e Réveillon e Almoço de Ano Novo",
+   "Guia acompanhante",
+   "Visita com guia local em Santiago de Compostela",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Tudo o que não esteja incluído no programa"
+  ],
+  "condicoes": "Partida garantida a 30 de dezembro. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-30"
+  ]
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [
+   {
+    "nome": "Hotel Jardins d'Ajuda (Funchal)",
+    "url": "https://www.google.com/maps/search/Hotel+Jardins+d%27Ajuda+Funchal"
+   }
+  ],
+  "ultimos": true,
+  "ref": "RV-MAD-1230",
+  "titulo": "Fim de Ano na Madeira",
+  "imagem": "img/fim-de-ano-na-madeira.jpg",
+  "alt": "Fim de Ano na Madeira, 5 dias desde 918€, partidas 29 e 30 de dezembro",
+  "etiqueta": "Últimos lugares • 29 e 30 dez",
+  "preco_desde": 918,
+  "resumo": "Veja o famoso fogo de artifício do Funchal. Voo TAP, 4 noites no Hotel Jardins d'Ajuda 4* com pequeno-almoço e transfers. Últimos lugares.",
+  "detalhes_html": "<p><b>Partida do Porto</b> a 29 ou 30 de dezembro: desde 918€. <b>Partida de Lisboa</b> a 30 de dezembro: desde 990€.</p><p>5 dias / 4 noites no Hotel Jardins d'Ajuda 4*. Dia 1 voo e transfer ao hotel. Dias 2 a 4 livres para aproveitar a ilha e a passagem de ano. Dia 5 regresso.</p><p>Preços por pessoa em duplo, válidos para novas reservas a partir de 12/12/2026. Partidas garantidas.</p><p><b>Condições</b>: depósito de 40% após confirmação (não reembolsável em caso de cancelamento), restante até 30 dias antes. Cancelamento a menos de 30 dias da partida: 100% de gastos.</p>",
+  "tipos": [
+   "Escapadas"
+  ],
+  "paises": [
+   "Portugal"
+  ],
+  "termina": "2026-12-30",
+  "guias": [
+   "madeira"
+  ],
+  "noites": "4 noites",
+  "regime": "Alojamento e pequeno-almoço",
+  "partida": "Lisboa ou Porto",
+  "preco_nota": "por pessoa em duplo (desde 990€ com partida de Lisboa)",
+  "icones": [
+   "voo",
+   "hotel",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voo TAP Lisboa ou Porto / Funchal / Porto ou Lisboa em classe económica",
+   "Bagagem de porão (23 kg)",
+   "4 noites no Hotel Jardins d'Ajuda 4* com pequeno-almoço",
+   "Transfers de chegada e saída",
+   "Taxas de aeroporto, segurança e combustível (139€, sujeitas a alteração)",
+   "Assistência local",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Bebidas às refeições (exceto no jantar de réveillon)",
+   "Taxas municipais (pagas no local)",
+   "Despesas de caráter pessoal"
+  ],
+  "condicoes": "Últimos lugares, sujeito a disponibilidade. Depósito de 40% não reembolsável; cancelamento a menos de 30 dias com 100% de gastos. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-29",
+   "2026-12-30"
+  ]
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [],
+  "ultimos": true,
+  "ref": "RV-REV-1226",
+  "titulo": "Réveillon na Turquia",
+  "imagem": "img/reveillon-na-turquia.jpg",
+  "alt": "Réveillon na Turquia, 8 dias desde 1389€, partida 26 de dezembro",
+  "etiqueta": "Partida 26 dez • Pensão completa",
+  "preco_desde": 1389,
+  "resumo": "Passagem de ano num circuito de 8 dias pela Turquia: Istambul, Bursa, Izmir, Éfeso, Pamukkale, Capadócia e Ancara, com pensão completa e todas as visitas. Voos de Lisboa e Porto.",
+  "detalhes_html": "<p><b>Saída especial de Lisboa e Porto a 26 de dezembro</b>, voos diretos Turkish Airlines, confirmação imediata.</p><p><b>Itinerário</b>: Istambul • Bursa e Izmir • Éfeso e Pamukkale • Konya e Capadócia (cidade subterrânea) • Capadócia (vales de Avcilar e Güvercinlik) • Ancara (Mausoléu de Atatürk) e Istambul • Istambul (Bazar das Especiarias, cruzeiro no Bósforo, Mesquita Azul, Hipódromo) • regresso.</p><p>Opcional na Capadócia: balão de ar quente ao nascer do sol e espetáculo de danças folclóricas.</p><p><b>Hotéis previstos</b> (4* e 5*): Izmir Blanca, Kaya Prestige, Richmond ou Tusan; Pamukkale Adempira, Colossae ou Licus River; Capadócia Altinoz, Monark, Perissia ou Aleria; Istambul Akgun ou Lionel (ou similares).</p><p>Programa sujeito a mínimo de 10 participantes. Documentação: Cartão de Cidadão ou passaporte com validade mínima de 6 meses.</p>",
+  "tipos": [
+   "Cultura"
+  ],
+  "paises": [
+   "Turquia"
+  ],
+  "termina": "2026-12-26",
+  "guias": [
+   "turquia"
+  ],
+  "noites": "7 noites",
+  "regime": "Pensão completa (bebidas não incluídas)",
+  "partida": "Lisboa ou Porto",
+  "preco_nota": "por pessoa em quarto duplo",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos Turkish Airlines Lisboa ou Porto / Istambul / Lisboa ou Porto",
+   "7 noites em hotéis de 4* e 5*",
+   "Pensão completa e todas as visitas do itinerário",
+   "Circuito em autocarro ou minibus com ar condicionado",
+   "Guia local acompanhante (em espanhol) durante as visitas",
+   "Todos os transferes",
+   "Seguro de viagem e assistência local",
+   "Taxas de aeroporto, segurança e combustível (sujeitas a alteração)"
+  ],
+  "nao_inclui": [
+   "Cota de serviço obrigatória no destino: 45€ por pessoa",
+   "Seguro opcional com cancelamento: 33€ por pessoa",
+   "Bebidas às refeições",
+   "Extras de caráter pessoal"
+  ],
+  "condicoes": "Voos: gastos totais após confirmação. Serviços terrestres: gastos totais se cancelado a menos de 30 dias da partida. Mínimo de 10 participantes. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-26"
+  ]
+ },
+ {
+  "destaque": "Preço sob consulta",
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [],
+  "ultimos": false,
+  "ref": "RV-NAT-0106",
+  "titulo": "Natal Encantado na Disneyland® Paris",
+  "imagem": "img/natal-encantado-na-disneyland-paris.jpg",
+  "alt": "Natal Encantado na Disneyland Paris, de 7 de novembro de 2026 a 6 de janeiro de 2027",
+  "etiqueta": "Até 6 jan 2027",
+  "preco_desde": null,
+  "resumo": "A época de Natal na Disneyland® Paris, com novas celebrações Frozen. Pedimos-lhe o orçamento com as datas e o número de pessoas que quiser.",
+  "detalhes_html": "<p>O <b>Natal Encantado Disney</b> decorre de 7 de novembro de 2026 a 6 de janeiro de 2027, com novas celebrações Frozen.</p><p>Diga-nos as datas, quantos adultos e crianças (com idades) e se prefere só hotel e entradas ou também voo, e enviamos o orçamento.</p>",
+  "tipos": [
+   "Escapadas"
+  ],
+  "paises": [
+   "França"
+  ],
+  "termina": "2027-01-06",
+  "guias": [
+   "paris"
+  ],
+  "noites": "À escolha",
+  "regime": "Conforme pacote",
+  "partida": "À escolha",
+  "preco_nota": "sob consulta",
+  "icones": [
+   "hotel"
+  ],
+  "inclui": [
+   "Pacotes à medida com hotel e entradas nos parques (voo opcional)"
+  ],
+  "nao_inclui": [
+   "Conforme orçamento"
+  ],
+  "condicoes": "Preço sob consulta, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas_diarias_ate": "2027-01-06"
  }
 ]
