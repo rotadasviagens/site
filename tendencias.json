@@ -1,0 +1,15 @@
+{
+  "atualizado": "2026-12-12",
+  "semana": "2026-12-14",
+  "categoria_top": "Praia",
+  "destinos": [
+    {"nome": "Cabo Verde", "paises": ["Cabo Verde"], "palavras": ["cabo verde", "sal", "boa vista"], "tipos": ["Praia"], "porque": "N.º 1 na Black Friday e na Páscoa"},
+    {"nome": "Brasil", "paises": ["Brasil"], "palavras": ["brasil", "maceió", "salvador", "porto de galinhas"], "tipos": ["Praia"], "porque": "Fim de ano esgotado, Maceió +66%"},
+    {"nome": "Caraíbas", "paises": ["República Dominicana", "México", "Jamaica", "Cuba"], "palavras": ["caraíbas", "punta cana", "riviera maya", "jamaica", "república dominicana"], "tipos": ["Praia"], "porque": "Punta Cana n.º 1 da Newblue; líder na Páscoa"},
+    {"nome": "Madeira e Açores", "paises": ["Portugal"], "palavras": ["madeira", "funchal", "açores", "ponta delgada", "terceira"], "tipos": ["Escapadas"], "porque": "Líderes do turismo interno"},
+    {"nome": "Egito", "paises": ["Egito"], "palavras": ["egito", "egipto", "cairo", "nilo"], "tipos": ["Cultura", "Cruzeiros"], "porque": "Top 5 Black Friday"},
+    {"nome": "Tunísia e Marrocos", "paises": ["Tunísia", "Marrocos"], "palavras": ["tunísia", "marrocos", "saïdia", "djerba"], "tipos": ["Praia"], "porque": "Médio curso em alta"},
+    {"nome": "Itália, Grécia e Espanha", "paises": ["Itália", "Grécia", "Espanha"], "palavras": ["itália", "grécia", "creta", "corfu", "santorini", "espanha", "málaga", "baleares"], "tipos": ["Cultura", "Praia"], "porque": "Europa mais vendida"},
+    {"nome": "Zanzibar e Maldivas", "paises": ["Tanzânia", "Maldivas"], "palavras": ["zanzibar", "tanzânia", "maldivas"], "tipos": ["Praia"], "porque": "Maior crescimento no exótico"}
+  ]
+}

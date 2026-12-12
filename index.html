@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota das Viagens</title>
+<meta name="claude:search" content="Website de uma agência de viagens em Alenquer, com as promoções do momento, serviços, apresentação e contactos. Tons de castanho escuro, dourado e laranja, com a capa da marca no topo e as imagens das promoções em leque e cartões com preços, filtráveis por tipo de viagem e país, inscrição na newsletter com escolha de interesses e guias de viagem por destino com a melhor altura do ano, clima, saúde, moeda e contactos úteis. Também conhecido como site institucional ou página de agência de viagens.">
+<meta name="description" content="Agência de viagens em Alenquer desde 2005 (RNAVT 2824). Promoções, guias de viagem e orçamentos por telefone, WhatsApp ou na loja.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rota das Viagens">
+<meta property="og:title" content="Rota das Viagens · Agência de viagens em Alenquer desde 2005">
+<meta property="og:description" content="Promoções do momento, guias de viagem e orçamentos sem compromisso. Fale connosco por telefone, WhatsApp ou na loja.">
+<meta property="og:url" content="https://rotadasviagens.com/">
+<meta property="og:image" content="https://rotadasviagens.com/img/capa.jpg">
+<meta property="og:image:width" content="1584"><meta property="og:image:height" content="672">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sea:#2a1b12;--sea2:#1a100a;--gold:#c9a35f;--gold2:#e3c48a;--red:#c8611f;
+--bg:light-dark(#ffffff,#140d08);--ink:light-dark(#22160f,#f3ece4);--soft:light-dark(#5e4c40,#c2b09f);--card:light-dark(#f5efe6,#221710);--line:light-dark(#e6dccd,#3a2a1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:600;letter-spacing:.005em}
+h2{font-size:clamp(36px,4.6vw,54px);font-weight:600}
+h2::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:16px}
+h3{font-size:25px;font-weight:700;line-height:1.15}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;margin:14px 0 0}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:#231107;color:#fff;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:84px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px var(--serif);margin-right:auto}
+.brand .marca{height:60px;width:auto}
+@media(max-width:600px){.brand .marca{height:46px}}
+footer .brand .marca{height:auto;width:min(340px,80vw)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#eadcc4}
+nav a:hover{background:#ffffff1a}
+.call{background:transparent;border:1px solid var(--gold);color:var(--gold2)!important;color:#1b1404;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;white-space:nowrap}
+@media(max-width:760px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px}nav a{flex:none}}
+
+/* hero */
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden;padding-block:0}
+.cover{width:100%;aspect-ratio:1584/672;max-height:560px;object-fit:cover;object-position:left center}
+.hero .wrap{display:block;text-align:center;padding-block:clamp(44px,6vw,80px)}
+.hero .txt p{margin-inline:auto}
+.hero h1{font-size:clamp(40px,5.4vw,64px);font-weight:500;color:#f3e2bf}
+.hero p{font-size:19px;color:#e8dccd;max-width:46ch;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:3px;font-weight:600;letter-spacing:.04em;text-decoration:none;border:2px solid transparent}
+.btn.gold{background:var(--gold);color:#1b1404}
+.btn.line{border-color:#ffffff80;color:#fff}
+.btn.red{background:var(--red);color:#fff}
+.hero .txt{padding-block:0}
+.licence{margin-top:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.pics{position:relative;height:min(460px,56vh);min-height:340px}
+.pics img{position:absolute;width:46%;height:auto;border-radius:6px;box-shadow:0 18px 40px #0008}
+.pics #heropics{display:contents}
+#heropics img:nth-child(1){left:0;top:14%;transform:rotate(-6deg)}
+#heropics img:nth-child(2){left:27%;top:2%;z-index:2}
+#heropics img:nth-child(3){right:0;top:16%;transform:rotate(6deg)}
+.pics .logo{width:120px;aspect-ratio:1;left:50%;bottom:0;top:auto;transform:translateX(-50%);z-index:3;border:3px solid var(--gold);box-shadow:0 10px 30px #000a}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero .txt{padding-block:40px 0}.pics{height:auto;min-height:0;aspect-ratio:1/0.8;max-width:520px;width:100%;margin:8px auto 0}}
+
+/* promos */
+#promocoes{background:var(--bg)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:36px}
+.promo{background:light-dark(#fff,#1c130d);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px #0000000a,0 12px 32px -18px #2a1b1240;transition:box-shadow .2s,transform .2s}
+.promo:hover{box-shadow:0 1px 2px #0000000a,0 22px 44px -20px #2a1b1266;transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.promo{transition:none}.promo:hover{transform:none}}
+.promo h3{font-size:28px}
+.promo .ph img{width:100%;height:auto;background:#231107}
+.promo .body{padding:24px 26px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:start;background:none;color:light-dark(#9a5a1c,var(--gold2));font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:0}
+.tags .tag+.tag::before{content:"·";margin-right:8px;color:var(--gold)}
+.price{font:700 34px var(--serif);color:light-dark(#8a5a1c,var(--gold2))}
+.price small{font:500 15px Figtree,sans-serif;color:var(--soft)}
+.promo p{margin:0;color:var(--soft)}
+details{border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+details ul{padding-left:18px;margin:6px 0;font-size:15px}
+details p{font-size:15px;margin:8px 0!important}
+.promo .btn{align-self:start;margin-top:8px}
+.filters{display:grid;gap:14px;margin-top:28px}
+.chips{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;margin-inline:-2px;scroll-snap-type:x proximity}
+.chips::-webkit-scrollbar{display:none}
+@media(min-width:900px){.chips{flex-wrap:wrap;overflow:visible}}
+.chips button{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px 0 12px;border-radius:999px;background:light-dark(#fff,#1c130d);color:var(--ink);border:1.5px solid light-dark(#e3d3b8,#4a3726);font-weight:700;font-size:15px;box-shadow:0 1px 2px #0000000f;transition:background .15s,border-color .15s,transform .1s}
+.chips button svg{width:22px;height:22px;flex:none;color:light-dark(#a7741f,var(--gold2))}
+.chips button i{font-style:normal;font-size:12px;font-weight:700;min-width:22px;height:22px;display:inline-grid;place-items:center;border-radius:999px;background:light-dark(#f3e7d3,#3a2a1e);color:light-dark(#7a5418,var(--gold2));padding:0 6px}
+.chips button:hover:not(:disabled){border-color:var(--gold)}
+.chips button:active:not(:disabled){transform:scale(.97)}
+.chips button[aria-pressed=true]{background:linear-gradient(180deg,#3a2414,#231107);color:#f3dfb4;border-color:var(--gold);box-shadow:0 3px 10px #23110740}
+.chips button[aria-pressed=true] svg{color:var(--gold2)}
+.chips button[aria-pressed=true] i{background:var(--gold);color:#231107}
+.chips button:disabled{opacity:.4;cursor:default;box-shadow:none}
+@media(prefers-reduced-motion:reduce){.chips button{transition:none}}
+.sel{position:relative;justify-self:start;width:min(100%,320px)}
+.sel svg{position:absolute;left:14px;top:50%;translate:0 -50%;width:20px;height:20px;color:light-dark(#a7741f,var(--gold2));pointer-events:none}
+.sel::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none;color:var(--soft)}
+#pais{appearance:none;-webkit-appearance:none;width:100%;min-height:46px;border-radius:999px;border:1.5px solid light-dark(#e3d3b8,#4a3726);background:light-dark(#fff,#1c130d);padding:0 42px 0 44px;font-weight:700;cursor:pointer}
+#pais:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.aviso{font-size:13px!important;font-style:italic}
+.aviso-top{font-size:14px;color:var(--soft);margin:10px 0 0;font-style:italic}
+.where{font-size:14px;font-weight:600;color:light-dark(#8a5a1c,var(--gold2))!important}
+.empty{background:var(--card);border-radius:6px;padding:28px;margin-top:24px;font-size:18px}
+.guia{background:var(--card);border-radius:6px;padding:clamp(20px,3vw,36px);margin-top:20px}
+.guia h3{font-size:clamp(26px,3vw,36px)}
+.guia .pais{color:var(--soft);margin:6px 0 20px}
+.meses{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:10px 0 6px}
+.meses div{text-align:center;font-size:13px;font-weight:700;border-radius:8px;padding:10px 0 8px;line-height:1.2}
+.meses span{display:block;font-size:11px;font-weight:500;margin-top:3px}
+.n3{background:var(--red);color:#fff}.n2{background:light-dark(#efd9b4,#5a4128);color:var(--ink)}.n1{background:light-dark(#e9e4dc,#2c221b);color:var(--soft)}
+@media(max-width:600px){.meses{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 28px;margin-top:24px}
+.info h4{margin:0 0 4px;font:700 16px var(--serif);color:light-dark(#8a5a1c,var(--gold2))}
+.info p,.info ul{margin:0;font-size:15.5px}
+.info ul{padding-left:18px}
+.sos{background:var(--bg);border-radius:6px;padding:18px 20px;margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px 28px}
+.sos b{display:block;font:700 15px var(--serif);color:var(--red)}
+.fontes{font-size:13px;color:var(--soft);margin-top:18px}
+.gdica{color:var(--soft);font-style:italic;margin:14px 0 0}
+.guia{position:relative}
+.gfechar{position:absolute;right:16px;top:16px;min-height:40px;padding:0 14px;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.glinks{display:flex;flex-wrap:wrap;gap:6px}
+.glinks a{font-size:14px;font-weight:600;color:light-dark(#8a5a1c,var(--gold2))}
+.capa{position:relative}
+svg.cover{display:block;height:auto}
+.capa.estatica .vias,.capa.estatica .veic,.capa.estatica .rosa,.capa.estatica .rtxt{display:none}
+.rosa{transform-box:view-box;transform-origin:362px 335px;animation:bussola 13s ease-in-out 1.2s infinite}
+@keyframes bussola{0%{transform:rotate(0)}7%{transform:rotate(-30deg)}15%{transform:rotate(21deg)}23%{transform:rotate(-13deg)}31%{transform:rotate(8deg)}39%{transform:rotate(-4deg)}47%{transform:rotate(2deg)}55%,100%{transform:rotate(0)}}
+.capa.parada .rosa{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.rosa{animation:none}}
+.ctas{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:16px max(5vw,16px);background:linear-gradient(0deg,#140a04d9,transparent)}
+.ctas .btn{min-height:48px}
+@media(max-width:600px){.capa .cover{aspect-ratio:4/3;object-position:12% center}.ctas{position:static;gap:8px;background:#231107;padding:14px 16px 4px}.ctas .btn{flex:1 1 40%;justify-content:center;padding:0 10px;font-size:15px}}
+.btn.wa,button.wa{background:transparent;color:light-dark(#7a4f16,var(--gold2));border:1.5px solid var(--gold);gap:8px}
+.ctas .btn.wa{color:#f3e2bf}
+.btn.wa svg,button.wa svg{width:20px;height:20px}
+.wa-top{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2)}
+.wa-top svg{width:24px;height:24px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:999px;background:#1f9d55;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px #0005}
+.wa-float svg{width:32px;height:32px}
+.mbar{display:none}
+@media(max-width:760px){
+ nav:not(.mbar){display:none}
+ .wa-float{display:none}
+ .wa-top{display:none}
+ .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:#231107;border-top:1px solid #c9a35f55;padding-bottom:env(safe-area-inset-bottom,0)}
+ .mbar a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 10px;color:#f3dfb4;text-decoration:none;font-weight:700;font-size:13px;min-height:56px}
+ .mbar a svg{width:22px;height:22px}
+ .mbar a.w{background:var(--gold);color:#231107}
+ body{padding-bottom:64px}
+}
+.ph{position:relative}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag.cd{color:var(--red)}
+.tag.lt{color:#b3261e}
+.factos{font-weight:700;color:var(--ink)!important;font-size:15px}
+.pn{font-size:14px;margin-top:-6px!important}
+.inc{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;padding:0;margin:2px 0}
+.inc li{display:flex;align-items:center;gap:5px;font-size:13.5px;font-weight:600;color:var(--soft)}
+.inc svg{width:20px;height:20px;color:light-dark(#a7741f,var(--gold2))}
+.promo details{margin-top:0;padding-top:4px}
+.promo details+details{border-top:1px solid var(--line)}
+.guia.mini{background:none;padding:6px 0 0;margin:0}
+.guia.mini .meses{grid-template-columns:repeat(6,minmax(0,1fr))}
+.guia.mini .info{grid-template-columns:1fr;gap:12px;margin-top:14px}
+.guia.mini .sos{grid-template-columns:1fr;padding:14px}
+.guia.mini p,.guia.mini li{font-size:14.5px;color:var(--ink)}
+.gd>summary{color:light-dark(#8a5a1c,var(--gold2))}
+.glink{font-size:14.5px;color:var(--soft)!important}.glink a{color:light-dark(#8a5a1c,var(--gold2));font-weight:600}
+.mais summary{color:light-dark(#8a5a1c,var(--gold2));font-size:15px;letter-spacing:.03em}
+.mais .sec{padding:10px 0;border-top:1px solid var(--line)}
+.mais h4{margin:0 0 4px;font:700 18px var(--serif);color:var(--ink)}
+.price sup{font-size:.5em;color:var(--soft);margin-left:1px}
+.gsub{border-top:1px solid var(--line)!important;padding-left:6px}
+.alta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px;padding:12px 16px;border-radius:6px;background:linear-gradient(90deg,#3a2414,#231107);color:#f3dfb4}
+.alta b{font:700 19px var(--serif);margin-right:6px;color:var(--gold2)}
+.alta span{background:#ffffff1a;border:1px solid #c9a35f66;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.tag.alta-t{color:#231107;background:var(--gold);padding:3px 10px;border-radius:2px}
+.promo.destaque{border-color:var(--gold)}
+.promo.chegou{animation:chegou 2.4s ease-out}
+@keyframes chegou{0%,30%{box-shadow:0 0 0 4px var(--gold),0 22px 44px -20px #2a1b1266}100%{box-shadow:0 1px 2px #0000000a,0 12px 32px -18px #2a1b1240}}
+@media(prefers-reduced-motion:reduce){.promo.chegou{animation:none;outline:3px solid var(--gold)}}
+.cartaz{position:absolute;right:12px;bottom:12px;min-height:36px;padding:0 14px;font-size:13px;background:#231107cc;color:#f3e2bf;border:1px solid var(--gold);backdrop-filter:blur(4px)}
+.hot a{font-weight:600;color:var(--red)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts .btn{margin:0}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;max-width:960px}
+.sel.srch::after{display:none}
+.sel.srch input{width:100%;min-height:46px;border-radius:999px;border:1.5px solid light-dark(#e3d3b8,#4a3726);background:light-dark(#fff,#1c130d);padding:0 16px 0 44px;font-weight:600}
+#orc{appearance:none;-webkit-appearance:none;width:100%;min-height:46px;border-radius:999px;border:1.5px solid light-dark(#e3d3b8,#4a3726);background:light-dark(#fff,#1c130d);padding:0 42px 0 44px;font-weight:700;cursor:pointer}
+.sel{width:100%}
+.empty a{font-weight:700;color:var(--red)}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:36px;border-radius:6px;overflow:hidden;background:var(--line)}
+.trust div{background:var(--card);padding:20px 22px}
+.trust b{display:block;font:700 23px var(--serif);color:light-dark(#8a5a1c,var(--gold2))}
+.trust a{color:var(--red);font-weight:700}
+.trust span{font-size:15px;color:var(--soft)}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 32px;margin-top:28px}
+.faq details{border-top:1px solid var(--line);padding:6px 0;margin:0}
+.faq summary{font-weight:700;font-size:17px}
+.faq p{color:var(--soft);margin:0 0 12px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px}
+.send{display:flex;flex-wrap:wrap;gap:10px}
+button.mail{background:var(--red);color:#fff}
+button{display:inline-flex;align-items:center}
+.svl{display:inline-block;margin-top:12px;color:#f3dfb4;font-weight:700;text-decoration:none}
+.btn.line2{border:2px solid var(--gold);color:var(--ink);min-height:44px}
+.note{font-size:14px;color:var(--soft);margin-top:22px}
+
+/* services */
+#servicos{background:var(--sea);color:#fff}
+#servicos .lead{color:#dccdbb}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:40px;background:#ffffff22;border-radius:6px;overflow:hidden}
+.svc div{background:var(--sea);padding:28px 24px}
+.svc svg{width:44px;height:44px;margin-bottom:14px}
+.svc p{margin:8px 0 0;color:#dccdbb;font-size:16px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.facts{display:grid;gap:14px}
+.fact{background:var(--card);border-radius:6px;padding:20px 22px}
+.fact b{display:block;font:700 32px var(--serif);color:light-dark(#8a5a1c,var(--gold2))}
+.fact span{color:var(--soft)}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+@media(max-width:900px){.trust,.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.trust,.svc{grid-template-columns:1fr}}
+
+/* contact */
+#contactos{background:var(--card)}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;margin-top:36px}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+.lines{display:grid;gap:18px;align-content:start}
+.lines div{display:flex;gap:14px;align-items:flex-start}
+.lines svg{flex:none;width:26px;height:26px;color:var(--red);margin-top:2px}
+.lines small{display:block;color:var(--soft);font-size:14px}
+.lines a{font-weight:700;text-decoration:none}
+form{background:var(--bg);border-radius:6px;padding:24px;display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+button{font:inherit;font-weight:600;letter-spacing:.04em;cursor:pointer;border:0;min-height:48px;border-radius:3px;background:var(--red);color:#fff;padding:0 24px;justify-self:start}
+#ok{margin:0;font-size:15px;color:var(--soft)}
+
+.nl{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+@media(max-width:820px){.nl{grid-template-columns:1fr}}
+#newsletter{background:var(--sea);color:#fff}
+#newsletter .lead{color:#dccdbb}
+#nl{background:var(--bg);color:var(--ink)}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:600;font-size:15px;margin-bottom:8px}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;font-weight:600}
+.checks input{min-height:0;width:18px;height:18px;accent-color:var(--red)}
+.checks label:has(input:checked){background:var(--sea);color:#fff;border-color:var(--sea)}
+.consent{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;font-size:14px!important}
+.consent input{min-height:0;width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--red)}
+#nl-msg{margin:0;font-size:15px;color:var(--soft)}
+.priv{margin-top:24px;border-top:1px solid #ffffff22;padding-top:12px}
+.priv p{max-width:80ch;font-size:14px}
+footer{background:#231107;color:#dccdbb;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+footer .brand{margin:0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#topo"><img class="marca" src="img/logo-h.webp" width="560" height="196" alt="Rota das Viagens"></a>
+    <nav>
+      <a href="#promocoes">Promoções</a>
+      <a href="#guias">Guias</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#faq">Perguntas</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="call" href="tel:+351960173287">96 017 32 87</a><a class="wa-top" href="https://wa.me/351960173287" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+  </div>
+</header>
+
+<section class="hero" id="topo">
+  <div class="capa">
+    <svg class="cover" id="capa" viewBox="0 0 1584 672" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Rota das Viagens, desde 2005: rosa dos ventos dourada e pequenos aviões, navios de cruzeiro e autocarros em rota sobre um mapa"><defs><filter id="sh" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="2" dy="5" stdDeviation="2.5" flood-color="#2a1205" flood-opacity=".4"/></filter></defs><image id="capa-img" href="img/capa-base.webp" width="1584" height="672"/><g class="rosa"><image href="img/capa-rosa.webp" x="50" y="23" width="624" height="624"/></g><image class="rtxt" href="img/capa-texto.webp" x="480" y="220" width="400" height="260"/><g class="vias" fill="none" stroke-linecap="round"><path d="M-60 600C150 640 400 640 620 557S900 430 1120 270S1400 60 1660 40" stroke="#d98a4a" stroke-opacity=".35" stroke-width="1.6"/><path d="M640-40C660 120 700 200 985 265S1250 420 1330 455S1500 560 1650 712" stroke="#d98a4a" stroke-opacity=".35" stroke-width="1.6"/><path d="M880-40C1000 40 1060 80 1200 150S1500 240 1660 300" stroke="#d98a4a" stroke-opacity=".35" stroke-width="1.6"/><path d="M860 712C900 560 940 480 1065 512S1300 640 1440 505S1560 300 1660 250" stroke="#d98a4a" stroke-opacity=".35" stroke-width="1.6"/><path d="M430 712C700 470 800 470 928 475S1080 300 1118 270S1200 120 1330-40" stroke="#d98a4a" stroke-opacity=".35" stroke-width="1.6"/><path d="M-60 420C40 470 80 520 60 600S20 680-60 712" stroke="#d98a4a" stroke-opacity=".35" stroke-width="1.6"/><path d="M1040 548C1200 520 1350 560 1620 530" stroke="#f0d8a8" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 7"/><path d="M560 610C760 590 900 620 1100 600S1400 580 1600 600" stroke="#f0d8a8" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 7"/><path d="M900 120C1000 95 1150 150 1300 112S1480 76 1600 92" stroke="#7a3514" stroke-opacity=".35" stroke-width="5"/><path d="M900 120C1000 95 1150 150 1300 112S1480 76 1600 92" stroke="#f3e2bf" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="8 7"/><path d="M1120 428C1240 410 1340 432 1600 410" stroke="#7a3514" stroke-opacity=".35" stroke-width="5"/><path d="M1120 428C1240 410 1340 432 1600 410" stroke="#f3e2bf" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="8 7"/></g><g class="veic" filter="url(#sh)"><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="26s" begin="-3s" repeatCount="indefinite"/><g><g transform="scale(1)" fill="#c8611f" stroke="#8a3d12" stroke-width=".8"><path d="M23 0c0-1.6-2-2.4-5-2.4H6L-5-15h-4.5l5 12.6H-14l-4.2-5H-21l2.6 7.4-2.6 7.4h2.8l4.2-5h9.5l-5 12.6H-5L6 2.4h12c3 0 5-.8 5-2.4z"/></g><animateMotion dur="26s" begin="-3s" repeatCount="indefinite" rotate="auto" path="M-60 600C150 640 400 640 620 557S900 430 1120 270S1400 60 1660 40"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="22s" begin="-12s" repeatCount="indefinite"/><g><g transform="scale(0.9)" fill="#c8611f" stroke="#8a3d12" stroke-width=".8"><path d="M23 0c0-1.6-2-2.4-5-2.4H6L-5-15h-4.5l5 12.6H-14l-4.2-5H-21l2.6 7.4-2.6 7.4h2.8l4.2-5h9.5l-5 12.6H-5L6 2.4h12c3 0 5-.8 5-2.4z"/></g><animateMotion dur="22s" begin="-12s" repeatCount="indefinite" rotate="auto" path="M640-40C660 120 700 200 985 265S1250 420 1330 455S1500 560 1650 712"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="18s" begin="-6s" repeatCount="indefinite"/><g><g transform="scale(0.8)" fill="#c8611f" stroke="#8a3d12" stroke-width=".8"><path d="M23 0c0-1.6-2-2.4-5-2.4H6L-5-15h-4.5l5 12.6H-14l-4.2-5H-21l2.6 7.4-2.6 7.4h2.8l4.2-5h9.5l-5 12.6H-5L6 2.4h12c3 0 5-.8 5-2.4z"/></g><animateMotion dur="18s" begin="-6s" repeatCount="indefinite" rotate="auto" path="M880-40C1000 40 1060 80 1200 150S1500 240 1660 300"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="24s" begin="-17s" repeatCount="indefinite"/><g><g transform="scale(1)" fill="#c8611f" stroke="#8a3d12" stroke-width=".8"><path d="M23 0c0-1.6-2-2.4-5-2.4H6L-5-15h-4.5l5 12.6H-14l-4.2-5H-21l2.6 7.4-2.6 7.4h2.8l4.2-5h9.5l-5 12.6H-5L6 2.4h12c3 0 5-.8 5-2.4z"/></g><animateMotion dur="24s" begin="-17s" repeatCount="indefinite" rotate="auto" path="M860 712C900 560 940 480 1065 512S1300 640 1440 505S1560 300 1660 250"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="20s" begin="-9s" repeatCount="indefinite"/><g><g transform="scale(0.85)" fill="#c8611f" stroke="#8a3d12" stroke-width=".8"><path d="M23 0c0-1.6-2-2.4-5-2.4H6L-5-15h-4.5l5 12.6H-14l-4.2-5H-21l2.6 7.4-2.6 7.4h2.8l4.2-5h9.5l-5 12.6H-5L6 2.4h12c3 0 5-.8 5-2.4z"/></g><animateMotion dur="20s" begin="-9s" repeatCount="indefinite" rotate="auto" path="M430 712C700 470 800 470 928 475S1080 300 1118 270S1200 120 1330-40"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="14s" begin="-2s" repeatCount="indefinite"/><g><g transform="scale(0.8)" fill="#c8611f" stroke="#8a3d12" stroke-width=".8"><path d="M23 0c0-1.6-2-2.4-5-2.4H6L-5-15h-4.5l5 12.6H-14l-4.2-5H-21l2.6 7.4-2.6 7.4h2.8l4.2-5h9.5l-5 12.6H-5L6 2.4h12c3 0 5-.8 5-2.4z"/></g><animateMotion dur="14s" begin="-2s" repeatCount="indefinite" rotate="auto" path="M-60 420C40 470 80 520 60 600S20 680-60 712"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="34s" begin="-5s" repeatCount="indefinite"/><g><g><path d="M-30-1h58l-7 11h-46z" fill="#7a3514"/><path d="M-24-1v-6h44v6z" fill="#f3e2bf"/><path d="M-18-7v-5h32v5z" fill="#f3e2bf"/><path d="M-22-4h40" stroke="#7a3514" stroke-width="1.6" stroke-dasharray="2.5 2.5"/><path d="M-12-12v-4h20v4z" fill="#f3e2bf"/><path d="M4-16v-7h7l1 7z" fill="#c8611f"/></g><animateMotion dur="34s" begin="-5s" repeatCount="indefinite" rotate="auto" path="M1040 548C1200 520 1350 560 1620 530"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="40s" begin="-22s" repeatCount="indefinite"/><g><g><path d="M-30-1h58l-7 11h-46z" fill="#7a3514"/><path d="M-24-1v-6h44v6z" fill="#f3e2bf"/><path d="M-18-7v-5h32v5z" fill="#f3e2bf"/><path d="M-22-4h40" stroke="#7a3514" stroke-width="1.6" stroke-dasharray="2.5 2.5"/><path d="M-12-12v-4h20v4z" fill="#f3e2bf"/><path d="M4-16v-7h7l1 7z" fill="#c8611f"/></g><animateMotion dur="40s" begin="-22s" repeatCount="indefinite" rotate="auto" path="M560 610C760 590 900 620 1100 600S1400 580 1600 600"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="24s" begin="-4s" repeatCount="indefinite"/><g><g><rect x="-24" y="-16" width="48" height="18" rx="4" fill="#c8611f"/><path d="M-20-12h34v7h-34z" fill="#f3e2bf" opacity=".9"/><path d="M-12-12v7M-3-12v7M6-12v7" stroke="#c8611f" stroke-width="2"/><path d="M17-12h5v9h-5z" fill="#f3e2bf" opacity=".9"/><circle cx="-13" cy="3" r="4" fill="#3a1d0c"/><circle cx="13" cy="3" r="4" fill="#3a1d0c"/></g><animateMotion dur="24s" begin="-4s" repeatCount="indefinite" rotate="auto" path="M900 120C1000 95 1150 150 1300 112S1480 76 1600 92"/></g></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="20s" begin="-13s" repeatCount="indefinite"/><g><g><rect x="-24" y="-16" width="48" height="18" rx="4" fill="#c8611f"/><path d="M-20-12h34v7h-34z" fill="#f3e2bf" opacity=".9"/><path d="M-12-12v7M-3-12v7M6-12v7" stroke="#c8611f" stroke-width="2"/><path d="M17-12h5v9h-5z" fill="#f3e2bf" opacity=".9"/><circle cx="-13" cy="3" r="4" fill="#3a1d0c"/><circle cx="13" cy="3" r="4" fill="#3a1d0c"/></g><animateMotion dur="20s" begin="-13s" repeatCount="indefinite" rotate="auto" path="M1120 428C1240 410 1340 432 1600 410"/></g></g></g></svg>
+    <div class="ctas">
+      <a class="btn gold" href="#promocoes">Ver promoções</a>
+      <a class="btn red" href="#contactos">Pedir orçamento</a>
+      <a class="btn wa" href="https://wa.me/351960173287?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20as%20vossas%20viagens."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+    </div>
+  </div>
+  <div class="wrap band">
+    <div class="txt">
+      <h1>A sua próxima viagem começa em Alenquer</h1>
+      <p>Somos uma agência de viagens com loja em Alenquer. Tratamos de tudo, dos voos ao hotel, para que só tenha de fazer a mala.</p>
+      <div class="licence">Desde 2005 · Agência de viagens licenciada · RNAVT 2824</div>
+    </div>
+    <span id="heropics" hidden></span>
+  </div>
+</section>
+
+<section class="band" id="promocoes">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Promoções do momento</h2>
+        <p class="lead">Ofertas com lugares limitados e prazos curtos. Fale connosco para confirmar disponibilidade e preço final.</p>
+        <p class="aviso-top">* Preços por pessoa, de caráter informativo, sujeitos a confirmação no ato da reserva.</p>
+      </div>
+    </div>
+    <div class="alta" id="alta" hidden></div>
+    <div class="filters">
+      <div class="chips" id="chips" role="group" aria-label="Tipo de viagem"></div>
+      <div class="row2">
+      <div class="sel srch"><label for="q" class="sr">Pesquisar</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Pesquisar destino ou hotel"></div>
+      <div class="sel"><label for="pais" class="sr">País</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select id="pais"><option value="">Todos os países</option></select></div>
+      <div class="sel"><label for="orc" class="sr">Orçamento</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5M4 10h9M4 14h9"/></svg><select id="orc"><option value="">Qualquer orçamento</option><option value="1000">Até 1.000€</option><option value="2000">Até 2.000€</option><option value="3000">Até 3.000€</option><option value="99999">Mais de 3.000€</option></select></div>
+      </div>
+    </div>
+    <div class="grid" id="promos"></div>
+    <p id="vazio" class="empty" hidden></p>
+    <div class="trust">
+      <div><b>Desde 2005</b><span>Mais de 20 anos a organizar viagens</span></div>
+      <div><b>RNAVT 2824</b><span>Agência registada no Turismo de Portugal</span></div>
+      <div><b>Fundo de Garantia</b><span>Abrangida pelo Fundo de Garantia de Viagens e Turismo</span></div>
+      <div><b>Avaliações</b><span><a href="https://share.google/knDqNVXMOWsMwwNI4">Ver o que dizem os nossos clientes no Google ›</a></span></div>
+      <div><b>Pagamentos</b><span>Numerário, Multibanco, MB WAY, cartão e transferência bancária</span></div>
+      <div><b>Loja em Alenquer</b><span><a href="https://share.google/knDqNVXMOWsMwwNI4">Praceta d'El Rey, n.º 1, Loja Q · ver no mapa</a></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="guias">
+  <div class="wrap">
+    <h2>Guias de viagem</h2>
+    <p class="lead">Tudo o que convém saber antes de partir: a melhor altura para ir, o clima, documentos, saúde, dinheiro, tomadas, contactos úteis e o que ver e comer.</p>
+    <div class="chips gchips" id="gchips" role="tablist" aria-label="Destino"></div>
+    <p class="gdica">Escolha um destino para abrir o guia.</p>
+    <article id="guia" class="guia" hidden></article>
+    <p class="note">Informação indicativa, revista em dezembro de 2026. Regras de entrada e saúde podem mudar: confirme sempre antes de viajar, e marque a Consulta do Viajante 4 a 6 semanas antes da partida.</p>
+  </div>
+</section>
+
+<section class="band" id="servicos">
+  <div class="wrap">
+    <h2>O que tratamos por si</h2>
+    <p class="lead">Uma só agência para a viagem inteira, com atendimento pessoal na loja, por telefone ou por email.</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band about" id="sobre">
+  <div class="wrap">
+    <div>
+      <h2>Uma agência de proximidade</h2>
+      <p class="lead">A Rota das Viagens é uma agência de viagens licenciada desde 2005, com loja aberta em Alenquer. Ajudamos a escolher o destino, comparamos opções e tratamos da reserva do princípio ao fim, para viagens em família, a dois ou em grupo.</p>
+      <p class="lead">Prefere falar pessoalmente? Passe pela loja na Praceta d'El Rey e conversamos sobre a sua próxima viagem.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Desde 2005</b><span>A organizar viagens há mais de 20 anos</span></div>
+      <div class="fact"><b>RNAVT 2824</b><span>Registo Nacional de Agentes de Viagens e Turismo</span></div>
+      <div class="fact"><b>Alenquer</b><span>Loja física na Praceta d'El Rey, n.º 1, Loja Q</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Como faço uma reserva?</summary><p>Peça-nos um orçamento pelo formulário, por WhatsApp, por telefone ou na loja em Alenquer. Confirmamos a disponibilidade e o preço final e só depois avança a reserva.</p></details>
+      <details><summary>Os preços do site são finais?</summary><p>Não. Os valores têm caráter informativo e carecem sempre de confirmação no ato da reserva, porque dependem da disponibilidade, das datas e das tarifas aéreas do momento.</p></details>
+      <details><summary>Como funcionam o sinal e os pagamentos?</summary><p>O valor do sinal e as datas de pagamento dependem de cada viagem e ficam indicados no orçamento, antes de decidir. Aceitamos numerário, Multibanco, MB WAY, cartão e transferência bancária.</p></details>
+      <details><summary>E se tiver de cancelar?</summary><p>As condições de cancelamento variam de viagem para viagem e são-lhe entregues por escrito antes da reserva. Um seguro de viagem com cobertura de cancelamento pode proteger o valor pago.</p></details>
+      <details><summary>Preciso de seguro de viagem?</summary><p>Recomendamos sempre. Tratamos do seguro adequado ao destino e à duração da viagem; peça-nos uma simulação.</p></details>
+      <details><summary>Que documentos preciso?</summary><p>Depende do destino. Veja os <a href="#guias">guias de viagem</a> e confirme connosco antes de partir.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="newsletter">
+  <div class="wrap nl">
+    <div>
+      <h2>Receba as promoções que lhe interessam</h2>
+      <p class="lead">Inscreva-se na nossa newsletter e escolha o tipo de viagens de que gosta. Só lhe enviamos promoções desses temas, e pode cancelar quando quiser.</p>
+    </div>
+    <form id="nl">
+      <div class="two">
+        <label for="nl-nome">Nome<input id="nl-nome" autocomplete="name"></label>
+        <label for="nl-email">Email<input id="nl-email" type="email" required autocomplete="email"></label>
+      </div>
+      <fieldset>
+        <legend>Que viagens lhe interessam?</legend>
+        <div class="checks" id="nl-tipos"></div>
+      </fieldset>
+      <label for="nl-dest">Algum país ou destino que sonha visitar? (opcional)<input id="nl-dest" placeholder="Ex.: Japão, Cabo Verde, cruzeiros no Mediterrâneo"></label>
+      <label class="consent" for="nl-ok"><input id="nl-ok" type="checkbox" required><span>Aceito receber por email promoções da Rota das Viagens sobre os temas escolhidos. Posso cancelar a qualquer momento pelo link em cada email. Ver a <a href="#privacidade">política de privacidade</a>.</span></label>
+      <button type="submit">Inscrever-me</button>
+      <p id="nl-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="contactos">
+  <div class="wrap">
+    <h2>Fale connosco</h2>
+    <p class="lead">Peça um orçamento sem compromisso. Respondemos o mais depressa possível.</p>
+    <div class="contact">
+      <form id="f">
+        <div class="two">
+          <label for="tipo">Tipo de pedido<select id="tipo"><option>Viagem</option><option>Viagem de grupo</option><option>Seguro de viagem</option><option>Rent-a-car</option><option>Transferes</option><option>Parking no aeroporto</option><option>Cheque-oferta</option></select></label>
+          <label for="dest">Destino ou promoção<input id="dest" placeholder="Ex.: Lapónia, Caraíbas"></label>
+        </div>
+        <fieldset id="datas" hidden>
+          <legend>Datas de partida disponíveis (escolha uma ou mais)</legend>
+          <div class="checks" id="datas-l"></div>
+        </fieldset>
+        <div class="two">
+          <label for="quando">Mês ou datas<input id="quando" placeholder="Ex.: março 2027"></label>
+          <label for="aero">Aeroporto de partida<select id="aero"><option>Lisboa</option><option>Porto</option><option>Faro</option><option>Indiferente</option></select></label>
+        </div>
+        <div class="three">
+          <label for="adultos">Adultos<input id="adultos" type="number" min="1" max="50" value="2" inputmode="numeric"></label>
+          <label for="criancas">Crianças<input id="criancas" type="number" min="0" max="20" value="0" inputmode="numeric"></label>
+          <label for="orcf">Orçamento por pessoa<select id="orcf"><option>Sem preferência</option><option>Até 1.000€</option><option>1.000€ a 2.000€</option><option>2.000€ a 3.000€</option><option>Mais de 3.000€</option></select></label>
+        </div>
+        <div class="two">
+          <label for="nome">Nome<input id="nome" required autocomplete="name"></label>
+          <label for="tel">Telefone ou email<input id="tel" required autocomplete="tel"></label>
+        </div>
+        <label for="pref">Como prefere que o contactemos?<select id="pref"><option>WhatsApp</option><option>Telefone</option><option>Email</option></select></label>
+        <label for="msg">Mensagem (opcional)<textarea id="msg" placeholder="Idades das crianças, tipo de quarto, ocasião especial..."></textarea></label>
+        <label class="consent" for="f-ok"><input id="f-ok" type="checkbox" required><span>Aceito que a Rota das Viagens use estes dados para responder ao meu pedido. Ver a <a href="#privacidade">política de privacidade</a>.</span></label>
+        <div class="send">
+          <button type="submit" class="mail main" data-via="mail">Enviar por email</button>
+          <button type="submit" class="wa alt" data-via="wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>Enviar por WhatsApp</button>
+        </div>
+        <p id="ok" role="status"></p>
+      </form>
+      <div class="lines">
+        <div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span><small>Telefone</small><a href="tel:+351960173287">96 017 32 87</a><small>Chamada para rede móvel nacional</small></span></div>
+        <div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3z"/></svg>
+          <span><small>Email</small><a href="mailto:geral@rotadasviagens.com">geral@rotadasviagens.com</a></span></div>
+        <div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></svg>
+          <span><small>Loja</small><a href="https://share.google/knDqNVXMOWsMwwNI4">Praceta d'El Rey, n.º 1, Loja Q<br>2580-530 Alenquer</a></span></div>
+        <div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>
+          <span><small>Facebook</small><a href="https://www.facebook.com/563568453680476">Rota das Viagens</a></span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<a class="wa-float" href="https://wa.me/351960173287?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20as%20vossas%20viagens." aria-label="Falar connosco por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+<nav class="mbar" aria-label="Contacto rápido">
+  <a href="tel:+351960173287"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Ligar</a>
+  <a class="w" href="https://wa.me/351960173287?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20as%20vossas%20viagens."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a>
+  <a href="#contactos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>Orçamento</a>
+</nav>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="brand" href="#topo"><img class="marca" src="img/logo.webp" width="900" height="374" alt="Rota das Viagens, desde 2005, RNAVT 2824" loading="lazy"></a>
+    <div>Loja: Praceta d'El Rey, n.º 1, Loja Q, 2580-530 Alenquer<br>Rota das Viagens é uma marca de Destinos Autênticos, Unipessoal Lda · RNAVT 2824<br>Sede: Rua da Escola, n.º 27A, Canados, 2580-172 Alenquer · NIF 509093175<br>Todos os preços apresentados têm caráter informativo e carecem de confirmação no ato da reserva.</div>
+    <div><a href="#privacidade">Política de privacidade</a> · <a href="https://www.livroreclamacoes.pt/">Livro de Reclamações</a></div>
+  </div>
+  <details class="wrap priv" id="privacidade">
+    <summary>Política de privacidade</summary>
+    <p>A Destinos Autênticos, Unipessoal Lda, detentora da marca Rota das Viagens (RNAVT 2824), com sede na Rua da Escola, n.º 27A, Canados, 2580-172 Alenquer, é responsável pelos dados que nos envia neste site. Usamos o seu nome, email, telefone e preferências de viagem apenas para responder aos seus pedidos e, se se inscrever na newsletter, para lhe enviar promoções dos temas que escolheu.</p>
+    <p>Não vendemos nem cedemos os seus dados para fins comerciais de terceiros. Pode a qualquer momento pedir acesso, correção ou eliminação dos seus dados, ou cancelar a newsletter, escrevendo para geral@rotadasviagens.com ou pelo link presente em cada email. Tem também o direito de apresentar reclamação à CNPD.</p>
+    <p>Para sabermos que promoções e guias interessam mais aos visitantes, usamos estatísticas anónimas (Umami), sem cookies e sem identificar quem visita o site.</p>
+  </details>
+</footer>
+
+<script>
+{
+const TIPOS=['Praia','Cultura','Escapadas','Cruzeiros','Grupos','Neve'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hoje=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
+const eur=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'€';
+let todas=[],tipo='',pais='';
+const grid=document.getElementById('promos'),chips=document.getElementById('chips'),selP=document.getElementById('pais'),vazio=document.getElementById('vazio');
+const II={voo:['Voo','<path d="M2 16l20-6-20-6 3 6zM5 10h17"/>'],hotel:['Hotel','<path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/>'],refeicoes:['Refeições','<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 0-3 2-3 6h3v12"/>'],transfer:['Transfer','<rect x="3" y="6" width="18" height="10" rx="2"/><path d="M3 11h18M7 19v-3M17 19v-3"/>'],seguro:['Seguro','<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>']};
+const dias=d=>Math.round((new Date(d+'T00:00:00')-new Date(hoje+'T00:00:00'))/864e5);
+const refDe=x=>x.ref||('RV-'+slug(x).slice(0,3).toUpperCase()+'-'+String(x.termina||'').slice(5).replace('-',''));
+const linkDe=x=>'https://rotadasviagens.com/#promo-'+slug(x);
+const waMsg=x=>`https://wa.me/351960173287?text=${encodeURIComponent(`Olá! Tenho interesse nesta promoção:\n▸ ${x.titulo}\n▸ Ref.: ${refDe(x)}${x.preco_desde?`\n▸ Desde ${eur(x.preco_desde)} por pessoa`:''}\n${linkDe(x)}\n\nPodem enviar-me mais informações?`)}`;
+const slug=x=>x.id||nrm(x.titulo).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function card(x){
+  const preco=x.preco_desde?`<small>desde </small>${eur(x.preco_desde)}<sup>*</sup> <small>por pessoa</small>`:esc(x.destaque);
+  const n=dias(x.termina),cd=n<=0?'Último dia':n===1?'Termina amanhã':n<=14?`Termina em ${n} dias`:'';
+  const factos=[x.noites,x.regime,x.partida&&('Partida de '+x.partida)].filter(Boolean).map(esc).join(' · ');
+  const li=a=>a&&a.length?'<ul>'+a.map(v=>`<li>${esc(v)}</li>`).join('')+'</ul>':'';
+  const gl=(x.guias||[]).filter(id=>GUIAS[id]);
+  return `<article class="promo${x.alta?' destaque':''}" id="promo-${esc(slug(x))}" data-i="${todas.indexOf(x)}"><div class="ph"><img src="${esc((x.foto||x.imagem).replace('.jpg','.webp'))}" alt="${esc(x.foto?(x.foto_alt||x.titulo):x.alt)}" loading="lazy" width="${x.foto?(x.foto_w||1200):(x.img_w||720)}" height="${x.foto?(x.foto_h||800):(x.img_h||900)}">${x.foto?`<button type="button" class="cartaz" data-cartaz="${esc(x.imagem.replace('.jpg','.webp'))}" data-foto="${esc(x.foto.replace('.jpg','.webp'))}">Ver cartaz</button>`:''}</div><div class="body"><div class="tags">${x.alta?'<span class="tag alta-t">Em alta</span>':''}<span class="tag">${esc(x.etiqueta)}</span>${cd?`<span class="tag cd">${cd}</span>`:''}${x.ultimos?'<span class="tag lt">Últimos lugares</span>':''}</div><h3>${esc(x.titulo)}</h3>${factos?`<p class="factos">${factos}</p>`:''}
+  <div class="price">${preco}</div>${x.preco_nota?`<p class="pn">${esc(x.preco_nota)}</p>`:''}
+  ${(x.icones||[]).length?`<ul class="inc">${x.icones.filter(k=>II[k]).map(k=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${II[k][1]}</svg>${II[k][0]}</li>`).join('')}</ul>`:''}
+    <p>${esc(x.resumo)}</p>
+  <p class="where">${x.tipos.map(esc).join(' · ')} · ${x.paises.map(esc).join(', ')}</p>
+
+  ${gl.length?`<p class="glink">Guia do destino: ${gl.map(id=>`<a href="#guia-${esc(id)}">${esc(GUIAS[id].nome.replace(/ \(.*\)/,''))}</a>`).join(' · ')}</p>`:''}
+  <details class="mais"><summary>Programa, preços e condições</summary>
+  <div class="sec"><h4>Programa e preços</h4>${x.detalhes_html}</div>
+  ${x.hoteis&&x.hoteis.length?`<div class="sec"><h4>Fotos dos hotéis</h4><ul class="hot">${x.hoteis.map(h=>`<li><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.nome)} › ver fotos</a></li>`).join('')}</ul></div>`:''}
+  ${x.inclui&&x.inclui.length?`<div class="sec"><h4>Inclui</h4>${li(x.inclui)}</div>`:''}
+  ${x.nao_inclui&&x.nao_inclui.length?`<div class="sec"><h4>Não inclui</h4>${li(x.nao_inclui)}</div>`:''}
+  ${x.condicoes?`<div class="sec"><h4>Condições</h4><p>${esc(x.condicoes)}</p></div>`:''}
+  <p class="aviso">Valores de caráter informativo, sujeitos a confirmação no ato da reserva.</p>
+  </details>
+  <div class="acts"><a class="btn red" href="#f" data-d="${esc(x.titulo)}">Pedir esta viagem</a><a class="btn wa" href="${waMsg(x)}" data-w="1">WhatsApp</a></div></div></article>`;
+}
+// Estatísticas: envia eventos para o Umami quando o site estiver alojado (sem cookies)
+const ev=(nome,x,extra)=>{try{const d=Object.assign(x?{promo:x.titulo,destino:x.paises.join(', '),categoria:x.tipos.join(', ')}:{},extra||{});window.umami?.track(nome,d)}catch(e){}};
+const vistas=new Set();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const x=todas[+e.target.dataset.i];if(x&&!vistas.has(x.titulo)){vistas.add(x.titulo);ev('promo_vista',x)}io.unobserve(e.target)}),{threshold:.5});
+grid.addEventListener('toggle',e=>{const a=e.target.closest('.promo');if(a&&e.target.open){const x=todas[+a.dataset.i];if(e.target.classList.contains('gd')||e.target.classList.contains('gsub'))ev('guia_aberto',x,{guia:e.target.querySelector('summary').textContent});else ev('promo_detalhes',x)}},true);
+grid.addEventListener('click',e=>{const cz=e.target.closest('.cartaz');if(cz){const im=cz.parentNode.querySelector('img'),c=im.getAttribute('src')===cz.dataset.cartaz;im.src=c?cz.dataset.foto:cz.dataset.cartaz;im.removeAttribute('width');im.removeAttribute('height');cz.textContent=c?'Ver cartaz':'Ver foto';return}});
+grid.addEventListener('click',e=>{const a=e.target.closest('.promo');if(!a)return;const x=todas[+a.dataset.i];if(e.target.closest('[data-d]'))ev('promo_pedido',x);else if(e.target.closest('[data-w]'))ev('promo_whatsapp',x);else if(e.target.closest('.hot a'))ev('hotel_fotos',x,{hotel:e.target.textContent});else if(e.target.closest('.glinks a'))ev('guia_aberto',x,{guia:e.target.textContent})});
+function draw(){
+  const qq=(document.getElementById('q').value||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),ov=+document.getElementById('orc').value||0;
+  const txt=x=>(x.titulo+' '+x.resumo+' '+x.paises.join(' ')+' '+x.tipos.join(' ')+' '+x.detalhes_html.replace(/<[^>]+>/g,' ')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const lista=todas.filter(x=>(!tipo||x.tipos.includes(tipo))&&(!pais||x.paises.includes(pais))&&(!qq||txt(x).includes(qq))&&(!ov||(ov===99999?(x.preco_desde||0)>3000:(x.preco_desde&&x.preco_desde<=ov))));
+  grid.innerHTML=lista.map(card).join('');grid.querySelectorAll('.promo').forEach(a=>io.observe(a));
+  vazio.hidden=lista.length>0;
+  vazio.innerHTML=(todas.length?'Não há promoções com estes filtros neste momento.':'Novas promoções em breve.')+' <a href="#newsletter" data-avise="1">Avisem-me quando houver</a> ou <a href="#contactos">peça uma proposta à medida</a>.';
+  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tipo));
+}
+const ICO={
+'':'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
+Praia:'<path d="M12 4a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8zM12 12l3 8M3 21h18"/>',
+Cultura:'<path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18"/>',
+Escapadas:'<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3M4 13h16"/>',
+Cruzeiros:'<path d="M5 15l1-5h12l1 5M9 10V6h6v4M3 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/>',
+Grupos:'<circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M2.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5M14 14.5c2.8-.4 5.5 1.3 6.5 4.5"/>',
+Neve:'<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/>'};
+const ico=t=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[t]||ICO['']}</svg>`;
+let ALTA=[];
+const nrm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function emAlta(x){if(!ALTA.length)return null;const ps=x.paises.map(nrm),hay=' '+nrm(x.titulo+' '+x.resumo).replace(/[^a-z0-9]+/g,' ')+' ';return ALTA.find(a=>a.p.some(p=>ps.includes(p))||a.w.some(w=>hay.includes(' '+w.replace(/[^a-z0-9]+/g,' ').trim()+' ')))||null}
+function altaStrip(){const el=document.getElementById('alta'),l=todas.filter(x=>x.alta);el.hidden=!l.length;if(!l.length)return;el.innerHTML=`<b>Em alta esta semana</b>${[...new Set(l.map(x=>x.alta.nome))].map(n=>`<span>${esc(n)}</span>`).join('')}`}
+function setup(){
+  const n=t=>todas.filter(x=>x.tipos.includes(t)).length;
+  chips.innerHTML=`<button type="button" data-t="">${ico('')}Todas<i>${todas.length}</i></button>`+TIPOS.map(t=>`<button type="button" data-t="${esc(t)}" ${n(t)?'':'disabled'}>${ico(t)}${esc(t)}<i>${n(t)}</i></button>`).join('');
+  const ps=[...new Set(todas.flatMap(x=>x.paises))].sort((a,b)=>a.localeCompare(b,'pt'));
+  selP.innerHTML='<option value="">Todos os países</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('');
+  document.getElementById('heropics').innerHTML=todas.slice(0,3).map(x=>`<img src="${esc(x.imagem.replace('.jpg','.webp'))}" alt="${esc(x.titulo)}">`).join('');
+  draw();
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tipo=b.dataset.t;if(tipo)ev('filtro_categoria',null,{categoria:tipo});draw()});
+document.getElementById('q').addEventListener('input',()=>draw());
+document.getElementById('orc').addEventListener('change',()=>draw());
+selP.addEventListener('change',()=>{pais=selP.value;if(pais)ev('filtro_destino',null,{destino:pais});draw()});
+const GUIAS={};let gl=[];
+const MES=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'],NIV={3:'Ótima',2:'Boa',1:'Menos boa'};
+const gch=document.getElementById('gchips'),gbox=document.getElementById('guia');
+function guia(id){
+  const g=GUIAS[id]||gl[0];if(!g)return;
+  gch.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g.id));
+  gbox.innerHTML='<button type="button" class="gfechar" aria-label="Fechar guia">Fechar ✕</button>'+guiaHTML(g);gbox.hidden=false;document.querySelector('.gdica').hidden=true;
+}
+gbox.addEventListener('click',e=>{if(e.target.closest('.gfechar')){gbox.hidden=true;document.querySelector('.gdica').hidden=false;gch.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));if(location.hash.startsWith('#guia-'))history.replaceState(null,'',location.pathname+location.search)}});
+function guiaHTML(g,mini){
+  const li=a=>'<ul>'+a.map(v=>`<li>${esc(v)}</li>`).join('')+'</ul>';
+  const c=g.contactos||{};
+  return `${mini?'':`<h3>${esc(g.nome)}</h3><p class="pais">${esc(g.pais)}</p>`}
+  <h4>Melhor altura para ir</h4>
+  <div class="meses">${g.meses.map((n,i)=>`<div class="n${n}">${MES[i]}<span>${NIV[n]}</span></div>`).join('')}</div>
+  <p>${esc(g.melhor)}</p>
+  <div class="info">
+   <div><h4>Clima</h4><p>${esc(g.clima)}</p></div>
+   <div><h4>Documentos</h4><p>${esc(g.documentos)}</p></div>
+   <div><h4>Saúde</h4><p>${esc(g.saude)}</p></div>
+   <div><h4>Moeda e câmbio</h4><p>${esc(g.moeda)}</p></div>
+   <div><h4>Eletricidade</h4><p>${esc(g.eletricidade)}</p></div>
+   <div><h4>O que visitar</h4>${li(g.visitar)}</div>
+   <div><h4>O que comer</h4>${li(g.comer)}</div>
+  </div>
+  <div class="sos">
+   <div><b>Emergência</b>${esc(c.emergencia)}</div>
+   <div><b>Apoio consular</b>${esc(c.embaixada)}. Em emergência, o Gabinete de Emergência Consular responde em gec@mne.pt. Sem representação portuguesa, qualquer embaixada de um país da UE pode ajudar.</div>
+   <div><b>Hospitais e farmácias</b>${esc(c.hospital)}</div>
+  </div>
+  <p><a class="btn line2" href="#newsletter" data-avise="${esc(g.nome)}">Avisem-me de promoções para ${esc(g.nome)}</a></p>
+  <p class="fontes">Fontes: ${g.fontes.map(f=>`<a href="${esc(f[1])}">${esc(f[0])}</a>`).join(' · ')}</p>`;
+}
+function rota(){const h=location.hash.slice(1);if(h.startsWith('promo-')){let el=document.getElementById(h);if(!el&&(tipo||pais||document.getElementById('q').value||document.getElementById('orc').value)){tipo='';pais='';selP.value='';document.getElementById('q').value='';document.getElementById('orc').value='';draw();el=document.getElementById(h)}if(el){el.classList.remove('chegou');void el.offsetWidth;el.classList.add('chegou');el.scrollIntoView({block:'start'});const x=todas[+el.dataset.i];if(x)ev('promo_link',x)}return}if(h.startsWith('guia-')&&GUIAS[h.slice(5)]){guia(h.slice(5));ev('guia_aberto',null,{guia:GUIAS[h.slice(5)].nome});document.getElementById('guias').scrollIntoView()}}
+gch.addEventListener('click',e=>{const b=e.target.closest('button');if(b){guia(b.dataset.g);ev('guia_aberto',null,{guia:GUIAS[b.dataset.g]?.nome})}});
+window.addEventListener('hashchange',rota);
+const guiasOk=fetch('guias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{gl=d;d.forEach(g=>GUIAS[g.id]=g);gch.innerHTML=d.map(g=>`<button type="button" data-g="${esc(g.id)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>${esc(g.nome.replace(/ \(.*\)/,''))}</button>`).join('')}).catch(()=>{});
+guiasOk.then(()=>fetch('tendencias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{ALTA=(d.destinos||[]).map(x=>({...x,nome:x.nome||x.destino,p:(x.paises||[x.pais]).filter(Boolean).map(nrm),w:(x.palavras||[x.destino]).filter(Boolean).map(nrm)}))}).catch(()=>{})).then(()=>fetch('promos.json',{cache:'no-store'})).then(r=>r.json()).then(d=>{todas=d.filter(x=>x.termina>=hoje).map(x=>({...x,alta:emAlta(x)})).sort((a,b)=>(b.alta?1:0)-(a.alta?1:0));setup();altaStrip();rota()}).catch(()=>{todas=[];setup()});
+
+const nlT=document.getElementById('nl-tipos');
+nlT.innerHTML=['Todas',...TIPOS].map(t=>`<label><input type="checkbox" name="tipo" value="${esc(t)}">${esc(t)}</label>`).join('');
+nlT.addEventListener('change',e=>{if(e.target.value==='Todas')nlT.querySelectorAll('input').forEach(i=>i.checked=e.target.checked);else if(!e.target.checked)nlT.querySelector('input[value=Todas]').checked=false});
+document.getElementById('nl').addEventListener('submit',e=>{
+  e.preventDefault();
+  const tipos=[...nlT.querySelectorAll('input:checked')].map(i=>i.value).filter(v=>v!=='Todas');
+  const m=document.getElementById('nl-msg');
+  if(!tipos.length){m.textContent='Escolha pelo menos um tipo de viagem.';return}
+  ev('newsletter_inscricao',null,{categoria:tipos.join(', ')});
+  m.textContent='Rascunho: neste momento a inscrição ainda não fica guardada. Quando o site estiver ligado ao serviço de newsletter, aqui aparece a confirmação.';
+});
+
+const ic={
+ plane:'<path d="M2 16l20-6-20-6 3 6zM5 10h17" stroke="#e3c48a" stroke-width="2" fill="none" stroke-linejoin="round"/>',
+ bed:'<path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5M7 11.5a1.5 1.5 0 1 0 0-.01" stroke="#e3c48a" stroke-width="2" fill="none" stroke-linecap="round"/>',
+ sun:'<circle cx="12" cy="12" r="4" stroke="#e3c48a" stroke-width="2" fill="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="#e3c48a" stroke-width="2" stroke-linecap="round"/>',
+ gift:'<rect x="3" y="9" width="18" height="12" rx="2" stroke="#e3c48a" stroke-width="2" fill="none"/><path d="M3 13h18M12 9v12M12 9c-2-4-6-4-6-1.5S10 9 12 9c2 0 6-.5 6-1.5S14 5 12 9" stroke="#e3c48a" stroke-width="2" fill="none"/>',
+ group:'<circle cx="8" cy="9" r="3" stroke="#e3c48a" stroke-width="2" fill="none"/><circle cx="16.5" cy="9.5" r="2.5" stroke="#e3c48a" stroke-width="2" fill="none"/><path d="M2.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5M14 14.5c2.8-.4 5.5 1.3 6.5 4.5" stroke="#e3c48a" stroke-width="2" fill="none"/>',
+ car:'<path d="M5 16v2.5M19 16v2.5M3.5 16h17v-4l-2-5.5a1.5 1.5 0 0 0-1.4-1H6.9a1.5 1.5 0 0 0-1.4 1L3.5 12z" stroke="#e3c48a" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M3.5 12h17" stroke="#e3c48a" stroke-width="2"/><circle cx="7.5" cy="14" r=".8" fill="#e3c48a"/><circle cx="16.5" cy="14" r=".8" fill="#e3c48a"/>',
+ van:'<path d="M2.5 16.5V7.5a1.5 1.5 0 0 1 1.5-1.5h11l4.5 4.5 2 1v5h-2M7.5 16.5h7.5" stroke="#e3c48a" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M2.5 11h17M8 6v5M13 6v5" stroke="#e3c48a" stroke-width="2" fill="none"/><circle cx="5.5" cy="16.5" r="2" stroke="#e3c48a" stroke-width="2" fill="none"/><circle cx="17" cy="16.5" r="2" stroke="#e3c48a" stroke-width="2" fill="none"/>',
+ park:'<rect x="3.5" y="3.5" width="17" height="17" rx="3" stroke="#e3c48a" stroke-width="2" fill="none"/><path d="M10 17V7h3.2a3 3 0 0 1 0 6H10" stroke="#e3c48a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+ shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" stroke="#e3c48a" stroke-width="2" fill="none"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#e3c48a" stroke-width="2" fill="none"/>'
+};
+const svc=[
+ ['sun','Férias e pacotes','Praia, neve, cidades e circuitos, com voo, hotel e transferes num só pacote.'],
+ ['plane','Voos','Procuramos as melhores ligações e tarifas para o seu destino.'],
+ ['bed','Alojamento','Hotéis, resorts e pousadas escolhidos à medida da viagem e do orçamento.'],
+ ['car','Rent-a-car','Carro à sua espera no destino, com recolha e entrega onde lhe der mais jeito.','Rent-a-car','Pedir rent-a-car'],
+ ['van','Transferes','Do aeroporto ao hotel e de volta, sem filas nem preocupações à chegada.','Transferes','Pedir transfer'],
+ ['park','Parking no aeroporto','Deixe o carro em segurança no aeroporto enquanto viaja.','Parking no aeroporto','Pedir parking'],
+ ['shield','Seguros de viagem','Viaje descansado com um seguro adequado ao destino e à duração.','Seguro de viagem','Pedir simulação'],
+ ['gift','Cheque-oferta','Ofereça uma viagem no Natal ou num aniversário, com o valor à sua escolha.','Cheque-oferta','Pedir cheque-oferta'],
+ ['group','Viagens de grupo','Família, amigos, empresas ou associações: organizamos a viagem do grupo.','Viagem de grupo','Pedir orçamento de grupo']
+];
+document.getElementById('svc').innerHTML=svc.map(s=>`<div><svg viewBox="0 0 24 24" aria-hidden="true">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p>${s[3]?`<a class="svl" href="#contactos" data-tipo="${s[3]}">${s[4]} ›</a>`:''}</div>`).join('');
+
+const MESES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const fdata=d=>{const [y,m,dd]=d.split('-');return `${+dd} ${MESES[+m-1]} ${y}`};
+function datasDe(x){
+  let l=x.partidas||[];
+  if(x.partidas_diarias_ate){l=[];const d=new Date(hoje+'T12:00:00');d.setDate(d.getDate()+1);while(true){const s=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(s>x.partidas_diarias_ate)break;l.push(s);d.setDate(d.getDate()+1)}}
+  return l.filter(d=>d>=hoje);
+}
+function mostraDatas(x){
+  const fs=document.getElementById('datas'),l=x?datasDe(x):[];
+  fs.hidden=!l.length;
+  document.getElementById('datas-l').innerHTML=l.map(d=>`<label><input type="checkbox" name="partida" value="${esc(fdata(d))}">${esc(fdata(d))}</label>`).join('');
+}
+let promoSel=null;
+document.getElementById('dest').addEventListener('input',()=>{promoSel=null;mostraDatas(null)});
+document.getElementById('promos').addEventListener('click',e=>{const a=e.target.closest('[data-d]');if(a){promoSel=todas[+a.closest('.promo').dataset.i];document.getElementById('dest').value=a.dataset.d;document.getElementById('tipo').value='Viagem';mostraDatas(todas[+a.closest('.promo').dataset.i])}});
+document.getElementById('svc').addEventListener('click',e=>{const a=e.target.closest('[data-tipo]');if(a)document.getElementById('tipo').value=a.dataset.tipo});
+
+document.addEventListener('click',e=>{const a=e.target.closest('[data-avise]');if(!a)return;const v=a.dataset.avise;if(v&&v!=='1')document.getElementById('nl-dest').value=v;ev('avisem_me',null,{destino:v})});
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const via=e.submitter?.dataset.via||'mail';
+  const v=id=>document.getElementById(id).value.trim();
+  const ps=promoSel&&v('dest')===promoSel.titulo?promoSel:null;
+  const body=`Pedido de orçamento (${v('tipo')})\n${ps?`Promoção: ${ps.titulo}\nRef.: ${refDe(ps)}\nLink: ${linkDe(ps)}\n`:`Destino: ${v('dest')||'-'}\n`}Datas de partida: ${[...document.querySelectorAll('#datas-l input:checked')].map(i=>i.value).join(', ')||'-'}\nMês/datas: ${v('quando')||'-'}\nPartida: ${v('aero')}\nAdultos: ${v('adultos')} · Crianças: ${v('criancas')}\nOrçamento por pessoa: ${v('orcf')}\nNome: ${v('nome')}\nContacto: ${v('tel')} (prefere ${v('pref')})\n${v('msg')?'\n'+v('msg'):''}`;
+  ev('orcamento_enviado',null,{destino:v('dest'),categoria:v('tipo'),via});
+  const url=via==='wa'?'https://wa.me/351960173287?text='+encodeURIComponent(body):'mailto:geral@rotadasviagens.com?subject='+encodeURIComponent('Pedido de orçamento: '+(ps?ps.titulo+' ('+refDe(ps)+')':(v('dest')||v('tipo'))))+'&body='+encodeURIComponent(body);
+  const w=window.open(url,'_blank');if(!w)location.href=url;
+  document.getElementById('ok').textContent='Se nada abrir, ligue-nos para o 96 017 32 87, envie WhatsApp para o mesmo número ou escreva para geral@rotadasviagens.com.';
+});
+
+}
+
+(()=>{const sv=document.getElementById('capa');if(!sv)return;const cap=sv.closest('.capa');
+const rm=matchMedia('(prefers-reduced-motion: reduce)'),mob=matchMedia('(max-width:600px)');
+const vb=()=>sv.setAttribute('viewBox',mob.matches?'83 0 896 672':'0 0 1584 672');vb();mob.addEventListener?.('change',vb);
+let vis=true;const est=()=>{const r=rm.matches;cap.classList.toggle('estatica',r);document.getElementById('capa-img').setAttribute('href',r?'img/capa.webp':'img/capa-base.webp');(r||!vis)?sv.pauseAnimations():sv.unpauseAnimations();cap.classList.toggle('parada',!vis)};
+est();rm.addEventListener?.('change',est);
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{vis=e[0].isIntersecting;est()}).observe(sv);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+[
+ {
+  "titulo": "Réveillon em Porto de Galinhas, Brasil",
+  "imagem": "img/porto.jpg",
+  "alt": "Praia tropical com fogo de artifício, Réveillon em Porto de Galinhas",
+  "etiqueta": "Partidas 25 e 28 dez",
+  "preco_desde": 1830,
+  "destaque": null,
+  "resumo": "Passagem de ano com os pés na areia, entre praias e piscinas naturais. Voos TAP, últimos lugares.",
+  "detalhes_html": "<p><b>Partida a 25 de dezembro</b> (desde, por pessoa)</p><ul><li>Pousada Amada Terra: 1.830€</li><li>Pousada Recanto dos Corais: 1.986€</li><li>Pousada Recanto do Lobo: 2.051€</li><li>Tabaobi Smart Hotel: 2.083€</li><li>Porto Alto Resort: 2.600€</li></ul><p><b>Partida a 28 de dezembro</b> (desde, por pessoa)</p><ul><li>Pousada Amada Terra: 1.949€</li><li>Pousada Recanto dos Corais: 2.059€</li><li>Pousada Recanto do Lobo: 2.137€</li><li>Tabaobi Smart Hotel: 2.285€</li><li>Porto Alto Resort: 2.815€</li></ul>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "Brasil"
+  ],
+  "termina": "2026-12-28",
+  "guias": [
+   "porto-de-galinhas"
+  ],
+  "noites": null,
+  "regime": "Alojamento e pequeno-almoço",
+  "partida": null,
+  "preco_nota": "por pessoa em quarto duplo",
+  "ultimos": true,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes"
+  ],
+  "inclui": [
+   "Voos TAP",
+   "Alojamento na pousada ou hotel escolhido",
+   "Pequeno-almoço"
+  ],
+  "nao_inclui": [],
+  "condicoes": "Tarifas dinâmicas e não reembolsáveis, sujeitas a alteração até à confirmação da reserva. Lugares limitados, sujeitos a disponibilidade.",
+  "partidas": [
+   "2026-12-25",
+   "2026-12-28"
+  ],
+  "img_w": 720,
+  "img_h": 960,
+  "hoteis": [
+   {
+    "nome": "Pousada Amada Terra",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pousada+Amada+Terra%2C+Porto+de+Galinhas"
+   },
+   {
+    "nome": "Pousada Recanto dos Corais",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pousada+Recanto+dos+Corais%2C+Porto+de+Galinhas"
+   },
+   {
+    "nome": "Pousada Recanto do Lobo",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pousada+Recanto+do+Lobo%2C+Porto+de+Galinhas"
+   },
+   {
+    "nome": "Tabaobí Smart Hotel",
+    "url": "https://www.google.com/maps/search/?api=1&query=Tabaob%C3%AD+Smart+Hotel%2C+Porto+de+Galinhas"
+   },
+   {
+    "nome": "Porto Alto Resort",
+    "url": "https://www.google.com/maps/search/?api=1&query=Porto+Alto+Resort%2C+Porto+de+Galinhas"
+   }
+  ]
+ },
+ {
+  "titulo": "Férias 2027 com upgrade grátis",
+  "imagem": "img/ferias.jpg",
+  "alt": "Praia das Caraíbas ao pôr do sol com um presente",
+  "etiqueta": "Reservas até 31 dez",
+  "preco_desde": null,
+  "destaque": "Quality grátis",
+  "resumo": "Reserve já as férias de 2027 e ganhe a gama Quality, mais um desconto até 125€ por pessoa.",
+  "detalhes_html": "<p><b>Destinos:</b> Caraíbas Mexicanas, República Dominicana, Jamaica, Ilha Margarita e Zanzibar.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "México",
+   "República Dominicana",
+   "Jamaica",
+   "Venezuela",
+   "Tanzânia"
+  ],
+  "termina": "2026-12-31",
+  "guias": [
+   "caraibas-mexicanas",
+   "republica-dominicana",
+   "jamaica",
+   "ilha-margarita",
+   "zanzibar"
+  ],
+  "noites": null,
+  "regime": "Conforme o hotel escolhido",
+  "partida": null,
+  "preco_nota": null,
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Gama Quality oferecida: reserva de lugar, check-in e embarque prioritários",
+   "Fast Track no aeroporto de Lisboa",
+   "Set de conforto no voo de partida",
+   "2 bebidas alcoólicas e refrigerantes ilimitados durante a refeição",
+   "Transferes diretos",
+   "Wi-Fi eSIM",
+   "Seguro Plus",
+   "Desconto de 100€ por pessoa (Quality) ou 125€ por pessoa (Absolut)"
+  ],
+  "nao_inclui": [
+   "Gama Absolut: mais 100€"
+  ],
+  "condicoes": "Novas reservas de 9 a 31 de dezembro de 2026, para partidas em 2027. Não acumulável com outras promoções.",
+  "img_w": 720,
+  "img_h": 900
+ },
+ {
+  "titulo": "Natal na Lapónia",
+  "imagem": "img/laponia.jpg",
+  "alt": "Trenó puxado por renas na neve sob a aurora boreal",
+  "etiqueta": "Válido até 16 dez",
+  "preco_desde": 3435,
+  "destaque": null,
+  "resumo": "5 dias na Aldeia do Pai-Natal: renas, huskies, motas de neve, auroras boreais e o próprio Pai-Natal.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Helsínquia, noite junto ao aeroporto</li><li>Dia 2: Rovaniemi e Santa Park, com almoço e encontro com o Pai-Natal</li><li>Dia 3: quinta de renas, trenó, travessia do Círculo Polar Ártico e tour das auroras boreais</li><li>Dia 4: Husky Safari e motas de neve</li><li>Dia 5: regresso a Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.490€ / 3.435€</li><li>Criança com menos de 12 anos em cama extra: 1.020€ / 1.765€</li><li>Criança 12 a 14 anos em cama extra: 1.170€ / 2.115€</li></ul>",
+  "tipos": [
+   "Escapadas",
+   "Neve"
+  ],
+  "paises": [
+   "Finlândia"
+  ],
+  "termina": "2026-12-16",
+  "guias": [
+   "laponia"
+  ],
+  "noites": "4 noites",
+  "regime": "Pequeno-almoço e 2 almoços",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, pacote completo",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos Finnair em classe V com taxas (pacote completo)",
+   "1 noite junto ao aeroporto de Helsínquia",
+   "3 noites em quarto standard com pequeno-almoço",
+   "Transferes",
+   "Santa Park e Santa Claus Safari, ambos com almoço",
+   "Tour das Auroras Boreais, Husky Safari e motas de neve",
+   "Equipamento para todas as excursões",
+   "Seguro multiviagens"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos",
+   "Tours extra, noite em iglu de vidro e jantares temáticos (opcionais)"
+  ],
+  "condicoes": "Partidas diárias até 16 de dezembro de 2026. A ordem das atividades pode ser alterada.",
+  "partidas_diarias_ate": "2026-12-16",
+  "img_w": 720,
+  "img_h": 900,
+  "hoteis": [
+   {
+    "nome": "Scandic Aviacongress (ou similar), Helsínquia",
+    "url": "https://www.google.com/maps/search/?api=1&query=Scandic+Aviacongress%2C+Vantaa"
+   },
+   {
+    "nome": "Santa's Hotel Santa Claus (ou similar), Rovaniemi",
+    "url": "https://santashotels.fi/en/hotels/rovaniemi-hotel-santa-claus/"
+   }
+  ]
+ }
+]

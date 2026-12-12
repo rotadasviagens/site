@@ -1,0 +1,377 @@
+[
+ {
+  "id": "porto-de-galinhas",
+  "nome": "Porto de Galinhas",
+  "pais": "Brasil",
+  "meses": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3
+  ],
+  "melhor": "Setembro a março, com sol e pouca chuva. De abril a julho é a época das chuvas.",
+  "clima": "Tropical, quente todo o ano, com cerca de 25 a 30 °C e mar a cerca de 27 °C. As chuvas concentram-se entre abril e julho, normalmente em aguaceiros curtos.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para estadias de turismo até 90 dias.",
+  "saude": "O Brasil recomenda a vacina contra a febre amarela a quem viaja para o país, tomada pelo menos 10 dias antes. Há dengue: use repelente. Beba água engarrafada.",
+  "moeda": "Real brasileiro (BRL). Cartões aceites em quase todo o lado; leve algum dinheiro para praias e jangadas.",
+  "eletricidade": "Tomadas tipo N (e C). Em Pernambuco a corrente é de 220 V. As fichas portuguesas mais finas costumam entrar, mas leve um adaptador.",
+  "visitar": [
+   "Piscinas naturais, de jangada, na maré baixa",
+   "Praia de Muro Alto, de águas calmas",
+   "Pontal de Maracaípe, com passeio para ver cavalos-marinhos",
+   "Praia dos Carneiros e a Igrejinha de São Benedito",
+   "Recife e Olinda (património mundial), a cerca de uma hora"
+  ],
+  "comer": [
+   "Peixe e marisco grelhados na praia",
+   "Tapioca recheada",
+   "Caldinho de feijão ou de peixe",
+   "Bolo de rolo e cartola (banana com queijo e canela)"
+  ],
+  "fontes": [
+   [
+    "Ministério da Saúde do Brasil, vacinação de viajantes",
+    "https://www.gov.br/saude/pt-br/vacinacao/viajantes"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "SAMU (ambulância) 192 · Polícia 190 · Bombeiros 193",
+   "embaixada": "Embaixada de Portugal em Brasília e rede consular no Brasil",
+   "hospital": "Para casos graves, os hospitais de referência ficam no Recife (por exemplo, o Real Hospital Português), a cerca de uma hora. Em Porto de Galinhas há farmácias na vila."
+  }
+ },
+ {
+  "id": "laponia",
+  "nome": "Lapónia (Rovaniemi)",
+  "pais": "Finlândia",
+  "meses": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a março para neve, Pai-Natal, huskies e auroras boreais. No verão há o sol da meia-noite. Maio e outubro são meses de transição, sem neve firme.",
+  "clima": "Inverno muito frio: em dezembro e janeiro são comuns -10 a -25 °C, e há poucas horas de luz por dia. Leve roupa térmica por camadas, gorro, luvas e botas impermeáveis.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença. Não há vacinas especiais. Cuidado com o frio nas mãos, pés e cara das crianças.",
+  "moeda": "Euro. Pagamentos com cartão em quase todo o lado.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Aldeia do Pai-Natal e linha do Círculo Polar Ártico",
+   "Santa Park, dentro de uma montanha",
+   "Museu Arktikum",
+   "Quintas de renas e passeios de trenó com huskies",
+   "Observação de auroras boreais longe das luzes da cidade"
+  ],
+  "comer": [
+   "Sopa de salmão (lohikeitto)",
+   "Salteado de rena com puré e arandos",
+   "Pão de centeio e bolos de mirtilo",
+   "Bebidas quentes à volta da fogueira (kota)"
+  ],
+  "fontes": [
+   [
+    "Visit Rovaniemi",
+    "https://www.visitrovaniemi.fi/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral) · Linha de aconselhamento médico 116 117",
+   "embaixada": "Embaixada de Portugal em Helsínquia",
+   "hospital": "Hospital Central da Lapónia (Lapin keskussairaala), em Rovaniemi. Farmácias (apteekki) no centro da cidade."
+  }
+ },
+ {
+  "id": "caraibas-mexicanas",
+  "nome": "Caraíbas Mexicanas (Cancún e Riviera Maya)",
+  "pais": "México",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a abril, com tempo seco e calor agradável. A época de furacões vai de junho a novembro, mais provável de agosto a outubro. Entre a primavera e o fim do verão pode haver sargaço nalgumas praias.",
+  "clima": "Tropical, entre cerca de 24 e 33 °C ao longo do ano. Mais húmido e chuvoso no verão e no outono.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para turismo. A autorização de turista (FMM) é eletrónica e tratada à chegada ou online.",
+  "saude": "Há dengue: use repelente. Beba só água engarrafada. Recomenda-se seguro de viagem com boa cobertura médica.",
+  "moeda": "Peso mexicano (MXN). O dólar é aceite nas zonas turísticas, mas pagar em pesos costuma sair mais barato.",
+  "eletricidade": "Tomadas tipo A e B (fichas planas), 127 V. Leve adaptador.",
+  "visitar": [
+   "Chichén Itzá, uma das maravilhas do mundo moderno",
+   "Ruínas de Tulum junto ao mar",
+   "Cenotes para nadar",
+   "Playa del Carmen e a Quinta Avenida",
+   "Ilha Mujeres e Cozumel"
+  ],
+  "comer": [
+   "Tacos e cochinita pibil (porco à moda do Iucatão)",
+   "Ceviche e peixe à Tikin Xic",
+   "Guacamole com totopos",
+   "Marquesitas (crepe estaladiço)"
+  ],
+  "fontes": [
+   [
+    "Instituto Nacional de Migração do México (FMM)",
+    "https://www.inm.gob.mx/fmme/publico/en/solicitud.html"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Embaixada de Portugal na Cidade do México",
+   "hospital": "Hospitais privados em Cancún e Playa del Carmen, como o Hospiten Cancún. Farmácias em todas as zonas turísticas."
+  }
+ },
+ {
+  "id": "republica-dominicana",
+  "nome": "República Dominicana (Punta Cana)",
+  "pais": "República Dominicana",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a abril, a época seca. Junho a novembro é época de furacões, mais provável de agosto a outubro. De janeiro a março há baleias-de-bossa em Samaná.",
+  "clima": "Tropical, entre cerca de 25 e 32 °C todo o ano, com mar quente. Aguaceiros curtos são frequentes no verão.",
+  "documentos": "Passaporte válido. É obrigatório preencher o e-Ticket de entrada e saída, no site oficial da Migração, antes do voo.",
+  "saude": "Há dengue: use repelente. Beba água engarrafada. Recomenda-se seguro de viagem.",
+  "moeda": "Peso dominicano (DOP). O dólar é muito aceite em hotéis e excursões.",
+  "eletricidade": "Tomadas tipo A e B (fichas planas), 110–120 V. Leve adaptador.",
+  "visitar": [
+   "Ilha Saona, de catamarã",
+   "Zona Colonial de Santo Domingo (património mundial)",
+   "Hoyo Azul, em Cap Cana",
+   "Península de Samaná e as baleias (janeiro a março)",
+   "Praias de Bávaro e Macao"
+  ],
+  "comer": [
+   "La bandera (arroz, feijão e carne)",
+   "Mangú (puré de banana-pão) ao pequeno-almoço",
+   "Sancocho (guisado de carnes)",
+   "Peixe frito com tostones"
+  ],
+  "fontes": [
+   [
+    "Migração da República Dominicana: e-Ticket",
+    "https://migracion.gob.do/en/e-ticket-electronic-ticket-of-entry-and"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Representação portuguesa competente: ver a lista oficial abaixo",
+   "hospital": "Hospitais privados na zona de Bávaro e Punta Cana, como o Hospiten Bávaro. Farmácias junto aos hotéis e centros comerciais."
+  }
+ },
+ {
+  "id": "jamaica",
+  "nome": "Jamaica",
+  "pais": "Jamaica",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a abril, com tempo seco e sol. Junho a novembro é época de furacões, mais provável de agosto a outubro.",
+  "clima": "Tropical, cerca de 27 a 32 °C na costa durante todo o ano. Mais fresco nas Blue Mountains.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para estadias de turismo curtas.",
+  "saude": "Há dengue: use repelente. Recomenda-se seguro de viagem e água engarrafada.",
+  "moeda": "Dólar jamaicano (JMD). O dólar americano é aceite em muitos sítios turísticos.",
+  "eletricidade": "Tomadas tipo A e B (fichas planas), 110 V. Leve adaptador.",
+  "visitar": [
+   "Cascatas de Dunn's River, em Ocho Rios",
+   "Seven Mile Beach e as falésias de Negril (pôr do sol no Rick's Café)",
+   "Blue Mountains e as plantações de café",
+   "Montego Bay",
+   "Museu Bob Marley, em Kingston"
+  ],
+  "comer": [
+   "Frango jerk",
+   "Ackee com bacalhau (prato nacional)",
+   "Patties (empadas)",
+   "Café Blue Mountain"
+  ],
+  "fontes": [
+   [
+    "Visit Jamaica",
+    "https://www.visitjamaica.com/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Polícia 119 · Ambulância e bombeiros 110",
+   "embaixada": "Representação portuguesa competente: ver a lista oficial abaixo",
+   "hospital": "Cornwall Regional Hospital, em Montego Bay. Os hotéis indicam a clínica privada mais próxima."
+  }
+ },
+ {
+  "id": "ilha-margarita",
+  "nome": "Ilha Margarita",
+  "pais": "Venezuela",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "melhor": "Boa quase todo o ano. De janeiro a maio é o período mais seco e com mais vento, ótimo para kitesurf em El Yaque.",
+  "clima": "Quente e seco, à volta de 27 a 32 °C todo o ano, com brisa constante e poucas chuvas.",
+  "documentos": "Passaporte válido. Antes de reservar, confirme as regras de entrada e os conselhos aos viajantes no Portal das Comunidades Portuguesas.",
+  "saude": "Recomenda-se a Consulta do Viajante, seguro de viagem com cobertura médica e água engarrafada.",
+  "moeda": "Bolívar (VES), mas o dólar americano em notas é muito usado. Leve notas pequenas.",
+  "eletricidade": "Tomadas tipo A e B (fichas planas), 120 V. Leve adaptador.",
+  "visitar": [
+   "Playa El Agua e Playa Parguito",
+   "Laguna de La Restinga, de barco entre mangais",
+   "Castelo de San Carlos Borromeo, em Pampatar",
+   "Pôr do sol em Juan Griego",
+   "El Yaque, para windsurf e kitesurf"
+  ],
+  "comer": [
+   "Empanadas de cação",
+   "Arepas",
+   "Pabellón criollo (arroz, feijão preto e carne desfiada)",
+   "Peixe fresco à beira-mar"
+  ],
+  "fontes": [
+   [
+    "Portal das Comunidades Portuguesas: conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Embaixada de Portugal em Caracas",
+   "hospital": "Hospital e clínicas privadas em Porlamar. Leve medicamentos habituais de casa, pois podem faltar."
+  }
+ },
+ {
+  "id": "zanzibar",
+  "nome": "Zanzibar",
+  "pais": "Tanzânia",
+  "meses": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3
+  ],
+  "melhor": "Junho a outubro (seco e mais fresco) e dezembro a fevereiro (quente). Evite abril e maio, a época das grandes chuvas.",
+  "clima": "Tropical, entre cerca de 25 e 32 °C. Grandes chuvas em abril e maio, chuvas curtas em novembro.",
+  "documentos": "Passaporte válido. Os portugueses precisam de visto, pedido online (eVisa) antes da viagem. Desde outubro de 2026 é obrigatório o seguro oficial de entrada (cerca de 44 dólares por adulto), mesmo com outro seguro.",
+  "saude": "Há risco de malária: fale com a Consulta do Viajante sobre prevenção. O certificado de febre amarela pode ser pedido a quem chega de país de risco (por exemplo, com escala longa no Quénia ou na Etiópia). Use repelente e beba água engarrafada.",
+  "moeda": "Xelim tanzaniano (TZS). O dólar americano é muito aceite; leve notas recentes e em bom estado.",
+  "eletricidade": "Tomadas tipo G (três pinos, como no Reino Unido), 230 V. Leve adaptador.",
+  "visitar": [
+   "Stone Town (património mundial)",
+   "Ilha Prisão e as tartarugas gigantes",
+   "Floresta de Jozani e os macacos colobos-vermelhos",
+   "Praias de Nungwi e Kendwa",
+   "Tour das especiarias e mergulho em Mnemba"
+  ],
+  "comer": [
+   "Mercado noturno dos jardins de Forodhani",
+   "Pizza de Zanzibar",
+   "Urojo (sopa de Zanzibar)",
+   "Peixe e polvo com especiarias e leite de coco"
+  ],
+  "fontes": [
+   [
+    "ATTA: seguro obrigatório na Tanzânia e Zanzibar",
+    "https://atta.travel/resource/tanzania-s-mandatory-travel-insurance-implementation-update.html"
+   ],
+   [
+    "eVisa oficial da Tanzânia",
+    "https://visa.immigration.go.tz/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral) · Ambulância 114 · Bombeiros 115",
+   "embaixada": "Representação portuguesa competente: ver a lista oficial abaixo",
+   "hospital": "Hospital Mnazi Mmoja, em Stone Town, e clínicas privadas na cidade. Leve a medicação contra a malária e um pequeno kit de farmácia."
+  }
+ }
+]
