@@ -1101,5 +1101,168 @@
    "embaixada": "Embaixada de Portugal em Paris (confirmar na lista oficial)",
    "hospital": "Grand Hôpital de l'Est Francilien (Jossigny), perto do parque."
   }
+ },
+ {
+  "id": "egipto",
+  "nome": "Egipto",
+  "pais": "Egipto",
+  "meses": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "melhor": "Outubro a abril, com temperaturas agradáveis para visitar templos e o deserto. No verão o calor em Luxor e Assuão é extremo.",
+  "clima": "Inverno seco e soalheiro, 20 a 26 °C de dia e noites frescas (5 a 12 °C) no Cairo e no deserto. Leve roupa leve, um agasalho, chapéu e protetor solar.",
+  "documentos": "Passaporte válido pelo menos 6 meses após o regresso. Visto obrigatório (tratado pelo operador e pago no destino, conforme o programa).",
+  "saude": "Beba apenas água engarrafada. Leve repelente e medicação habitual. Consulte uma consulta do viajante antes de partir.",
+  "moeda": "Libra egípcia (EGP). Euros e cartões aceites em muitos hotéis; leve notas pequenas para gorjetas.",
+  "eletricidade": "Tomadas tipo C e F, 220 V, iguais às portuguesas.",
+  "visitar": [
+   "Pirâmides de Gizé e Esfinge",
+   "Templos de Karnak e Luxor",
+   "Vale dos Reis",
+   "Templos de Edfu e Kom Ombo",
+   "Templo de Philae e passeio de feluca em Assuão",
+   "Abu Simbel (opcional)",
+   "Grande Museu Egípcio (opcional)"
+  ],
+  "comer": [
+   "Koshari",
+   "Ful medames",
+   "Falafel (ta'meya)",
+   "Chá de hibisco (karkadé)"
+  ],
+  "fontes": [
+   [
+    "Portal das Comunidades – Conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "122 (polícia) • 123 (ambulância)",
+   "embaixada": "Embaixada de Portugal no Cairo (confirmar na lista oficial)",
+   "hospital": "As Salam International Hospital, no Cairo."
+  }
+ },
+ {
+  "id": "marrocos",
+  "nome": "Marrocos – Cidades Imperiais",
+  "pais": "Marrocos",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   3,
+   2
+  ],
+  "melhor": "Março a maio e setembro a novembro. No verão Marraquexe e Fez são muito quentes.",
+  "clima": "Primavera e outono amenos (20 a 28 °C). Inverno com dias agradáveis e noites frias. Leve roupa leve e um agasalho, e roupa que cubra ombros e joelhos para visitas religiosas.",
+  "documentos": "Passaporte válido pelo menos 6 meses. Não precisa de visto para estadias turísticas até 90 dias.",
+  "saude": "Beba água engarrafada. Não há vacinas obrigatórias.",
+  "moeda": "Dirham marroquino (MAD). Só pode ser trocado em Marrocos; há multibancos nas cidades.",
+  "eletricidade": "Tomadas tipo C e E, 220 V.",
+  "visitar": [
+   "Medina de Fez e as suas medersas",
+   "Praça Jemaa el-Fna, Marraquexe",
+   "Jardins Majorelle",
+   "Mesquita Hassan II (exterior), Casablanca",
+   "Rabat: Torre Hassan e Mausoléu de Mohamed V",
+   "Meknes, cidade imperial"
+  ],
+  "comer": [
+   "Tajine",
+   "Cuscuz",
+   "Pastilla",
+   "Chá de menta"
+  ],
+  "fontes": [
+   [
+    "Visit Morocco (turismo oficial)",
+    "https://www.visitmorocco.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "19 (polícia) • 15 (bombeiros/ambulância)",
+   "embaixada": "Embaixada de Portugal em Rabat (confirmar na lista oficial)",
+   "hospital": "Clínicas privadas em Marraquexe e Casablanca (o seguro de viagem indica a rede)."
+  }
+ },
+ {
+  "id": "sardenha",
+  "nome": "Sardenha",
+  "pais": "Itália",
+  "meses": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Junho a setembro para praia. Junho e setembro são menos cheios e mais baratos.",
+  "clima": "Verão quente e seco, 28 a 32 °C, mar transparente. Leve roupa de praia, protetor solar e calçado para rochas.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo F e L, 230 V (as fichas portuguesas encaixam nas tipo F).",
+  "visitar": [
+   "Praias da Costa Esmeralda",
+   "Arquipélago de La Maddalena",
+   "Castelsardo",
+   "Alghero e a sua cidade velha",
+   "Nuraghe Su Nuraxi (UNESCO)",
+   "Cagliari"
+  ],
+  "comer": [
+   "Culurgiones (massa recheada)",
+   "Pane carasau",
+   "Porceddu (leitão assado)",
+   "Seadas com mel"
+  ],
+  "fontes": [
+   [
+    "Sardegna Turismo",
+    "https://www.sardegnaturismo.it/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Roma (confirmar na lista oficial)",
+   "hospital": "Ospedale di Olbia e Ospedale Civile di Sassari."
+  }
  }
 ]
