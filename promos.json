@@ -1,5 +1,136 @@
 [
  {
+  "titulo": "Natal na Lapónia",
+  "imagem": "img/laponia.jpg",
+  "alt": "Trenó puxado por renas na neve sob a aurora boreal",
+  "etiqueta": "Válido até 16 dez",
+  "preco_desde": 3435,
+  "destaque": null,
+  "resumo": "5 dias na Aldeia do Pai-Natal: renas, huskies, motas de neve, auroras boreais e o próprio Pai-Natal.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Helsínquia, noite junto ao aeroporto</li><li>Dia 2: Rovaniemi e Santa Park, com almoço e encontro com o Pai-Natal</li><li>Dia 3: quinta de renas, trenó, travessia do Círculo Polar Ártico e tour das auroras boreais</li><li>Dia 4: Husky Safari e motas de neve</li><li>Dia 5: regresso a Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.490€ / 3.435€</li><li>Criança com menos de 12 anos em cama extra: 1.020€ / 1.765€</li><li>Criança 12 a 14 anos em cama extra: 1.170€ / 2.115€</li></ul>",
+  "tipos": [
+   "Escapadas",
+   "Neve"
+  ],
+  "paises": [
+   "Finlândia"
+  ],
+  "termina": "2026-12-16",
+  "guias": [
+   "laponia"
+  ],
+  "noites": "4 noites",
+  "regime": "Pequeno-almoço e 2 almoços",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, pacote completo",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos Finnair em classe V com taxas (pacote completo)",
+   "1 noite junto ao aeroporto de Helsínquia",
+   "3 noites em quarto standard com pequeno-almoço",
+   "Transferes",
+   "Santa Park e Santa Claus Safari, ambos com almoço",
+   "Tour das Auroras Boreais, Husky Safari e motas de neve",
+   "Equipamento para todas as excursões",
+   "Seguro multiviagens"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos",
+   "Tours extra, noite em iglu de vidro e jantares temáticos (opcionais)"
+  ],
+  "condicoes": "Partidas diárias até 16 de dezembro de 2026. A ordem das atividades pode ser alterada.",
+  "partidas_diarias_ate": "2026-12-16",
+  "img_w": 720,
+  "img_h": 900,
+  "hoteis": [
+   {
+    "nome": "Scandic Aviacongress (ou similar), Helsínquia",
+    "url": "https://www.google.com/maps/search/?api=1&query=Scandic+Aviacongress%2C+Vantaa"
+   },
+   {
+    "nome": "Santa's Hotel Santa Claus (ou similar), Rovaniemi",
+    "url": "https://santashotels.fi/en/hotels/rovaniemi-hotel-santa-claus/"
+   }
+  ]
+ },
+ {
+  "ref": "RV-BAL-1228",
+  "titulo": "Fim de Ano nos Bálticos",
+  "imagem": "img/fim-de-ano-nos-balticos.jpg",
+  "alt": "Cidade velha de Tallinn com neve e luzes de Natal",
+  "etiqueta": "Partida 28 dez",
+  "preco_desde": 1325,
+  "destaque": "Jantar de Gala em Riga",
+  "resumo": "8 dias por Vilnius, Riga e Tallinn, com Jantar de Gala de Fim de Ano em Riga e jantares temáticos.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Vilnius, 2 noites no Hotel Artis Centrum ou similar</li><li>Dia 2: visita a pé de Vilnius e de Trakai; jantar com folclore</li><li>Dia 3: Colina das Cruzes e Palácio de Rundale; 3 noites em Riga no Radisson Blu Latvija ou similar</li><li>Dia 4: visita a pé de Riga; à noite, Jantar de Gala de Fim de Ano</li><li>Dia 5: Bem-vindo a 2027, dia livre</li><li>Dia 6: Parnu e chegada a Tallinn, 2 noites no Hotel L'Ermitage ou similar</li><li>Dia 7: visita de Tallinn, Kadriorg e Museu KUMU; jantar medieval</li><li>Dia 8: Tallinn › Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 1.325€ / 2.015€</li><li>Quarto single: 1.675€ / 2.365€</li></ul>",
+  "tipos": [
+   "Cultura",
+   "Grupos"
+  ],
+  "paises": [
+   "Lituânia",
+   "Letónia",
+   "Estónia"
+  ],
+  "termina": "2026-12-28",
+  "guias": [
+   "balticos"
+  ],
+  "noites": "7 noites",
+  "regime": "Pequeno-almoço, Jantar de Gala e 2 jantares temáticos",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, sem voos",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos Lufthansa em classe S com taxas (pacote completo)",
+   "Transferes",
+   "7 noites com pequeno-almoço",
+   "Jantar de Gala de Fim de Ano em Riga e 2 jantares temáticos",
+   "Visitas a pé de Vilnius, Riga e Tallinn",
+   "Entradas na Universidade de Vilnius, Palácio de Rundale e Medieval Great Hall em Tallinn",
+   "Visitas guiadas a Trakai, Kadriorg e Museu KUMU",
+   "Guia em espanhol ou inglês",
+   "Seguro multiviagens"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos"
+  ],
+  "condicoes": "Partida a 28 de dezembro de 2026. Lugares sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-28"
+  ],
+  "hoteis": [
+   {
+    "nome": "Artis Centrum (ou similar), Vilnius",
+    "url": "https://www.google.com/maps/search/?api=1&query=Artis+Centrum+Hotels+Vilnius"
+   },
+   {
+    "nome": "Radisson Blu Latvija (ou similar), Riga",
+    "url": "https://www.google.com/maps/search/?api=1&query=Radisson+Blu+Latvija+Riga"
+   },
+   {
+    "nome": "L'Ermitage (ou similar), Tallinn",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+L%27Ermitage+Tallinn"
+   }
+  ],
+  "img_w": 864,
+  "img_h": 1080
+ },
+ {
   "titulo": "Réveillon em Porto de Galinhas, Brasil",
   "imagem": "img/porto.jpg",
   "alt": "Praia tropical com fogo de artifício, Réveillon em Porto de Galinhas",
@@ -65,6 +196,263 @@
   ]
  },
  {
+  "ref": "RV-NAT-1229",
+  "titulo": "Natal ou Fim de Ano na Islândia",
+  "imagem": "img/natal-ou-fim-de-ano-na-islandia.jpg",
+  "alt": "Auroras boreais sobre paisagem de neve na Islândia",
+  "etiqueta": "Partidas 22 e 29 dez",
+  "preco_desde": 2725,
+  "destaque": null,
+  "resumo": "8 dias pela Islândia: Snaefellsnes, Círculo Dourado, Lagoa Secreta, costa sul, glaciar Jökulsárlón, Lagoa Azul e duas noites de caça às auroras.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Reykjavik, 2 noites no Hotel Klettur ou similar</li><li>Dia 2: Península de Snaefellsnes (Ytri Tunga, Arnarstapi, Kirkjufell)</li><li>Dia 3: Centro das Auroras, Parque Nacional de Þingvellir, Geysir, Gullfoss e Lagoa Secreta; noite em Selfoss com jantar</li><li>Dia 4: Costa sul, Skógafoss, praia de areia preta de Reynisfjara; 2 noites em Kirkjubæjarklaustur com jantar e tentativa de auroras</li><li>Dia 5: Parque Nacional de Skaftafell e lagoa glaciar Jökulsárlón; nova tentativa de auroras</li><li>Dia 6: Hveragerði e banhos na Lagoa Azul; regresso a Reykjavik</li><li>Dia 7: Reykjavik livre, Hop On Hop Off, FlyOver e Lava Center</li><li>Dia 8: Reykjavik › Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.725€ / 3.865€</li><li>Quarto single: 3.665€ / 4.805€</li><li>Criança com menos de 12 anos em cama extra: 1.835€ / 2.795€</li></ul>",
+  "tipos": [
+   "Neve",
+   "Cultura"
+  ],
+  "paises": [
+   "Islândia"
+  ],
+  "termina": "2026-12-29",
+  "guias": [
+   "islandia"
+  ],
+  "noites": "7 noites",
+  "regime": "Pequeno-almoço e 3 jantares",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, sem voos",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos diretos TAP ou Icelandair em classe Q com taxas (pacote completo)",
+   "Transferes em Flybus",
+   "4 noites em Reykjavik (Hotel Klettur ou similar) e 3 noites nas regiões do programa, com pequeno-almoço",
+   "3 jantares",
+   "Visita ao Centro das Auroras Boreais",
+   "Entradas na Lagoa Secreta e na Lagoa Azul",
+   "Guia local em espanhol (2.º ao 6.º dia)",
+   "Hop On Hop Off de Reykjavik, FlyOver e Lava Center",
+   "Seguro multiviagens"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos",
+   "Refeições não mencionadas"
+  ],
+  "condicoes": "Partidas a 22 e 29 de dezembro de 2026. Programa parcialmente guiado. A observação de auroras boreais depende das condições meteorológicas. Lugares sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-22",
+   "2026-12-29"
+  ],
+  "hoteis": [
+   {
+    "nome": "Hotel Klettur (ou similar), Reykjavik",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Klettur%2C+Reykjavik"
+   },
+   {
+    "nome": "Hotel Selfoss (ou similar), Selfoss",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Selfoss%2C+Selfoss"
+   },
+   {
+    "nome": "Fosshotel Nupar (ou similar), Kirkjubæjarklaustur",
+    "url": "https://www.google.com/maps/search/?api=1&query=Fosshotel+Nupar%2C+Kirkjub%C3%A6jarklaustur"
+   }
+  ],
+  "img_w": 864,
+  "img_h": 1080
+ },
+ {
+  "ref": "RV-CRU-1229",
+  "titulo": "Cruzeiro de Réveillon Estocolmo-Helsínquia",
+  "imagem": "img/cruzeiro-de-reveillon-estocolmo-helsinquia.jpg",
+  "alt": "Navio de cruzeiro no mar Báltico com fogo de artifício",
+  "etiqueta": "Partida 29 dez",
+  "preco_desde": 1580,
+  "destaque": "Réveillon a bordo",
+  "resumo": "6 dias entre Estocolmo e Helsínquia, com a passagem de ano a bordo de um cruzeiro no mar Báltico.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Estocolmo, 2 noites no Hotel At Six ou similar</li><li>Dia 2: Estocolmo livre</li><li>Dia 3: cruzeiro para Helsínquia em cabine exterior, com jantar e celebração de Réveillon a bordo</li><li>Dia 4: chegada a Helsínquia, 2 noites no NH Collection Grand Hansa ou similar</li><li>Dia 5: Helsínquia livre</li><li>Dia 6: Helsínquia › Lisboa</li></ul><p>O percurso também pode ser feito no sentido inverso.</p><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 1.580€ / 2.440€</li><li>Quarto single: 2.635€ / 3.495€</li></ul>",
+  "tipos": [
+   "Cruzeiros",
+   "Escapadas"
+  ],
+  "paises": [
+   "Suécia",
+   "Finlândia"
+  ],
+  "termina": "2026-12-29",
+  "guias": [
+   "estocolmo-helsinquia"
+  ],
+  "noites": "5 noites",
+  "regime": "Pequeno-almoço e meia pensão a bordo",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, sem voos",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos TAP em classe A/V com taxas (pacote completo)",
+   "Transferes em carro privado",
+   "4 noites de hotel com pequeno-almoço",
+   "Cruzeiro Estocolmo-Helsínquia (ou inverso) em cabine exterior",
+   "Meia pensão a bordo, com jantar de Réveillon",
+   "Seguro multiviagens"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos",
+   "Visitas (dias livres)"
+  ],
+  "condicoes": "Partida a 29 de dezembro de 2026. Lugares sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-29"
+  ],
+  "hoteis": [
+   {
+    "nome": "Hotel At Six (ou similar), Estocolmo",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+At+Six+Stockholm"
+   },
+   {
+    "nome": "NH Collection Grand Hansa (ou similar), Helsínquia",
+    "url": "https://www.google.com/maps/search/?api=1&query=NH+Collection+Helsinki+Grand+Hansa"
+   }
+  ],
+  "img_w": 864,
+  "img_h": 1080
+ },
+ {
+  "ref": "RV-TRO-1229",
+  "titulo": "Tromsø, Lofoten e Auroras Boreais",
+  "imagem": "img/tromso-lofoten-e-auroras-boreais.jpg",
+  "alt": "Auroras boreais sobre aldeias de pescadores nas Ilhas Lofoten",
+  "etiqueta": "Partida 29 dez",
+  "preco_desde": 2210,
+  "destaque": null,
+  "resumo": "7 dias no Ártico norueguês: Tromsø, Ilhas Lofoten, Parque Polar, cultura Sami e dois tours de auroras boreais.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Oslo › Tromsø, 2 noites no Quality Saga Hotel ou similar</li><li>Dia 2: Tromsø livre; ao fim da tarde, tour das auroras boreais com fotógrafo profissional</li><li>Dia 3: Parque Polar em Bardu e viagem para Svolvær, 2 noites no Thon Lofoten ou similar</li><li>Dia 4: aldeias das Lofoten, seca do bacalhau e Museu Lofotr Viking; à noite, nova tentativa de auroras</li><li>Dia 5: Sortland, quinta de renas com cultura Sami; noite no Scandic Harstad ou similar</li><li>Dia 6: barco rápido para Tromsø, noite no Quality Saga Hotel ou similar</li><li>Dia 7: Tromsø › Oslo › Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.210€ / 3.315€</li><li>Criança com menos de 12 anos em cama extra: 1.725€ / 2.675€</li><li>Outras tipologias de quarto: sob consulta</li></ul>",
+  "tipos": [
+   "Neve"
+  ],
+  "paises": [
+   "Noruega"
+  ],
+  "termina": "2026-12-29",
+  "guias": [
+   "tromso-lofoten"
+  ],
+  "noites": "6 noites",
+  "regime": "Pequeno-almoço",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, sem voos",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos TAP em classe V com taxas (pacote completo)",
+   "Transferes em Tromsø",
+   "6 noites com pequeno-almoço",
+   "2 tours de auroras boreais",
+   "Entradas no Parque Polar e no Museu Lofotr Viking",
+   "Experiência de cultura Sami",
+   "Guia local em espanhol (3.º ao 6.º dia)",
+   "Seguro multiviagens"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos",
+   "Almoços e jantares"
+  ],
+  "condicoes": "Partida a 29 de dezembro de 2026. A observação de auroras boreais depende das condições meteorológicas. Horário do barco rápido sujeito a disponibilidade. Lugares sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-29"
+  ],
+  "hoteis": [
+   {
+    "nome": "Quality Hotel Saga (ou similar), Tromsø",
+    "url": "https://www.google.com/maps/search/?api=1&query=Quality+Hotel+Saga+Tromso"
+   },
+   {
+    "nome": "Thon Hotel Lofoten (ou similar), Svolvær",
+    "url": "https://www.google.com/maps/search/?api=1&query=Thon+Hotel+Lofoten+Svolvaer"
+   },
+   {
+    "nome": "Scandic Harstad (ou similar), Harstad",
+    "url": "https://www.google.com/maps/search/?api=1&query=Scandic+Harstad"
+   }
+  ],
+  "img_w": 864,
+  "img_h": 1080,
+  "id": "tromso-lofoten-e-auroras-boreais"
+ },
+ {
+  "ref": "RV-RIG-1230",
+  "titulo": "Fim de Ano em Riga",
+  "imagem": "img/fim-de-ano-em-riga.jpg",
+  "alt": "Fogo de artifício sobre a cidade velha de Riga",
+  "etiqueta": "Partida 30 dez",
+  "preco_desde": 720,
+  "destaque": "Jantar de Gala",
+  "resumo": "4 dias em Riga com Jantar de Gala de Passagem de Ano e visita a pé à cidade velha.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Riga, 3 noites no Hotel Radisson Blu Latvija ou similar</li><li>Dia 2: visita a pé à cidade velha (Castelo de Riga, Catedral, Igreja de São Pedro, Porta Sueca, Monumento da Liberdade); à noite, Jantar de Gala de Passagem de Ano</li><li>Dia 3: Bem-vindo a 2027, dia livre</li><li>Dia 4: Riga › Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 720€ / 1.605€</li><li>Quarto single: 970€ / 1.855€</li></ul>",
+  "tipos": [
+   "Escapadas",
+   "Cultura"
+  ],
+  "paises": [
+   "Letónia"
+  ],
+  "termina": "2026-12-30",
+  "guias": [
+   "riga"
+  ],
+  "noites": "3 noites",
+  "regime": "Pequeno-almoço e Jantar de Gala",
+  "partida": "Lisboa",
+  "preco_nota": "por pessoa em quarto duplo, sem voos",
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos Lufthansa em classe W/H com taxas (pacote completo)",
+   "Transferes em carro privado",
+   "3 noites com pequeno-almoço",
+   "Jantar de Gala de Fim de Ano",
+   "Visita panorâmica a pé de Riga com guia local em espanhol ou inglês",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Voos, no pacote sem voos"
+  ],
+  "condicoes": "Partida a 30 de dezembro de 2026. Lugares sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2026-12-30"
+  ],
+  "hoteis": [
+   {
+    "nome": "Radisson Blu Latvija (ou similar), Riga",
+    "url": "https://www.google.com/maps/search/?api=1&query=Radisson+Blu+Latvija+Riga"
+   }
+  ],
+  "img_w": 864,
+  "img_h": 1080
+ },
+ {
   "titulo": "Férias 2027 com upgrade grátis",
   "imagem": "img/ferias.jpg",
   "alt": "Praia das Caraíbas ao pôr do sol com um presente",
@@ -117,66 +505,5 @@
   "condicoes": "Novas reservas de 9 a 31 de dezembro de 2026, para partidas em 2027. Não acumulável com outras promoções.",
   "img_w": 720,
   "img_h": 900
- },
- {
-  "titulo": "Natal na Lapónia",
-  "imagem": "img/laponia.jpg",
-  "alt": "Trenó puxado por renas na neve sob a aurora boreal",
-  "etiqueta": "Válido até 16 dez",
-  "preco_desde": 3435,
-  "destaque": null,
-  "resumo": "5 dias na Aldeia do Pai-Natal: renas, huskies, motas de neve, auroras boreais e o próprio Pai-Natal.",
-  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Helsínquia, noite junto ao aeroporto</li><li>Dia 2: Rovaniemi e Santa Park, com almoço e encontro com o Pai-Natal</li><li>Dia 3: quinta de renas, trenó, travessia do Círculo Polar Ártico e tour das auroras boreais</li><li>Dia 4: Husky Safari e motas de neve</li><li>Dia 5: regresso a Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.490€ / 3.435€</li><li>Criança com menos de 12 anos em cama extra: 1.020€ / 1.765€</li><li>Criança 12 a 14 anos em cama extra: 1.170€ / 2.115€</li></ul>",
-  "tipos": [
-   "Escapadas",
-   "Neve"
-  ],
-  "paises": [
-   "Finlândia"
-  ],
-  "termina": "2026-12-16",
-  "guias": [
-   "laponia"
-  ],
-  "noites": "4 noites",
-  "regime": "Pequeno-almoço e 2 almoços",
-  "partida": "Lisboa",
-  "preco_nota": "por pessoa em quarto duplo, pacote completo",
-  "ultimos": false,
-  "icones": [
-   "voo",
-   "hotel",
-   "refeicoes",
-   "transfer",
-   "seguro"
-  ],
-  "inclui": [
-   "Voos Finnair em classe V com taxas (pacote completo)",
-   "1 noite junto ao aeroporto de Helsínquia",
-   "3 noites em quarto standard com pequeno-almoço",
-   "Transferes",
-   "Santa Park e Santa Claus Safari, ambos com almoço",
-   "Tour das Auroras Boreais, Husky Safari e motas de neve",
-   "Equipamento para todas as excursões",
-   "Seguro multiviagens"
-  ],
-  "nao_inclui": [
-   "Voos, no pacote sem voos",
-   "Tours extra, noite em iglu de vidro e jantares temáticos (opcionais)"
-  ],
-  "condicoes": "Partidas diárias até 16 de dezembro de 2026. A ordem das atividades pode ser alterada.",
-  "partidas_diarias_ate": "2026-12-16",
-  "img_w": 720,
-  "img_h": 900,
-  "hoteis": [
-   {
-    "nome": "Scandic Aviacongress (ou similar), Helsínquia",
-    "url": "https://www.google.com/maps/search/?api=1&query=Scandic+Aviacongress%2C+Vantaa"
-   },
-   {
-    "nome": "Santa's Hotel Santa Claus (ou similar), Rovaniemi",
-    "url": "https://santashotels.fi/en/hotels/rovaniemi-hotel-santa-claus/"
-   }
-  ]
  }
 ]

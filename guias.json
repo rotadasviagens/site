@@ -373,5 +373,287 @@
    "embaixada": "Representação portuguesa competente: ver a lista oficial abaixo",
    "hospital": "Hospital Mnazi Mmoja, em Stone Town, e clínicas privadas na cidade. Leve a medicação contra a malária e um pequeno kit de farmácia."
   }
+ },
+ {
+  "id": "islandia",
+  "nome": "Islândia",
+  "pais": "Islândia",
+  "meses": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2
+  ],
+  "melhor": "Junho a agosto para estradas abertas, dias longos e natureza verde. Setembro a março para auroras boreais, com dias curtos e estradas por vezes condicionadas pela neve.",
+  "clima": "Inverno ventoso e húmido, normalmente entre -3 e 3 °C em Reykjavik, com poucas horas de luz em dezembro. O tempo muda depressa: leve roupa impermeável, camadas térmicas e calçado com boa sola.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença. Não há vacinas especiais. Nas lagoas termais siga as regras de duche antes do banho.",
+  "moeda": "Coroa islandesa (ISK). O cartão é aceite em quase todo o lado, até em pequenas compras.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Círculo Dourado: Þingvellir, Geysir e Gullfoss",
+   "Costa sul: Skógafoss e praia de areia preta de Reynisfjara",
+   "Lagoa glaciar Jökulsárlón",
+   "Península de Snaefellsnes e montanha Kirkjufell",
+   "Lagoa Azul e lagoas termais",
+   "Igreja Hallgrímskirkja e centro de Reykjavik"
+  ],
+  "comer": [
+   "Sopa de borrego (kjötsúpa)",
+   "Peixe fresco, sobretudo bacalhau e arinca",
+   "Skyr, o iogurte islandês",
+   "Cachorro-quente islandês (pylsur)"
+  ],
+  "fontes": [
+   [
+    "Visit Iceland",
+    "https://www.visiticeland.com/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Portugal não tem embaixada residente na Islândia: a representação é assegurada pela Embaixada de Portugal em Oslo (confirmar na lista oficial).",
+   "hospital": "Hospital Universitário Landspítali, em Reykjavik. Farmácias (apótek) no centro."
+  }
+ },
+ {
+  "id": "riga",
+  "nome": "Riga",
+  "pais": "Letónia",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   2
+  ],
+  "melhor": "Maio a setembro para passeios e esplanadas. Dezembro para mercados de Natal e passagem de ano, com frio.",
+  "clima": "Inverno frio, normalmente entre -10 e 0 °C, com neve e pouca luz. Leve casaco quente, gorro, luvas e calçado antiderrapante.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença. Não há vacinas especiais.",
+  "moeda": "Euro. Cartão aceite na maioria dos sítios.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Cidade velha (Património Mundial da UNESCO)",
+   "Casa dos Cabeças Pretas",
+   "Igreja de São Pedro e vista da torre",
+   "Catedral de Riga",
+   "Monumento da Liberdade",
+   "Bairro Art Nouveau"
+  ],
+  "comer": [
+   "Sopa de beterraba fria ou quente",
+   "Pão de centeio escuro",
+   "Pelmeni e pratos de batata",
+   "Bálsamo Negro de Riga"
+  ],
+  "fontes": [
+   [
+    "Live Riga",
+    "https://www.liveriga.com/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Riga (confirmar na lista oficial)",
+   "hospital": "Hospital Universitário Clínico Paul Stradiņš, em Riga."
+  }
+ },
+ {
+  "id": "balticos",
+  "nome": "Capitais Bálticas (Vilnius, Riga, Tallinn)",
+  "pais": "Lituânia, Letónia e Estónia",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   2
+  ],
+  "melhor": "Maio a setembro para passeios. Dezembro para mercados de Natal, sobretudo em Tallinn, e passagem de ano.",
+  "clima": "Inverno frio, normalmente entre -10 e 0 °C, com neve. Leve roupa por camadas, gorro, luvas e calçado antiderrapante.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen, sem controlos entre os três países).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença. Não há vacinas especiais.",
+  "moeda": "Euro nos três países.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Cidade velha de Vilnius e Castelo de Trakai",
+   "Colina das Cruzes (Lituânia)",
+   "Palácio de Rundale (Letónia)",
+   "Cidade velha de Riga",
+   "Cidade velha de Tallinn e colina de Toompea",
+   "Parque e Palácio de Kadriorg"
+  ],
+  "comer": [
+   "Cepelinai (bolinhos de batata recheados, Lituânia)",
+   "Sopa fria de beterraba",
+   "Pão de centeio escuro",
+   "Peixe fumado do Báltico"
+  ],
+  "fontes": [
+   [
+    "Lithuania Travel",
+    "https://lithuania.travel/"
+   ],
+   [
+    "Latvia Travel",
+    "https://www.latvia.travel/"
+   ],
+   [
+    "Visit Estonia",
+    "https://www.visitestonia.com/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral, nos três países)",
+   "embaixada": "Embaixadas de Portugal na região: confirmar na lista oficial",
+   "hospital": "Hospitais universitários em Vilnius (Santaros Klinikos), Riga (Paul Stradiņš) e Tallinn (Hospital Regional do Norte da Estónia)."
+  }
+ },
+ {
+  "id": "estocolmo-helsinquia",
+  "nome": "Estocolmo e Helsínquia",
+  "pais": "Suécia e Finlândia",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   2
+  ],
+  "melhor": "Maio a setembro para dias longos e passeios no arquipélago. Dezembro para luzes de Natal e a travessia de Réveillon.",
+  "clima": "Inverno frio, normalmente entre -5 e 1 °C, com pouca luz. No barco, leve um agasalho para o convés.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença. Não há vacinas especiais.",
+  "moeda": "Coroa sueca (SEK) na Suécia e euro na Finlândia. Cartão aceite em quase todo o lado; muitos sítios na Suécia já não aceitam numerário.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Gamla Stan, a cidade velha de Estocolmo",
+   "Museu Vasa",
+   "Câmara Municipal de Estocolmo",
+   "Praça do Senado e Catedral de Helsínquia",
+   "Igreja escavada na rocha (Temppeliaukio)",
+   "Fortaleza de Suomenlinna"
+  ],
+  "comer": [
+   "Almôndegas suecas com arandos",
+   "Salmão fumado e arenque",
+   "Sopa de salmão finlandesa",
+   "Pastéis de canela (kanelbulle)"
+  ],
+  "fontes": [
+   [
+    "Visit Stockholm",
+    "https://www.visitstockholm.com/"
+   ],
+   [
+    "My Helsinki",
+    "https://www.myhelsinki.fi/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral, nos dois países)",
+   "embaixada": "Embaixada de Portugal em Estocolmo e Embaixada de Portugal em Helsínquia",
+   "hospital": "Hospital Universitário Karolinska (Estocolmo) e Hospital Universitário de Helsínquia (HUS)."
+  }
+ },
+ {
+  "id": "tromso-lofoten",
+  "nome": "Tromsø e Ilhas Lofoten",
+  "pais": "Noruega",
+  "meses": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "melhor": "Final de setembro a março para auroras boreais. Junho e julho para o sol da meia-noite e caminhadas nas Lofoten.",
+  "clima": "Inverno frio e húmido, normalmente entre -6 e 0 °C, com noite polar entre o fim de novembro e meados de janeiro (poucas horas de claridade). Leve roupa térmica, impermeável e calçado com boa aderência.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença, válido na Noruega. Não há vacinas especiais.",
+  "moeda": "Coroa norueguesa (NOK). O cartão é aceite em quase todo o lado.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Catedral do Ártico, em Tromsø",
+   "Museu Polar de Tromsø",
+   "Aldeias de pescadores das Lofoten (Reine, Henningsvær)",
+   "Museu Lofotr Viking",
+   "Parque Polar em Bardu",
+   "Observação de auroras boreais longe das luzes da cidade"
+  ],
+  "comer": [
+   "Bacalhau seco (stockfish) das Lofoten",
+   "Salmão e caranguejo-real",
+   "Guisado de rena (finnbiff)",
+   "Waffles noruegueses com brunost"
+  ],
+  "fontes": [
+   [
+    "Visit Norway",
+    "https://www.visitnorway.com/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (polícia), 113 (emergência médica), 110 (bombeiros)",
+   "embaixada": "Embaixada de Portugal em Oslo",
+   "hospital": "Hospital Universitário do Norte da Noruega (UNN), em Tromsø."
+  }
  }
 ]
