@@ -507,6 +507,60 @@
   "img_h": 900
  },
  {
+  "ref": "RV-LUX-0131",
+  "titulo": "Luxo junto ao mar: Zanzibar, Maurícia e Maldivas",
+  "imagem": "img/luxo-junto-ao-mar-zanzibar-mauricia-e-maldivas.jpg",
+  "alt": "Cartaz Luxo junto ao mar, Zanzibar, Maurícia e Maldivas",
+  "etiqueta": "Hotéis The Residence",
+  "preco_desde": 1075,
+  "destaque": null,
+  "resumo": "Refúgios de luxo à beira-mar nos hotéis The Residence, com espaços acolhedores e atendimento personalizado. Zanzibar desde 1.075€, Maurícia desde 1.295€ e Maldivas desde 2.575€.",
+  "detalhes_html": "<p><b>Preços desde, por pessoa</b></p><ul><li>Zanzibar, The Residence Zanzibar: 7 dias / 4 noites, desde 1.075€</li><li>Maurícia, The Residence Mauritius: 10 dias / 7 noites, desde 1.295€</li><li>Maldivas, The Residence Maldives at Dhigurah: 8 dias / 7 noites, desde 2.575€</li></ul><p>Peça-nos o orçamento com as suas datas: confirmamos o que está incluído (voos, regime e transferes) e o preço final.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "Tanzânia",
+   "Maurícia",
+   "Maldivas"
+  ],
+  "termina": "2027-01-31",
+  "guias": [
+   "zanzibar",
+   "mauricia",
+   "maldivas"
+  ],
+  "noites": null,
+  "regime": null,
+  "partida": null,
+  "preco_nota": "por pessoa",
+  "ultimos": false,
+  "icones": [
+   "hotel"
+  ],
+  "inclui": [
+   "Estadia nos hotéis The Residence (Zanzibar, Maurícia ou Maldivas)"
+  ],
+  "nao_inclui": [],
+  "condicoes": "Preços \"desde\", por pessoa, sujeitos às condições da oferta e a disponibilidade. Consulte-nos para saber o que está incluído em cada destino. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "img_w": 864,
+  "img_h": 1080,
+  "hoteis": [
+   {
+    "nome": "The Residence Zanzibar",
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Residence%20Zanzibar"
+   },
+   {
+    "nome": "The Residence Mauritius",
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Residence%20Mauritius"
+   },
+   {
+    "nome": "The Residence Maldives at Dhigurah",
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Residence%20Maldives%20at%20Dhigurah"
+   }
+  ]
+ },
+ {
   "ref": "RV-TUR-1231",
   "titulo": "Turquia Mágica",
   "imagem": "img/turquia-magica.jpg",

@@ -713,5 +713,119 @@
    "embaixada": "Embaixada de Portugal em Ancara; consulados honorários em Istambul, Izmir e Antalya (confirmar na lista oficial). Emergência consular: gec@mne.pt",
    "hospital": "Hospitais públicos e privados nas grandes cidades; em Istambul, por exemplo, o Hospital Universitário de Istambul (Çapa)."
   }
+ },
+ {
+  "id": "mauricia",
+  "nome": "Maurícia",
+  "pais": "Maurícia",
+  "meses": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2
+  ],
+  "melhor": "Maio a dezembro, com tempo mais seco e ameno. Janeiro a março é a época mais quente e húmida, com risco de ciclones.",
+  "clima": "Tropical, entre 20 e 30 °C todo o ano. Inverno austral (junho a setembro) mais fresco e ventoso na costa leste.",
+  "documentos": "Passaporte válido para toda a estadia e bilhete de regresso. Cidadãos portugueses não precisam de visto para estadias turísticas curtas; confirme as regras atuais no Portal das Comunidades.",
+  "saude": "Não há vacinas obrigatórias para quem viaja de Portugal. Use repelente e protetor solar. Recomenda-se seguro de viagem.",
+  "moeda": "Rupia mauriciana (MUR). Cartões aceites em hotéis e na maioria das lojas.",
+  "eletricidade": "Tomadas tipo C e G, 230 V. Leve adaptador para o tipo G (britânico).",
+  "visitar": [
+   "Lagoas e praias da costa leste e de Le Morne",
+   "Ilha dos Cervos (Île aux Cerfs)",
+   "Terra das Sete Cores de Chamarel",
+   "Parque Nacional Black River Gorges",
+   "Jardim Botânico de Pamplemousses",
+   "Port Louis e o mercado central"
+  ],
+  "comer": [
+   "Caril de peixe e de polvo",
+   "Dholl puri (pão recheado com lentilhas)",
+   "Rougaille (molho de tomate crioulo)",
+   "Fruta tropical e rum local"
+  ],
+  "fontes": [
+   [
+    "Mauritius Tourism (oficial)",
+    "https://www.mauritiusnow.com/"
+   ],
+   [
+    "Portal das Comunidades Portuguesas",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 ou 999 (polícia), 114 (ambulância)",
+   "embaixada": "Portugal não tem embaixada residente; confirmar o posto competente na lista oficial. Emergência consular: gec@mne.pt",
+   "hospital": "Hospitais públicos e clínicas privadas em Port Louis e Curepipe."
+  }
+ },
+ {
+  "id": "maldivas",
+  "nome": "Maldivas",
+  "pais": "Maldivas",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a abril, na estação seca, com mar calmo e muito sol. Maio a outubro tem mais chuva e vento, com preços mais baixos.",
+  "clima": "Tropical, entre 26 e 31 °C todo o ano, com água do mar quente.",
+  "documentos": "Passaporte com pelo menos 6 meses de validade, reserva de alojamento e bilhete de regresso. O visto de turista é dado à chegada e é preciso preencher a declaração online (IMUGA) antes da viagem. Confirme no Portal das Comunidades.",
+  "saude": "Não há vacinas obrigatórias para quem viaja de Portugal. Use protetor solar e repelente. Recomenda-se seguro de viagem.",
+  "moeda": "Rufia das Maldivas (MVR). Nos resorts paga-se normalmente em dólares americanos ou com cartão.",
+  "eletricidade": "Tomadas tipo D e G, 230 V. Leve adaptador.",
+  "visitar": [
+   "Mergulho e snorkel nos recifes de coral",
+   "Passeios de barco para ver golfinhos",
+   "Bancos de areia e ilhas desertas",
+   "Malé, a capital"
+  ],
+  "comer": [
+   "Mas huni (atum com coco ao pequeno-almoço)",
+   "Garudhiya (sopa de peixe)",
+   "Caril de peixe",
+   "Hedhikaa (petiscos locais)"
+  ],
+  "fontes": [
+   [
+    "Visit Maldives (oficial)",
+    "https://visitmaldives.com/"
+   ],
+   [
+    "Portal das Comunidades Portuguesas",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "Lista oficial de embaixadas e postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "119 (polícia), 102 (ambulância)",
+   "embaixada": "Portugal não tem embaixada residente; confirmar o posto competente na lista oficial. Emergência consular: gec@mne.pt",
+   "hospital": "Indira Gandhi Memorial Hospital e ADK Hospital, em Malé. Os resorts têm médico ou acesso rápido a cuidados."
+  }
  }
 ]
