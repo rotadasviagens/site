@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada · Rota das Viagens</title>
+<meta name="robots" content="noindex">
+<script>
+// Uma promoção nova ainda sem página de partilha (/p/<slug>/) abre diretamente no site
+var m = location.pathname.match(/^\/p\/([a-z0-9-]+)\/?$/);
+location.replace(m ? '/#promo-' + m[1] : '/');
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:40px">
+<p><a href="/">Ir para a página inicial da Rota das Viagens</a></p>
+</body>
+</html>

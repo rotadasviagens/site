@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rotadasviagens.com/sitemap.xml
