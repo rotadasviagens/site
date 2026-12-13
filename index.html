@@ -254,6 +254,9 @@ form{background:var(--bg);border-radius:6px;padding:24px;display:grid;gap:14px}
 label{font-weight:600;font-size:15px;display:grid;gap:6px}
 input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px}
 textarea{min-height:120px;resize:vertical}
+#aero-w[hidden]{display:none}
+label.flex{display:flex;align-items:center;gap:8px;font-weight:400}
+label.flex input{width:auto;margin:0}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
 button{font:inherit;font-weight:600;letter-spacing:.04em;cursor:pointer;border:0;min-height:48px;border-radius:3px;background:var(--red);color:#fff;padding:0 24px;justify-self:start}
 #ok{margin:0;font-size:15px;color:var(--soft)}
@@ -429,17 +432,19 @@ footer .brand{margin:0}
     <div class="contact">
       <form id="f">
         <div class="two">
-          <label for="tipo">Tipo de pedido<select id="tipo"><option>Viagem</option><option>Viagem de grupo</option><option>Seguro de viagem</option><option>Rent-a-car</option><option>Transferes</option><option>Parking no aeroporto</option><option>Cheque-oferta</option></select></label>
+          <label for="tipo">Tipo de pedido<select id="tipo"><option>Viagem + estadia</option><option>Estadia (só hotel)</option><option>Cruzeiro</option><option>Viagem de grupo</option><option>Seguro de viagem</option><option>Rent-a-car</option><option>Transferes</option><option>Parking no aeroporto</option><option>Cheque-oferta</option><option>Outros</option></select></label>
           <label for="dest">Destino ou promoção<input id="dest" placeholder="Ex.: Lapónia, Caraíbas"></label>
         </div>
         <fieldset id="datas" hidden>
           <legend>Datas de partida disponíveis (escolha uma ou mais)</legend>
           <div class="checks" id="datas-l"></div>
         </fieldset>
-        <div class="two">
-          <label for="quando">Mês ou datas<input id="quando" placeholder="Ex.: março 2027"></label>
-          <label for="aero">Aeroporto de partida<select id="aero"><option>Lisboa</option><option>Porto</option><option>Faro</option><option>Indiferente</option></select></label>
+        <div class="three">
+          <label for="ida"><span id="ida-l">Data de ida</span><input id="ida" type="date"></label>
+          <label for="volta"><span id="volta-l">Data de regresso</span><input id="volta" type="date"></label>
+          <label for="aero" id="aero-w">Aeroporto de partida<select id="aero"><option>Lisboa</option><option>Porto</option><option>Faro</option><option>Indiferente</option></select></label>
         </div>
+        <label class="flex"><input type="checkbox" id="flex"> As datas são flexíveis</label>
         <div class="three">
           <label for="adultos">Adultos<input id="adultos" type="number" min="1" max="50" value="2" inputmode="numeric"></label>
           <label for="criancas">Crianças<input id="criancas" type="number" min="0" max="20" value="0" inputmode="numeric"></label>
@@ -638,9 +643,9 @@ const ic={
  shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" stroke="#e3c48a" stroke-width="2" fill="none"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#e3c48a" stroke-width="2" fill="none"/>'
 };
 const svc=[
- ['sun','Férias e pacotes','Praia, neve, cidades e circuitos, com voo, hotel e transferes num só pacote.'],
+ ['sun','Férias e pacotes','Praia, neve, cidades e circuitos, com voo, hotel e transferes num só pacote.','Viagem + estadia','Pedir orçamento'],
  ['plane','Voos','Procuramos as melhores ligações e tarifas para o seu destino.'],
- ['bed','Alojamento','Hotéis, resorts e pousadas escolhidos à medida da viagem e do orçamento.'],
+ ['bed','Alojamento','Só a estadia: hotéis, resorts e pousadas escolhidos à medida da viagem e do orçamento.','Estadia (só hotel)','Pedir estadia'],
  ['car','Rent-a-car','Carro à sua espera no destino, com recolha e entrega onde lhe der mais jeito.','Rent-a-car','Pedir rent-a-car'],
  ['van','Transferes','Do aeroporto ao hotel e de volta, sem filas nem preocupações à chegada.','Transferes','Pedir transfer'],
  ['park','Parking no aeroporto','Deixe o carro em segurança no aeroporto enquanto viaja.','Parking no aeroporto','Pedir parking'],
@@ -663,9 +668,18 @@ function mostraDatas(x){
   document.getElementById('datas-l').innerHTML=l.map(d=>`<label><input type="checkbox" name="partida" value="${esc(fdata(d))}">${esc(fdata(d))}</label>`).join('');
 }
 let promoSel=null;
+// Calendário: datas a partir de hoje; regresso nunca antes da ida; rótulos de hotel para estadias
+const ida=document.getElementById('ida'),volta=document.getElementById('volta');
+ida.min=volta.min=hoje;
+ida.addEventListener('change',()=>{volta.min=ida.value||hoje;if(volta.value&&ida.value&&volta.value<ida.value)volta.value=''});
+function ajustaTipo(){const t=document.getElementById('tipo').value,est=t.startsWith('Estadia'),semVoo=est||/Rent|Transfer|Parking|Seguro|Cheque/.test(t);
+  document.getElementById('ida-l').textContent=est?'Data de entrada':'Data de ida';
+  document.getElementById('volta-l').textContent=est?'Data de saída':'Data de regresso';
+  document.getElementById('aero-w').hidden=semVoo}
+document.getElementById('tipo').addEventListener('change',ajustaTipo);
 document.getElementById('dest').addEventListener('input',()=>{promoSel=null;mostraDatas(null)});
-document.getElementById('promos').addEventListener('click',e=>{const a=e.target.closest('[data-d]');if(a){promoSel=todas[+a.closest('.promo').dataset.i];document.getElementById('dest').value=a.dataset.d;document.getElementById('tipo').value='Viagem';mostraDatas(todas[+a.closest('.promo').dataset.i])}});
-document.getElementById('svc').addEventListener('click',e=>{const a=e.target.closest('[data-tipo]');if(a)document.getElementById('tipo').value=a.dataset.tipo});
+document.getElementById('promos').addEventListener('click',e=>{const a=e.target.closest('[data-d]');if(a){promoSel=todas[+a.closest('.promo').dataset.i];document.getElementById('dest').value=a.dataset.d;document.getElementById('tipo').value=(todas[+a.closest('.promo').dataset.i].tipos||[]).includes('Cruzeiros')?'Cruzeiro':'Viagem + estadia';ajustaTipo();mostraDatas(todas[+a.closest('.promo').dataset.i])}});
+document.getElementById('svc').addEventListener('click',e=>{const a=e.target.closest('[data-tipo]');if(a){document.getElementById('tipo').value=a.dataset.tipo;ajustaTipo()}});
 
 document.addEventListener('click',e=>{const a=e.target.closest('[data-avise]');if(!a)return;const v=a.dataset.avise;if(v&&v!=='1')document.getElementById('nl-dest').value=v;ev('avisem_me',null,{destino:v})});
 const f=document.getElementById('f');
@@ -674,7 +688,7 @@ f.addEventListener('submit',e=>{
   const via=e.submitter?.dataset.via||'mail';
   const v=id=>document.getElementById(id).value.trim();
   const ps=promoSel&&v('dest')===promoSel.titulo?promoSel:null;
-  const body=`Pedido de orçamento (${v('tipo')})\n${ps?`Promoção: ${ps.titulo}\nRef.: ${refDe(ps)}\nLink: ${linkDe(ps)}\n`:`Destino: ${v('dest')||'-'}\n`}Datas de partida: ${[...document.querySelectorAll('#datas-l input:checked')].map(i=>i.value).join(', ')||'-'}\nMês/datas: ${v('quando')||'-'}\nPartida: ${v('aero')}\nAdultos: ${v('adultos')} · Crianças: ${v('criancas')}\nOrçamento por pessoa: ${v('orcf')}\nNome: ${v('nome')}\nContacto: ${v('tel')} (prefere ${v('pref')})\n${v('msg')?'\n'+v('msg'):''}`;
+  const body=`Pedido de orçamento (${v('tipo')})\n${ps?`Promoção: ${ps.titulo}\nRef.: ${refDe(ps)}\nLink: ${linkDe(ps)}\n`:`Destino: ${v('dest')||'-'}\n`}${(d=>d?`Datas de partida da promoção: ${d}\n`:'')([...document.querySelectorAll('#datas-l input:checked')].map(i=>i.value).join(', '))}${document.getElementById('ida-l').textContent}: ${v('ida')?fdata(v('ida')):'-'}\n${document.getElementById('volta-l').textContent}: ${v('volta')?fdata(v('volta')):'-'}${document.getElementById('flex').checked?' (datas flexíveis)':''}\n${document.getElementById('aero-w').hidden?'':`Partida: ${v('aero')}\n`}Adultos: ${v('adultos')} · Crianças: ${v('criancas')}\nOrçamento por pessoa: ${v('orcf')}\nNome: ${v('nome')}\nContacto: ${v('tel')} (prefere ${v('pref')})\n${v('msg')?'\n'+v('msg'):''}`;
   ev('orcamento_enviado',null,{destino:v('dest'),categoria:v('tipo'),via});
   const url=via==='wa'?'https://wa.me/351960173287?text='+encodeURIComponent(body):'mailto:geral@rotadasviagens.com?subject='+encodeURIComponent('Pedido de orçamento: '+(ps?ps.titulo+' ('+refDe(ps)+')':(v('dest')||v('tipo'))))+'&body='+encodeURIComponent(body);
   const w=window.open(url,'_blank');if(!w)location.href=url;
