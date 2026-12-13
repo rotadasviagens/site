@@ -1606,5 +1606,63 @@
    "embaixada": "Embaixadas de Portugal em Buenos Aires e Santiago (confirmar na lista oficial)",
    "hospital": "Hospital Alemán (Buenos Aires); Clínica Alemana (Santiago)."
   }
+ },
+ {
+  "id": "bahamas",
+  "nome": "Bahamas (cruzeiro com partida da Florida)",
+  "pais": "Bahamas",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a abril: tempo seco e ameno. De junho a novembro é a época dos furacões no Atlântico; os cruzeiros mantêm-se, mas os itinerários podem ser alterados por razões de segurança.",
+  "clima": "Tropical, com 24 a 32 °C ao longo do ano. Verão quente e húmido, com aguaceiros curtos à tarde. Leve roupa leve, chapéu e protetor solar.",
+  "documentos": "Passaporte válido. Para embarcar nos Estados Unidos (Porto Canaveral) é obrigatória a autorização ESTA, pedida online no site oficial antes da viagem. Nas Bahamas e no México não é preciso visto para estadias turísticas curtas.",
+  "saude": "Não há vacinas obrigatórias. Recomenda-se seguro de viagem com assistência médica, porque os cuidados de saúde nos EUA são muito caros. Leve repelente e protetor solar.",
+  "moeda": "Dólar dos EUA (USD) a bordo e nos EUA; nas Bahamas o dólar baamiano vale o mesmo e o dólar americano é aceite. No México usa-se o peso mexicano, mas o dólar é muito aceite nos portos.",
+  "eletricidade": "EUA, Bahamas e México: 110-120 V, tomadas tipo A e B. Leve adaptador.",
+  "visitar": [
+   "Nassau: centro histórico e Fort Charlotte",
+   "Praias e águas turquesa das Bahamas",
+   "Cozumel: recifes de coral e mergulho",
+   "Costa Maya: praias e ruínas maias de Chacchoben",
+   "Cabo Canaveral e o Kennedy Space Center (antes ou depois do cruzeiro)"
+  ],
+  "comer": [
+   "Conch fritters (Bahamas)",
+   "Peixe grelhado e marisco",
+   "Tacos e ceviche (México)",
+   "Guacamole",
+   "Key lime pie (Florida)"
+  ],
+  "contactos": {
+   "emergencia": "EUA e México: 911. Bahamas: 919 ou 911.",
+   "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Embaixada de Portugal em Washington.",
+   "hospital": "A bordo há centro médico. Em terra, procure o hospital indicado pelo navio ou pelo seguro de viagem."
+  },
+  "fontes": [
+   [
+    "ESTA (site oficial dos EUA)",
+    "https://esta.cbp.dhs.gov/"
+   ],
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "The Islands of The Bahamas (turismo oficial)",
+    "https://www.bahamas.com/"
+   ]
+  ]
  }
 ]

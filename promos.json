@@ -1606,5 +1606,102 @@
    "Confirme na cotação"
   ],
   "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "destaque": null,
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-CRU-1016",
+  "titulo": "Cruzeiro nas Caraíbas: Bahamas e México",
+  "imagem": "img/cruzeiro-nas-caraibas-bahamas-e-mexico.jpg",
+  "alt": "Cruzeiro de 7 noites nas Caraíbas, Bahamas e México, desde 424€ por pessoa",
+  "etiqueta": "Verão 2027 • Preços de lançamento",
+  "preco_desde": 424,
+  "resumo": "7 noites de cruzeiro com ida e volta de Porto Canaveral (Orlando, EUA): Nassau, a ilha privada de Ocean Cay nas Bahamas, Cozumel e Costa Maya no México. Opção Tudo Incluído disponível.",
+  "detalhes_html": "<p><b>Itinerário (7 noites, sábado a sábado)</b></p><ol><li>Porto Canaveral (Orlando, EUA): embarque, partida às 16h00</li><li>Nassau, Bahamas (09h00 a 18h00)</li><li>Ocean Cay, ilha privada nas Bahamas (08h00 a 18h00)</li><li>Dia de navegação</li><li>Cozumel, México (07h00 a 19h00)</li><li>Costa Maya, México (08h00 a 14h00)</li><li>Dia de navegação</li><li>Porto Canaveral: chegada às 07h00 e desembarque</li></ol><p><b>Partidas 2027 (sábados):</b> 1, 15 e 29 de maio; 12 e 26 de junho; 10 e 24 de julho; 7 e 21 de agosto; 4 e 18 de setembro; 2 e 16 de outubro.</p><p><b>Desde 424€ por pessoa</b> em camarote duplo, com taxas portuárias e taxas de serviço de hotel (305€) incluídas. Preços especiais de lançamento para o Verão 2027, com gastronomia, entretenimento a bordo e opção Tudo Incluído.</p><p>Preço só de cruzeiro: os voos para Orlando não estão incluídos. Pedimos-lhe cotação com voos e, se quiser, noites de hotel em Orlando.</p><p>Para embarcar nos EUA precisa de passaporte válido e de autorização ESTA.</p>",
+  "tipos": [
+   "Cruzeiros",
+   "Praia"
+  ],
+  "paises": [
+   "Bahamas",
+   "México",
+   "Estados Unidos"
+  ],
+  "termina": "2027-10-16",
+  "guias": [
+   "bahamas",
+   "caraibas-mexicanas"
+  ],
+  "noites": "7 noites",
+  "regime": "Conforme a tarifa escolhida (opção Tudo Incluído disponível)",
+  "partida": "Porto Canaveral (Orlando, EUA)",
+  "preco_nota": "por pessoa em camarote duplo, taxas portuárias e de serviço incluídas, sem voos",
+  "icones": [
+   "refeicoes"
+  ],
+  "inclui": [
+   "Cruzeiro de 7 noites em camarote duplo",
+   "Taxas portuárias",
+   "Taxas de serviço de hotel (305€)",
+   "Entretenimento a bordo"
+  ],
+  "nao_inclui": [
+   "Voos para Orlando",
+   "Autorização ESTA",
+   "Excursões em terra",
+   "Seguro de viagem",
+   "Pacote Tudo Incluído (opcional)"
+  ],
+  "condicoes": "Preço por pessoa, em ocupação dupla, para a partida e tipo de camarote mais económicos. Limitado à disponibilidade. Preços de lançamento sujeitos a alteração. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "partidas": [
+   "2027-05-01",
+   "2027-05-15",
+   "2027-05-29",
+   "2027-06-12",
+   "2027-06-26",
+   "2027-07-10",
+   "2027-07-24",
+   "2027-08-07",
+   "2027-08-21",
+   "2027-09-04",
+   "2027-09-18",
+   "2027-10-02",
+   "2027-10-16"
+  ]
+ },
+ {
+  "destaque": "Valor à sua escolha",
+  "img_w": 864,
+  "img_h": 1080,
+  "ultimos": false,
+  "hoteis": [],
+  "ref": "RV-CHE-1231",
+  "titulo": "Cheque-Oferta de Viagem: o presente de Natal",
+  "imagem": "img/cheque-oferta-de-viagem-o-presente-de-natal.jpg",
+  "alt": "Cheque-Oferta de Viagem Rota das Viagens, presente de Natal, valor à escolha, válido 1 ano",
+  "etiqueta": "🎁 Presente de Natal",
+  "preco_desde": null,
+  "resumo": "Ofereça uma viagem neste Natal! O Cheque-Oferta da Rota das Viagens tem o valor que escolher e pode ser usado em qualquer serviço da agência, durante 1 ano.",
+  "detalhes_html": "<p><b>Como funciona</b></p><ul><li><b>Valor livre:</b> escolhe o montante que quer oferecer.</li><li><b>Válido 1 ano</b> a partir da data de compra.</li><li><b>Para qualquer serviço</b> da agência: viagens, estadias em hotel, cruzeiros, voos, rent-a-car, transferes, parking e seguros.</li><li><b>Utilização única:</b> o cheque é usado de uma só vez.</li><li><b>Entrega à escolha:</b> cartão impresso, para levantar na loja em Alenquer, ou em PDF por email.</li><li><b>Pagamento:</b> numerário, Multibanco, MB WAY, cartão, transferência bancária ou prestações.</li></ul><p>Peça o seu pelo WhatsApp, por telefone, por email ou na loja.</p>",
+  "tipos": [],
+  "paises": [],
+  "termina": "2027-12-31",
+  "guias": [],
+  "noites": "",
+  "regime": "",
+  "partida": "",
+  "preco_nota": "valor à sua escolha",
+  "icones": [],
+  "inclui": [
+   "Valor livre, à sua escolha",
+   "Validade de 1 ano",
+   "Qualquer serviço da agência",
+   "Cartão impresso ou PDF por email"
+  ],
+  "nao_inclui": [],
+  "condicoes": "Válido por 1 ano a partir da data de compra. Utilização única, de uma só vez, em qualquer serviço da agência. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
  }
 ]
