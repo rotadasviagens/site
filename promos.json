@@ -1862,7 +1862,8 @@
    "Extensão de praia (opcional)"
   ],
   "condicoes": "Preço indicativo, sujeito a disponibilidade. Não válido no Natal e Fim de Ano, Semana Santa e festas locais. Mínimo 2 pessoas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
-  "adicionada": "2026-12-13"
+  "adicionada": "2026-12-13",
+  "partidas_diarias_ate": "2027-11-30"
  },
  {
   "ref": "RV-CHI-1121",
