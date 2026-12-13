@@ -1776,5 +1776,115 @@
     "http://pt.china-embassy.gov.cn/"
    ]
   ]
+ },
+ {
+  "id": "chipre",
+  "nome": "Chipre (Ayia Napa e Protaras)",
+  "pais": "Chipre",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Maio, junho, setembro e outubro: mar quente e calor suportável. Julho e agosto são muito quentes (35 °C ou mais) e mais concorridos.",
+  "clima": "Mediterrânico: verões quentes, secos e soalheiros (30 a 35 °C), mar a 25-27 °C de julho a outubro. Invernos amenos e chuvosos.",
+  "documentos": "País da União Europeia: basta o Cartão de Cidadão ou o passaporte válidos. Confirme as regras em vigor no Portal das Comunidades.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença e seguro de viagem. Protetor solar, chapéu e muita água no verão. A água da torneira é potável, mas muitos preferem engarrafada.",
+  "moeda": "Euro (EUR). Cartões aceites em quase todo o lado.",
+  "eletricidade": "240 V, tomadas tipo G (britânicas): leve adaptador. Atenção: conduz-se pela esquerda.",
+  "visitar": [
+   "Praia de Nissi e Ayia Napa",
+   "Cabo Greco: grutas marinhas e a Ponte do Amor",
+   "Fig Tree Bay em Protaras",
+   "Larnaca: igreja de São Lázaro e lago salgado",
+   "Nicósia: cidade velha e muralhas venezianas",
+   "Kourion e Pafos (património mundial UNESCO)"
+  ],
+  "comer": [
+   "Halloumi grelhado",
+   "Meze cipriota",
+   "Souvlaki e sheftalia",
+   "Kleftiko (borrego no forno)",
+   "Vinho Commandaria"
+  ],
+  "contactos": {
+   "emergencia": "112 (emergência geral).",
+   "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Embaixada de Portugal em Nicósia.",
+   "hospital": "Hospital Geral de Famagusta (Paralimni) e Hospital Geral de Larnaca; use também os indicados pelo seguro de viagem."
+  },
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "Visit Cyprus (turismo oficial)",
+    "https://www.visitcyprus.com/"
+   ]
+  ]
+ },
+ {
+  "id": "cabo-verde-sal",
+  "nome": "Cabo Verde (Ilha do Sal)",
+  "pais": "Cabo Verde",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "melhor": "Novembro a junho: sol quase garantido, 24 a 28 °C e vento constante (ótimo para kitesurf e windsurf). Agosto a outubro é a época das (poucas) chuvas, mais quente e húmida.",
+  "clima": "Seco e soalheiro todo o ano. No inverno faz 24 a 26 °C de dia, com noites frescas e vento; o mar ronda os 22 a 24 °C.",
+  "documentos": "Passaporte válido por mais de 6 meses. Os cidadãos da UE não precisam de visto para turismo até 30 dias, mas têm de fazer o pré-registo online (EASE) pelo menos 5 dias antes da viagem. Confirme as regras no Portal das Comunidades.",
+  "saude": "Não há vacinas obrigatórias para quem viaja de Portugal. Use repelente (há casos de dengue), protetor solar e chapéu. Beba água engarrafada.",
+  "moeda": "Escudo cabo-verdiano (CVE), com câmbio fixo ao euro. O euro é aceite em muitos hotéis e lojas de Santa Maria; há multibancos (Vinti4) e cartões aceites nos hotéis.",
+  "eletricidade": "220 V, tomadas tipo C e F (iguais às portuguesas).",
+  "visitar": [
+   "Praia e pontão de Santa Maria",
+   "Salinas de Pedra de Lume (flutuar na cratera)",
+   "Buracona e o Olho Azul",
+   "Baía da Parda (Shark Bay) com tubarões-limão",
+   "Kite Beach",
+   "Miradouro do Monte Grande, em Espargos"
+  ],
+  "comer": [
+   "Cachupa",
+   "Peixe e lagosta grelhados",
+   "Atum fresco",
+   "Pastel com diabo dentro",
+   "Grogue e ponche"
+  ],
+  "contactos": {
+   "emergencia": "132 (polícia), 130 (ambulância), 131 (bombeiros).",
+   "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Embaixada de Portugal na Praia (ilha de Santiago).",
+   "hospital": "Clínicas privadas em Santa Maria e centro de saúde em Espargos; use os indicados pelo seguro de viagem."
+  },
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "EASE - pré-registo de viajantes (Governo de Cabo Verde)",
+    "https://www.ease.gov.cv/"
+   ]
+  ]
  }
 ]
