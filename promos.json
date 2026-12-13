@@ -1703,5 +1703,165 @@
   ],
   "nao_inclui": [],
   "condicoes": "Válido por 1 ano a partir da data de compra. Utilização única, de uma só vez, em qualquer serviço da agência. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "ref": "RV-SAF-1130",
+  "titulo": "Safari Express no Quénia",
+  "imagem": "img/safari-express-no-quenia.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Safari Express no Quénia, Nairobi e Masai Mara, desde 1.869€",
+  "etiqueta": "Safari • Partidas até novembro 2027",
+  "preco_desde": 1869,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "5 dias / 3 noites com voos: Nairobi e safari de 4x4 na Reserva Nacional de Masai Mara. Pode juntar praia no fim: Mombaça, Zanzibar, Maldivas, Seychelles ou Maurícia.",
+  "detalhes_html": "<p><b>Programa (5 dias / 3 noites + noite a bordo no regresso)</b></p><ol><li>Portugal › Nairobi, voo com escala. Noite a bordo.</li><li>Nairobi: chegada, transfere para o hotel e dia livre.</li><li>Nairobi › Masai Mara por estrada. Almoço no lodge e safari ao entardecer. Jantar.</li><li>Masai Mara: safaris de manhã e à tarde (pensão completa). Opcional: safari de balão ao amanhecer.</li><li>Masai Mara › Nairobi (cerca de 5 h) e voo de regresso.</li><li>Chegada a Portugal.</li></ol><p><b>Partidas:</b> segundas, quartas, quintas e sábados, até novembro de 2027.</p><p><b>Extensões de praia possíveis:</b> Mombaça (comboio ou avião), Zanzibar, Maldivas, Seychelles, Praslin ou Maurícia.</p><p>Entre julho e novembro dá-se a Grande Migração em Masai Mara. Visto do Quénia não incluído. Bagagem maleável (64 x 46 cm) nos veículos de safari. Partidas no Natal podem ter suplemento.</p>",
+  "tipos": [
+   "Cultura",
+   "Praia"
+  ],
+  "paises": [
+   "Quénia"
+  ],
+  "termina": "2027-11-30",
+  "guias": [
+   "quenia",
+   "zanzibar",
+   "maldivas",
+   "mauricia"
+  ],
+  "noites": "3 noites",
+  "regime": "Alojamento; pensão completa em Masai Mara",
+  "partida": "Portugal (voos com escala)",
+  "preco_nota": "preço indicativo por pessoa, com voos",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos em linha regular, classe económica, com taxas",
+   "Alojamento nos hotéis previstos ou similares",
+   "2 almoços e 2 jantares (sem bebidas)",
+   "Safari em grupo em 4x4 com motorista-guia em espanhol",
+   "Entradas nos parques",
+   "Água mineral nos veículos",
+   "Transferes",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Visto do Quénia",
+   "Bebidas",
+   "Safari de balão (opcional)",
+   "Extensões de praia"
+  ],
+  "condicoes": "Preço indicativo, sujeito a disponibilidade. Partidas no Natal podem ter suplemento. Voos que cheguem a Nairobi até às 05h00 obrigam a noite extra. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "ref": "RV-PER-1130",
+  "titulo": "Peru Essencial",
+  "imagem": "img/peru-essencial.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Peru Essencial: Lima, Cusco, Vale Sagrado, Machu Picchu e Lago Titicaca, desde 2.285€",
+  "etiqueta": "Partidas diárias até novembro 2027",
+  "preco_desde": 2285,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "9 dias / 7 noites com voos: Lima, Cusco, Vale Sagrado, Machu Picchu e Puno, com as ilhas do Lago Titicaca. Possibilidade de extensão de praia.",
+  "detalhes_html": "<p><b>Programa (9 dias / 7 noites)</b></p><ol><li>Portugal › Lima, voo com escala. Transfere e resto do dia livre.</li><li>Lima: visita da cidade (Miraflores, Parque do Amor, Huaca Pucllana, Praça de Armas, Catedral, Convento de Santo Domingo).</li><li>Lima › Cusco em avião. De tarde, bairro de San Blas, Catedral e Koricancha.</li><li>Vale Sagrado: Chinchero, Moray e Ollantaytambo, com almoço.</li><li>Comboio para Machu Picchu, visita guiada, almoço e regresso a Cusco.</li><li>Cusco › Puno em autocarro turístico (cerca de 10 h), com Andahuaylillas, Raqchi, La Raya (almoço) e Pucará.</li><li>Lago Titicaca: ilhas flutuantes dos Uros e ilha de Taquile, com almoço típico.</li><li>Puno › Lima › Portugal. Noite a bordo.</li><li>Chegada a Portugal.</li></ol><p><b>Alojamento:</b> Lima 2 noites, Cusco 1, Vale Sagrado 1, Cusco 1 e Puno 2.</p><p><b>Partidas:</b> diárias, até novembro de 2027. Serviços garantidos a partir de 2 pessoas.</p><p>Preços não válidos no Natal e Fim de Ano, Semana Santa e festas locais. Para Machu Picchu leve só uma mala de mão (5 kg); o resto da bagagem fica em Cusco. Atenção à altitude (mais de 3.400 m).</p>",
+  "tipos": [
+   "Cultura"
+  ],
+  "paises": [
+   "Peru"
+  ],
+  "termina": "2027-11-30",
+  "guias": [
+   "peru"
+  ],
+  "noites": "7 noites",
+  "regime": "Alojamento e pequeno-almoço + 4 almoços",
+  "partida": "Portugal (voos com escala)",
+  "preco_nota": "preço indicativo por pessoa, com voos",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos em linha regular, classe económica, com taxas",
+   "7 noites com pequeno-almoço",
+   "4 almoços (sem bebidas)",
+   "Comboio Expedition para Machu Picchu",
+   "Autocarro turístico Cusco › Puno",
+   "Visitas com guias locais e entradas em Cusco e no Vale Sagrado",
+   "Transferes",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Bebidas",
+   "Refeições não indicadas",
+   "Extensão de praia (opcional)"
+  ],
+  "condicoes": "Preço indicativo, sujeito a disponibilidade. Não válido no Natal e Fim de Ano, Semana Santa e festas locais. Mínimo 2 pessoas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+ },
+ {
+  "ref": "RV-CHI-1121",
+  "titulo": "China Imprescindível",
+  "imagem": "img/china-imprescindivel.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "China Imprescindível: Pequim, Xian e Xangai, desde 2.275€",
+  "etiqueta": "Partidas aos domingos até novembro 2027",
+  "preco_desde": 2275,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "10 dias / 7 noites com voos: Pequim (3 noites), Xian (2) e Xangai (2), com a Grande Muralha, jantar de pato à Pequim, Guerreiros de Terracota e o Bund. Hotéis de 4*.",
+  "detalhes_html": "<p><b>Programa (10 dias / 7 noites, hotéis de 4*)</b></p><ol><li>Portugal › Pequim, voo com escala. Noite a bordo.</li><li>Pequim: chegada, transfere e dia livre.</li><li>Pequim: Cidade Proibida, Praça Tian'anmen e Palácio de Verão, com almoço.</li><li>Pequim: Grande Muralha, almoço, paragem no Ninho e no Cubo de Água; jantar de pato à Pequim.</li><li>Templo do Céu e comboio de alta velocidade para Xian.</li><li>Xian: Guerreiros de Terracota, almoço, Pagode do Grande Ganso Selvagem e bairro muçulmano.</li><li>Voo Xian › Xangai.</li><li>Xangai: Torre Jin Mao, passeio pelo Bund, almoço, Templo do Buda de Jade e cidade antiga.</li><li>Xangai › Portugal. Noite a bordo.</li><li>Chegada a Portugal.</li></ol><p><b>Partidas:</b> aos domingos, até novembro de 2027. Circuito em grupo com guias locais em espanhol.</p><p><b>Extensões possíveis:</b> praias (Phuket, Koh Samui, Krabi, Bali, Maldivas, Seychelles) ou cidades (Hong Kong, Macau).</p><p>Nos comboios não há despacho de bagagem: cada passageiro leva a sua mala.</p>",
+  "tipos": [
+   "Cultura"
+  ],
+  "paises": [
+   "China"
+  ],
+  "termina": "2027-11-21",
+  "guias": [
+   "china"
+  ],
+  "noites": "7 noites",
+  "regime": "Pequeno-almoço + 4 almoços e 1 jantar",
+  "partida": "Portugal (voos com escala)",
+  "preco_nota": "preço indicativo por pessoa, com voos",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos em linha regular, classe económica, com taxas",
+   "7 noites em hotéis de 4* com pequeno-almoço",
+   "4 almoços e 1 jantar de pato à Pequim (sem bebidas)",
+   "Comboio de alta velocidade Pequim › Xian e voo Xian › Xangai",
+   "Visitas e entradas com guias locais em espanhol",
+   "Transferes",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Bebidas",
+   "Refeições não indicadas",
+   "Extensões (opcionais)"
+  ],
+  "condicoes": "Preço indicativo, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
  }
 ]

@@ -1664,5 +1664,117 @@
     "https://www.bahamas.com/"
    ]
   ]
+ },
+ {
+  "id": "peru",
+  "nome": "Peru (Lima, Cusco, Machu Picchu e Titicaca)",
+  "pais": "Peru",
+  "meses": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Maio a outubro: estação seca nos Andes, ideal para Cusco, Machu Picchu e o Lago Titicaca. De dezembro a março chove muito na serra (o Caminho Inca fecha em fevereiro).",
+  "clima": "Lima tem clima ameno e seco (15 a 27 °C). Em Cusco e Puno, acima dos 3.400 m, os dias são soalheiros e as noites frias, com temperaturas negativas de junho a agosto. Leve roupa por camadas, casaco quente, chapéu e protetor solar.",
+  "documentos": "Passaporte válido por mais de 6 meses. Os portugueses não precisam de visto para turismo. Confirme as regras em vigor antes de viajar no Portal das Comunidades.",
+  "saude": "Não há vacinas obrigatórias para este roteiro (a febre amarela só é recomendada para a Amazónia). Atenção à altitude em Cusco e Puno: descanse no primeiro dia, beba muita água e chá de coca e evite álcool. Fale com o seu médico ou consulta do viajante. Beba água engarrafada.",
+  "moeda": "Sol peruano (PEN). Cartões aceites nas cidades; leve dinheiro para mercados e gorjetas. Dólares em notas novas trocam-se facilmente.",
+  "eletricidade": "220 V, tomadas tipo A e C (as fichas europeias costumam servir nas tipo C). Leve adaptador.",
+  "visitar": [
+   "Machu Picchu",
+   "Cusco: Praça de Armas, Koricancha e bairro de San Blas",
+   "Vale Sagrado: Pisac, Moray, Chinchero e Ollantaytambo",
+   "Lago Titicaca: ilhas flutuantes dos Uros e Taquile",
+   "Lima: centro histórico e Miraflores"
+  ],
+  "comer": [
+   "Ceviche",
+   "Lomo saltado",
+   "Ají de gallina",
+   "Quinoa e batatas andinas",
+   "Pisco sour"
+  ],
+  "contactos": {
+   "emergencia": "105 (polícia), 116 (bombeiros), 117 (ambulância). Polícia de Turismo em Lima e Cusco.",
+   "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Embaixada de Portugal em Lima.",
+   "hospital": "Clínicas privadas em Lima e Cusco; use as indicadas pelo seguro de viagem."
+  },
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "Migraciones Peru (gob.pe)",
+    "https://www.gob.pe/migraciones"
+   ],
+   [
+    "Peru Travel (turismo oficial)",
+    "https://www.peru.travel/"
+   ]
+  ]
+ },
+ {
+  "id": "china",
+  "nome": "China (Pequim, Xian e Xangai)",
+  "pais": "China",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   2,
+   1,
+   1,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril-maio e setembro-outubro: temperaturas agradáveis e céu mais limpo. Evite a Semana Dourada (1 a 7 de outubro) e o Ano Novo Chinês, com muita gente e preços altos.",
+  "clima": "Continental: invernos frios e secos em Pequim e Xian (abaixo de 0 °C), verões quentes e húmidos (30 °C ou mais). Xangai é mais húmida, com chuvas de junho a agosto.",
+  "documentos": "Passaporte válido por mais de 6 meses, com páginas em branco. Os portugueses beneficiam de isenção de visto para estadias turísticas curtas (até 30 dias), num regime temporário que tem sido prolongado; confirme sempre antes de viajar junto da Embaixada da China ou do Portal das Comunidades.",
+  "saude": "Não há vacinas obrigatórias. Leve seguro de viagem com assistência médica. Beba água engarrafada. Em dias de poluição, uma máscara pode ajudar.",
+  "moeda": "Yuan renminbi (CNY). Na China paga-se quase tudo por telemóvel (Alipay e WeChat Pay já aceitam cartões estrangeiros); leve também algum dinheiro.",
+  "eletricidade": "220 V, tomadas tipo A, C e I. Leve adaptador universal.",
+  "visitar": [
+   "Grande Muralha",
+   "Cidade Proibida e Praça Tian'anmen",
+   "Templo do Céu e Palácio de Verão",
+   "Guerreiros de Terracota em Xian",
+   "Bund e Templo do Buda de Jade em Xangai"
+  ],
+  "comer": [
+   "Pato à Pequim (pato lacado)",
+   "Dumplings (jiaozi)",
+   "Massas de Xian (biangbiang)",
+   "Xiaolongbao em Xangai",
+   "Chá verde"
+  ],
+  "contactos": {
+   "emergencia": "110 (polícia), 120 (ambulância), 119 (bombeiros).",
+   "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Embaixada de Portugal em Pequim e Consulado-Geral em Xangai.",
+   "hospital": "Hospitais internacionais em Pequim e Xangai; use os indicados pelo seguro de viagem."
+  },
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "Embaixada da China em Portugal",
+    "http://pt.china-embassy.gov.cn/"
+   ]
+  ]
  }
 ]
