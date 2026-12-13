@@ -2024,5 +2024,81 @@
   "condicoes": "Preço desde, por pessoa, sujeito a alterações conforme a data e o momento da reserva, e a disponibilidade. Reservas até 26 de março de 2027. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "adicionada": "2026-12-13",
   "video": "img/ilha-do-sal-inverno-ao-sol.mp4"
+ },
+ {
+  "ref": "RV-FES-0520",
+  "id": "festa-da-flor-2027-na-madeira",
+  "titulo": "Festa da Flor 2027 na Madeira",
+  "imagem": "img/festa-da-flor-2027-na-madeira.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Festa da Flor 2027 na Madeira, 5 dias com voos de Lisboa ou Porto desde 755€, partidas 29 de abril, 13 e 20 de maio",
+  "etiqueta": "Festa da Flor • 3 datas",
+  "preco_desde": 755,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [
+   {
+    "nome": "Hotel Orquídea 3* (Funchal)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Orquidea+Funchal"
+   },
+   {
+    "nome": "The Views Baía 4* (Funchal)",
+    "url": "https://www.google.com/maps/search/?api=1&query=The+Views+Baia+Funchal"
+   },
+   {
+    "nome": "The Editory Garden Funchal 3*",
+    "url": "https://www.google.com/maps/search/?api=1&query=The+Editory+Garden+Funchal"
+   },
+   {
+    "nome": "Pestana Casino Park 5* (Funchal)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pestana+Casino+Park+Funchal"
+   }
+  ],
+  "resumo": "5 dias / 4 noites no Funchal para viver a Festa da Flor 2027, com voos TAP de Lisboa ou do Porto, alojamento e pequeno-almoço, transferes e seguro. Três datas: 29 de abril, 13 de maio e 20 de maio.",
+  "detalhes_html": "<p><b>29 de abril a 3 de maio: desde 802€</b>. Eventos: 1 de maio, Cerimónia do Muro da Esperança; 2 de maio, 1.º Grande Cortejo Alegórico (com bilhete para as bancadas). Hotéis: Orquídea 3* desde 802€ • The Views Baía 4* desde 1.007€ • The Editory Garden Funchal 3* desde 1.023€ • Pestana Casino Park 5* desde 1.084€. Voos: Lisboa TP1689 29 abr 11h40-13h30, regresso TP1692 3 mai 19h35-21h20; Porto TP1701 29 abr 05h50-07h55, regresso TP1704 3 mai 15h05-17h05.</p><p><b>13 a 17 de maio: desde 802€</b>. Eventos: 15 de maio, Madeira Flower Collection; 16 de maio, 2.º Grande Cortejo Alegórico (com bilhete para as bancadas). Hotéis: Orquídea 3* desde 802€ • The Views Baía 4* desde 879€ • The Editory Garden Funchal 3* desde 884€ • Pestana Casino Park 5* desde 1.084€. Voos: Lisboa TP1687 13 mai 09h50-11h40, regresso TP1692 17 mai 19h35-21h20; Porto TP1701 13 mai 05h50-07h55, regresso TP1706 17 mai 22h45-00h45.</p><p><b>20 a 24 de maio: desde 755€</b>. Eventos: 20 a 23 de maio, Instalações Florais; 21 a 23 de maio, Madeira Classic Car Revival (esta data não inclui bilhete de cortejo). Hotéis: Orquídea 3* desde 755€ • The Views Baía 4* desde 832€ • The Editory Garden Funchal 3* desde 838€ • Pestana Casino Park 5* desde 888€. Voos: Lisboa TP1687 20 mai 09h50-11h40, regresso TP1692 24 mai 19h35-21h20; Porto TP1701 20 mai 05h50-07h55, regresso TP1706 24 mai 22h45-00h45.</p><p>Preços por pessoa em quarto duplo com pequeno-almoço.</p>",
+  "tipos": [
+   "Escapadas",
+   "Cultura"
+  ],
+  "paises": [
+   "Portugal"
+  ],
+  "termina": "2027-05-20",
+  "guias": [
+   "madeira"
+  ],
+  "partidas": [
+   "2027-04-29",
+   "2027-05-13",
+   "2027-05-20"
+  ],
+  "noites": "4 noites",
+  "regime": "Alojamento e pequeno-almoço",
+  "partida": "Lisboa ou Porto (voos TAP)",
+  "preco_nota": "por pessoa em quarto duplo, partida de 20 mai (802€ nas outras datas)",
+  "icones": [
+   "voo",
+   "hotel",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos TAP de Lisboa ou do Porto para o Funchal",
+   "4 noites no hotel escolhido com pequeno-almoço",
+   "Transferes de chegada e partida",
+   "Taxas de aeroporto (48€, sujeitas a alteração sem aviso prévio)",
+   "Seguro de viagem",
+   "Assistência local",
+   "Bilhete para as bancadas do Grande Cortejo Alegórico (partidas de 29 abr e 13 mai)"
+  ],
+  "nao_inclui": [
+   "Despesas de reserva (15€)",
+   "Taxa municipal do Funchal: 2€ por pessoa (a partir dos 13 anos) e por noite, até 7 noites",
+   "Despesas de caráter pessoal e serviços não mencionados"
+  ],
+  "condicoes": "Preços desde, por pessoa em quarto duplo, sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-13",
+  "video": "img/festa-da-flor-2027-na-madeira.mp4"
  }
 ]
