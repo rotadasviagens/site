@@ -10,7 +10,8 @@
   "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Helsínquia, noite junto ao aeroporto</li><li>Dia 2: Rovaniemi e Santa Park, com almoço e encontro com o Pai-Natal</li><li>Dia 3: quinta de renas, trenó, travessia do Círculo Polar Ártico e tour das auroras boreais</li><li>Dia 4: Husky Safari e motas de neve</li><li>Dia 5: regresso a Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.490€ / 3.435€</li><li>Criança com menos de 12 anos em cama extra: 1.020€ / 1.765€</li><li>Criança 12 a 14 anos em cama extra: 1.170€ / 2.115€</li></ul>",
   "tipos": [
    "Escapadas",
-   "Neve"
+   "Neve",
+   "Viagens de Sonho"
   ],
   "paises": [
    "Finlândia"
@@ -58,7 +59,8 @@
     "nome": "Santa's Hotel Santa Claus (ou similar), Rovaniemi",
     "url": "https://santashotels.fi/en/hotels/rovaniemi-hotel-santa-claus/"
    }
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-BAL-1228",
@@ -128,7 +130,8 @@
    }
   ],
   "img_w": 864,
-  "img_h": 1080
+  "img_h": 1080,
+  "adicionada": "2026-12-12"
  },
  {
   "titulo": "Réveillon em Porto de Galinhas, Brasil",
@@ -140,7 +143,9 @@
   "resumo": "Passagem de ano com os pés na areia, entre praias e piscinas naturais. Voos TAP, últimos lugares.",
   "detalhes_html": "<p><b>Partida a 25 de dezembro</b> (desde, por pessoa)</p><ul><li>Pousada Amada Terra: 1.830€</li><li>Pousada Recanto dos Corais: 1.986€</li><li>Pousada Recanto do Lobo: 2.051€</li><li>Tabaobi Smart Hotel: 2.083€</li><li>Porto Alto Resort: 2.600€</li></ul><p><b>Partida a 28 de dezembro</b> (desde, por pessoa)</p><ul><li>Pousada Amada Terra: 1.949€</li><li>Pousada Recanto dos Corais: 2.059€</li><li>Pousada Recanto do Lobo: 2.137€</li><li>Tabaobi Smart Hotel: 2.285€</li><li>Porto Alto Resort: 2.815€</li></ul>",
   "tipos": [
-   "Praia"
+   "Praia",
+   "Viagens de Sonho",
+   "Noivos"
   ],
   "paises": [
    "Brasil"
@@ -193,7 +198,8 @@
     "nome": "Porto Alto Resort",
     "url": "https://www.google.com/maps/search/?api=1&query=Porto+Alto+Resort%2C+Porto+de+Galinhas"
    }
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-NAT-1229",
@@ -263,7 +269,8 @@
    }
   ],
   "img_w": 864,
-  "img_h": 1080
+  "img_h": 1080,
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-CRU-1229",
@@ -326,7 +333,8 @@
    }
   ],
   "img_w": 864,
-  "img_h": 1080
+  "img_h": 1080,
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-TRO-1229",
@@ -339,7 +347,8 @@
   "resumo": "7 dias no Ártico norueguês: Tromsø, Ilhas Lofoten, Parque Polar, cultura Sami e dois tours de auroras boreais.",
   "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Lisboa › Oslo › Tromsø, 2 noites no Quality Saga Hotel ou similar</li><li>Dia 2: Tromsø livre; ao fim da tarde, tour das auroras boreais com fotógrafo profissional</li><li>Dia 3: Parque Polar em Bardu e viagem para Svolvær, 2 noites no Thon Lofoten ou similar</li><li>Dia 4: aldeias das Lofoten, seca do bacalhau e Museu Lofotr Viking; à noite, nova tentativa de auroras</li><li>Dia 5: Sortland, quinta de renas com cultura Sami; noite no Scandic Harstad ou similar</li><li>Dia 6: barco rápido para Tromsø, noite no Quality Saga Hotel ou similar</li><li>Dia 7: Tromsø › Oslo › Lisboa</li></ul><p><b>Preços por pessoa</b> (sem voos / pacote completo)</p><ul><li>Quarto duplo: 2.210€ / 3.315€</li><li>Criança com menos de 12 anos em cama extra: 1.725€ / 2.675€</li><li>Outras tipologias de quarto: sob consulta</li></ul>",
   "tipos": [
-   "Neve"
+   "Neve",
+   "Viagens de Sonho"
   ],
   "paises": [
    "Noruega"
@@ -393,7 +402,8 @@
   ],
   "img_w": 864,
   "img_h": 1080,
-  "id": "tromso-lofoten-e-auroras-boreais"
+  "id": "tromso-lofoten-e-auroras-boreais",
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-RIG-1230",
@@ -450,7 +460,8 @@
    }
   ],
   "img_w": 864,
-  "img_h": 1080
+  "img_h": 1080,
+  "adicionada": "2026-12-12"
  },
  {
   "titulo": "Férias 2027 com upgrade grátis",
@@ -462,7 +473,8 @@
   "resumo": "Reserve já as férias de 2027 e ganhe a gama Quality, mais um desconto até 125€ por pessoa.",
   "detalhes_html": "<p><b>Destinos:</b> Caraíbas Mexicanas, República Dominicana, Jamaica, Ilha Margarita e Zanzibar.</p>",
   "tipos": [
-   "Praia"
+   "Praia",
+   "Noivos"
   ],
   "paises": [
    "México",
@@ -504,7 +516,8 @@
   ],
   "condicoes": "Novas reservas de 9 a 31 de dezembro de 2026, para partidas em 2027. Não acumulável com outras promoções.",
   "img_w": 720,
-  "img_h": 900
+  "img_h": 900,
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-LUX-0131",
@@ -517,7 +530,9 @@
   "resumo": "Refúgios de luxo à beira-mar nos hotéis The Residence, com espaços acolhedores e atendimento personalizado. Zanzibar desde 1.075€, Maurícia desde 1.295€ e Maldivas desde 2.575€.",
   "detalhes_html": "<p><b>Preços desde, por pessoa</b></p><ul><li>Zanzibar, The Residence Zanzibar: 7 dias / 4 noites, desde 1.075€</li><li>Maurícia, The Residence Mauritius: 10 dias / 7 noites, desde 1.295€</li><li>Maldivas, The Residence Maldives at Dhigurah: 8 dias / 7 noites, desde 2.575€</li></ul><p>Peça-nos o orçamento com as suas datas: confirmamos o que está incluído (voos, regime e transferes) e o preço final.</p>",
   "tipos": [
-   "Praia"
+   "Praia",
+   "Viagens de Sonho",
+   "Noivos"
   ],
   "paises": [
    "Tanzânia",
@@ -558,7 +573,8 @@
     "nome": "The Residence Maldives at Dhigurah",
     "url": "https://www.google.com/maps/search/?api=1&query=The%20Residence%20Maldives%20at%20Dhigurah"
    }
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "ref": "RV-TUR-1231",
@@ -612,7 +628,8 @@
   "condicoes": "Partidas aos sábados de Lisboa e do Porto. Preço \"desde\" com base em tarifas dinâmicas, sujeito a alteração e disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "img_w": 864,
   "img_h": 1080,
-  "hoteis": []
+  "hoteis": [],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -666,7 +683,8 @@
   "condicoes": "Partida garantida a 24 de dezembro. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "partidas": [
    "2026-12-24"
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -720,7 +738,8 @@
   "condicoes": "Partida garantida a 30 de dezembro. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "partidas": [
    "2026-12-30"
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -775,7 +794,8 @@
   "condicoes": "Partida garantida a 30 de dezembro. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "partidas": [
    "2026-12-30"
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -834,7 +854,8 @@
   "partidas": [
    "2026-12-29",
    "2026-12-30"
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -890,7 +911,8 @@
   "condicoes": "Voos: gastos totais após confirmação. Serviços terrestres: gastos totais se cancelado a menos de 30 dias da partida. Mínimo de 10 participantes. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "partidas": [
    "2026-12-26"
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": "Preço sob consulta",
@@ -930,7 +952,8 @@
    "Conforme orçamento"
   ],
   "condicoes": "Preço sob consulta, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
-  "partidas_diarias_ate": "2027-01-06"
+  "partidas_diarias_ate": "2027-01-06",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -953,7 +976,8 @@
   "detalhes_html": "<p><b>Itinerário</b>: Madrid › Luxor (embarque) • Luxor: Vale dos Reis, Medinat Habu, Colossos de Memnon, Karnak e Luxor • Edfu e Kom Ombo • Assuão: feluca e Templo de Philae (opcional Abu Simbel) • voo Assuão › Cairo • Cairo: Pirâmides, Esfinge e Templo do Vale (opcional Grande Museu Egípcio) • dia livre no Cairo (opcional Mênfis, Sakkara e Cidadela) • regresso a Madrid.</p><p>Saídas de Madrid às segundas e sábados. Visitas com guia egiptólogo em espanhol.</p><p><b>Alojamento</b>: barco 4* (ex.: Al Nabilatan, Queen Sheeba, King Thebes) ou 5* conforme a opção; hotéis no Cairo de 3*/4* a 5* sup (opções A a E). Preço desde 1.084€ na opção mais económica.</p><p>Disponível pacote opcional de visitas extra + pensão completa no Cairo.</p>",
   "tipos": [
    "Cultura",
-   "Cruzeiros"
+   "Cruzeiros",
+   "Grandes viagens"
   ],
   "paises": [
    "Egipto"
@@ -988,7 +1012,8 @@
    "Bebidas e extras pessoais",
    "Visitas opcionais"
   ],
-  "condicoes": "Partida de Madrid (deslocação até Madrid não incluída). Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Partida de Madrid (deslocação até Madrid não incluída). Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1060,7 +1085,8 @@
   "partidas": [
    "2027-03-20",
    "2027-03-27"
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1121,7 +1147,8 @@
    "Seguro opcional com cancelamento: 33€",
    "Extras pessoais"
   ],
-  "condicoes": "Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1143,7 +1170,9 @@
   "resumo": "O novo Iberostar Selection Zanzibar, inaugurado em novembro de 2026: um resort com tudo incluído para descobrir o lado mais autêntico da ilha.",
   "detalhes_html": "<p>Um novo resort com <b>tudo incluído</b> onde relaxar se torna uma arte e cada recanto convida a descobrir a magia autêntica e os segredos mais bem guardados de Zanzibar. Inauguração em novembro de 2026.</p><p><b>7 dias / 4 noites • preço indicativo 1.595€ por pessoa.</b></p><p>Peça-nos a cotação para as suas datas.</p>",
   "tipos": [
-   "Praia"
+   "Praia",
+   "Viagens de Sonho",
+   "Noivos"
   ],
   "paises": [
    "Tanzânia"
@@ -1166,7 +1195,8 @@
   "nao_inclui": [
    "Elementos não indicados; confirme na cotação"
   ],
-  "condicoes": "Preço indicativo, sujeito a datas e disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preço indicativo, sujeito a datas e disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1220,7 +1250,8 @@
   "nao_inclui": [
    "Confirme na cotação"
   ],
-  "condicoes": "Lugares limitados por partida, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Lugares limitados por partida, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1275,7 +1306,8 @@
     "nome": "Radisson Blu Resort Saïdia Beach",
     "url": "https://www.google.com/maps/search/Radisson+Blu+Resort+Saidia+Beach"
    }
-  ]
+  ],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1316,7 +1348,8 @@
    "Confirme na cotação"
   ],
   "condicoes": "Lugares limitados por partida, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
-  "hoteis": []
+  "hoteis": [],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1357,7 +1390,8 @@
    "Confirme na cotação"
   ],
   "condicoes": "Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
-  "hoteis": []
+  "hoteis": [],
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1409,7 +1443,8 @@
   "nao_inclui": [
    "Confirme na cotação"
   ],
-  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1427,7 +1462,8 @@
   "detalhes_html": "<p><b>Partida exclusiva a 22 de março de 2027</b>, do Porto e de Lisboa, com voos Turkish Airlines. 11 dias / 10 noites com 8 refeições no safari e tudo incluído em Mombaça. Delegado acompanhante durante toda a viagem.</p><p><b>Destaques</b>: Masai Mara em busca dos Big Five • passeio de barco no Lago Naivasha, entre hipopótamos e aves • Parque Nacional de Amboseli, com manadas de elefantes e o Kilimanjaro ao fundo • viagem panorâmica no comboio Madaraka Express até à costa • 5 noites em tudo incluído nas praias de Mombaça.</p>",
   "tipos": [
    "Praia",
-   "Grupos"
+   "Grupos",
+   "Grandes viagens"
   ],
   "paises": [
    "Quénia"
@@ -1463,7 +1499,8 @@
    "Autorização eletrónica de viagem (eTA)",
    "Confirme o restante na cotação"
   ],
-  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1516,7 +1553,8 @@
   "nao_inclui": [
    "Confirme na cotação"
   ],
-  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preços sujeitos a variações cambiais, de taxas de aeroporto e à disponibilidade aérea no momento da reserva. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1534,7 +1572,8 @@
   "resumo": "Quatro viagens a um mundo de gelo e aventura, todas com partidas garantidas: Lapónia Finlandesa, Tromsø e Lofoten, e duas rotas pela Islândia.",
   "detalhes_html": "<p><b>Aventura na Lapónia Finlandesa</b> • 5 dias • desde 1.920€: Rovaniemi, Aldeia do Pai Natal, Zoo Polar, passeio em trenó de huskies e renas, caça às auroras boreais.</p><p><b>Magia Ártica</b> • 6 dias • desde 2.150€: Tromsø, Ilhas Lofoten, Sortland, Harstad, Parque Polar e caça às auroras boreais.</p><p><b>Islândia Mágica</b> • 8 dias • desde 2.460€: Reiquiavique, Península de Snæfellsnes, Círculo Dourado, Lagoa Secreta, Costa Sul, Skaftafell, glaciar Skaftafellsjökull, Lagoa Glaciar Jökulsárlón, Mýrdal, Hveradalir.</p><p><b>Islândia Boreal</b> • 8 dias • desde 2.899€: Reiquiavique, Península de Snæfellsnes, Círculo Dourado, Costa Sul, Lagoa Glaciar Jökulsárlón, Península de Reykjanes, Lagoa Azul.</p><p>Todas com partidas garantidas. Peça-nos o programa completo e as datas.</p>",
   "tipos": [
-   "Neve"
+   "Neve",
+   "Grandes viagens"
   ],
   "paises": [
    "Finlândia",
@@ -1562,7 +1601,8 @@
   "nao_inclui": [
    "Confirme na cotação"
   ],
-  "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1579,7 +1619,8 @@
   "resumo": "Entre tango e cordilheiras: quatro viagens com partidas garantidas pela Argentina, Chile e Uruguai, de Buenos Aires à Patagónia, glaciares e Lagos Andinos.",
   "detalhes_html": "<p><b>Uruguai e Argentina</b> • 10 dias • desde 2.599€: Montevideu, Colónia do Sacramento, Buenos Aires.</p><p><b>Patagónia Clássica</b> • 10 dias • desde 2.920€: Buenos Aires, Ushuaia, Parque Nacional Tierra del Fuego, navegação pelo Canal Beagle, El Calafate, Glaciar Perito Moreno.</p><p><b>Vulcões e Glaciares</b> • 10 dias • desde 2.945€: Santiago, Puerto Varas, Vulcão Osorno, P. N. Vicente Pérez Rosales, Saltos do Petrohué, Puerto Natales, Torres del Paine.</p><p><b>Patagónia e Lagos Andinos</b> • 13 dias • desde 3.575€: Buenos Aires, El Calafate, Glaciar Perito Moreno, Puerto Natales, Parque Nacional Torres del Paine, Puerto Varas, Travessia dos Lagos Andinos, Bariloche.</p><p>Todas com partidas garantidas. Há mais combinações disponíveis: peça-nos o programa completo.</p>",
   "tipos": [
-   "Cultura"
+   "Cultura",
+   "Grandes viagens"
   ],
   "paises": [
    "Argentina",
@@ -1605,7 +1646,8 @@
   "nao_inclui": [
    "Confirme na cotação"
   ],
-  "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Itinerários sujeitos às condições gerais do programa. Sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-12"
  },
  {
   "destaque": null,
@@ -1623,7 +1665,9 @@
   "detalhes_html": "<p><b>Itinerário (7 noites, sábado a sábado)</b></p><ol><li>Porto Canaveral (Orlando, EUA): embarque, partida às 16h00</li><li>Nassau, Bahamas (09h00 a 18h00)</li><li>Ocean Cay, ilha privada nas Bahamas (08h00 a 18h00)</li><li>Dia de navegação</li><li>Cozumel, México (07h00 a 19h00)</li><li>Costa Maya, México (08h00 a 14h00)</li><li>Dia de navegação</li><li>Porto Canaveral: chegada às 07h00 e desembarque</li></ol><p><b>Partidas 2027 (sábados):</b> 1, 15 e 29 de maio; 12 e 26 de junho; 10 e 24 de julho; 7 e 21 de agosto; 4 e 18 de setembro; 2 e 16 de outubro.</p><p><b>Desde 424€ por pessoa</b> em camarote duplo, com taxas portuárias e taxas de serviço de hotel (305€) incluídas. Preços especiais de lançamento para o Verão 2027, com gastronomia, entretenimento a bordo e opção Tudo Incluído.</p><p>Preço só de cruzeiro: os voos para Orlando não estão incluídos. Pedimos-lhe cotação com voos e, se quiser, noites de hotel em Orlando.</p><p>Para embarcar nos EUA precisa de passaporte válido e de autorização ESTA.</p>",
   "tipos": [
    "Cruzeiros",
-   "Praia"
+   "Praia",
+   "Viagens de Sonho",
+   "Noivos"
   ],
   "paises": [
    "Bahamas",
@@ -1670,7 +1714,8 @@
    "2027-09-18",
    "2027-10-02",
    "2027-10-16"
-  ]
+  ],
+  "adicionada": "2026-12-13"
  },
  {
   "destaque": "Valor à sua escolha",
@@ -1702,7 +1747,8 @@
    "Cartão impresso ou PDF por email"
   ],
   "nao_inclui": [],
-  "condicoes": "Válido por 1 ano a partir da data de compra. Utilização única, de uma só vez, em qualquer serviço da agência. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Válido por 1 ano a partir da data de compra. Utilização única, de uma só vez, em qualquer serviço da agência. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-13"
  },
  {
   "ref": "RV-SAF-1130",
@@ -1720,7 +1766,9 @@
   "detalhes_html": "<p><b>Programa (5 dias / 3 noites + noite a bordo no regresso)</b></p><ol><li>Portugal › Nairobi, voo com escala. Noite a bordo.</li><li>Nairobi: chegada, transfere para o hotel e dia livre.</li><li>Nairobi › Masai Mara por estrada. Almoço no lodge e safari ao entardecer. Jantar.</li><li>Masai Mara: safaris de manhã e à tarde (pensão completa). Opcional: safari de balão ao amanhecer.</li><li>Masai Mara › Nairobi (cerca de 5 h) e voo de regresso.</li><li>Chegada a Portugal.</li></ol><p><b>Partidas:</b> segundas, quartas, quintas e sábados, até novembro de 2027.</p><p><b>Extensões de praia possíveis:</b> Mombaça (comboio ou avião), Zanzibar, Maldivas, Seychelles, Praslin ou Maurícia.</p><p>Entre julho e novembro dá-se a Grande Migração em Masai Mara. Visto do Quénia não incluído. Bagagem maleável (64 x 46 cm) nos veículos de safari. Partidas no Natal podem ter suplemento.</p>",
   "tipos": [
    "Cultura",
-   "Praia"
+   "Praia",
+   "Grandes viagens",
+   "Noivos"
   ],
   "paises": [
    "Quénia"
@@ -1759,7 +1807,8 @@
    "Safari de balão (opcional)",
    "Extensões de praia"
   ],
-  "condicoes": "Preço indicativo, sujeito a disponibilidade. Partidas no Natal podem ter suplemento. Voos que cheguem a Nairobi até às 05h00 obrigam a noite extra. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preço indicativo, sujeito a disponibilidade. Partidas no Natal podem ter suplemento. Voos que cheguem a Nairobi até às 05h00 obrigam a noite extra. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-13"
  },
  {
   "ref": "RV-PER-1130",
@@ -1776,7 +1825,8 @@
   "resumo": "9 dias / 7 noites com voos: Lima, Cusco, Vale Sagrado, Machu Picchu e Puno, com as ilhas do Lago Titicaca. Possibilidade de extensão de praia.",
   "detalhes_html": "<p><b>Programa (9 dias / 7 noites)</b></p><ol><li>Portugal › Lima, voo com escala. Transfere e resto do dia livre.</li><li>Lima: visita da cidade (Miraflores, Parque do Amor, Huaca Pucllana, Praça de Armas, Catedral, Convento de Santo Domingo).</li><li>Lima › Cusco em avião. De tarde, bairro de San Blas, Catedral e Koricancha.</li><li>Vale Sagrado: Chinchero, Moray e Ollantaytambo, com almoço.</li><li>Comboio para Machu Picchu, visita guiada, almoço e regresso a Cusco.</li><li>Cusco › Puno em autocarro turístico (cerca de 10 h), com Andahuaylillas, Raqchi, La Raya (almoço) e Pucará.</li><li>Lago Titicaca: ilhas flutuantes dos Uros e ilha de Taquile, com almoço típico.</li><li>Puno › Lima › Portugal. Noite a bordo.</li><li>Chegada a Portugal.</li></ol><p><b>Alojamento:</b> Lima 2 noites, Cusco 1, Vale Sagrado 1, Cusco 1 e Puno 2.</p><p><b>Partidas:</b> diárias, até novembro de 2027. Serviços garantidos a partir de 2 pessoas.</p><p>Preços não válidos no Natal e Fim de Ano, Semana Santa e festas locais. Para Machu Picchu leve só uma mala de mão (5 kg); o resto da bagagem fica em Cusco. Atenção à altitude (mais de 3.400 m).</p>",
   "tipos": [
-   "Cultura"
+   "Cultura",
+   "Grandes viagens"
   ],
   "paises": [
    "Peru"
@@ -1811,7 +1861,8 @@
    "Refeições não indicadas",
    "Extensão de praia (opcional)"
   ],
-  "condicoes": "Preço indicativo, sujeito a disponibilidade. Não válido no Natal e Fim de Ano, Semana Santa e festas locais. Mínimo 2 pessoas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preço indicativo, sujeito a disponibilidade. Não válido no Natal e Fim de Ano, Semana Santa e festas locais. Mínimo 2 pessoas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-13"
  },
  {
   "ref": "RV-CHI-1121",
@@ -1828,7 +1879,8 @@
   "resumo": "10 dias / 7 noites com voos: Pequim (3 noites), Xian (2) e Xangai (2), com a Grande Muralha, jantar de pato à Pequim, Guerreiros de Terracota e o Bund. Hotéis de 4*.",
   "detalhes_html": "<p><b>Programa (10 dias / 7 noites, hotéis de 4*)</b></p><ol><li>Portugal › Pequim, voo com escala. Noite a bordo.</li><li>Pequim: chegada, transfere e dia livre.</li><li>Pequim: Cidade Proibida, Praça Tian'anmen e Palácio de Verão, com almoço.</li><li>Pequim: Grande Muralha, almoço, paragem no Ninho e no Cubo de Água; jantar de pato à Pequim.</li><li>Templo do Céu e comboio de alta velocidade para Xian.</li><li>Xian: Guerreiros de Terracota, almoço, Pagode do Grande Ganso Selvagem e bairro muçulmano.</li><li>Voo Xian › Xangai.</li><li>Xangai: Torre Jin Mao, passeio pelo Bund, almoço, Templo do Buda de Jade e cidade antiga.</li><li>Xangai › Portugal. Noite a bordo.</li><li>Chegada a Portugal.</li></ol><p><b>Partidas:</b> aos domingos, até novembro de 2027. Circuito em grupo com guias locais em espanhol.</p><p><b>Extensões possíveis:</b> praias (Phuket, Koh Samui, Krabi, Bali, Maldivas, Seychelles) ou cidades (Hong Kong, Macau).</p><p>Nos comboios não há despacho de bagagem: cada passageiro leva a sua mala.</p>",
   "tipos": [
-   "Cultura"
+   "Cultura",
+   "Grandes viagens"
   ],
   "paises": [
    "China"
@@ -1862,6 +1914,7 @@
    "Refeições não indicadas",
    "Extensões (opcionais)"
   ],
-  "condicoes": "Preço indicativo, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva."
+  "condicoes": "Preço indicativo, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-13"
  }
 ]
