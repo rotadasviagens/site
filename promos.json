@@ -464,6 +464,62 @@
   "adicionada": "2026-12-12"
  },
  {
+  "titulo": "Férias 2027 com upgrade grátis",
+  "imagem": "img/ferias.jpg",
+  "alt": "Praia das Caraíbas ao pôr do sol com um presente",
+  "etiqueta": "Reservas até 31 dez",
+  "preco_desde": null,
+  "destaque": "Quality grátis",
+  "resumo": "Reserve já as férias de 2027 e ganhe a gama Quality, mais um desconto até 125€ por pessoa.",
+  "detalhes_html": "<p><b>Destinos:</b> Caraíbas Mexicanas, República Dominicana, Jamaica, Ilha Margarita e Zanzibar.</p>",
+  "tipos": [
+   "Praia",
+   "Noivos"
+  ],
+  "paises": [
+   "México",
+   "República Dominicana",
+   "Jamaica",
+   "Venezuela",
+   "Tanzânia"
+  ],
+  "termina": "2026-12-31",
+  "guias": [
+   "caraibas-mexicanas",
+   "republica-dominicana",
+   "jamaica",
+   "ilha-margarita",
+   "zanzibar"
+  ],
+  "noites": null,
+  "regime": "Conforme o hotel escolhido",
+  "partida": null,
+  "preco_nota": null,
+  "ultimos": false,
+  "icones": [
+   "voo",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Gama Quality oferecida: reserva de lugar, check-in e embarque prioritários",
+   "Fast Track no aeroporto de Lisboa",
+   "Set de conforto no voo de partida",
+   "2 bebidas alcoólicas e refrigerantes ilimitados durante a refeição",
+   "Transferes diretos",
+   "Wi-Fi eSIM",
+   "Seguro Plus",
+   "Desconto de 100€ por pessoa (Quality) ou 125€ por pessoa (Absolut)"
+  ],
+  "nao_inclui": [
+   "Gama Absolut: mais 100€"
+  ],
+  "condicoes": "Novas reservas de 9 a 31 de dezembro de 2026, para partidas em 2027. Não acumulável com outras promoções.",
+  "img_w": 720,
+  "img_h": 900,
+  "adicionada": "2026-12-12"
+ },
+ {
   "ref": "RV-LUX-0131",
   "titulo": "Luxo junto ao mar: Zanzibar, Maurícia e Maldivas",
   "imagem": "img/luxo-junto-ao-mar-zanzibar-mauricia-e-maldivas.jpg",
