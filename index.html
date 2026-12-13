@@ -169,6 +169,9 @@ svg.cover{display:block;height:auto}
  body{padding-bottom:64px}
 }
 .ph{position:relative}
+.vid{position:absolute;right:12px;top:12px;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 16px 0 12px;font-size:14px;font-weight:700;background:#c8611fee;color:#fff;border:0;border-radius:999px;cursor:pointer}
+.vid svg{width:18px;height:18px}
+.ph video{display:block;width:100%;height:auto;background:#000}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag.cd{color:var(--red)}
 .tag.lt{color:#b3261e}
@@ -629,7 +632,7 @@ function card(x){
   const factos=[x.noites,x.regime,x.partida&&('Partida de '+x.partida)].filter(Boolean).map(esc).join(' · ');
   const li=a=>a&&a.length?'<ul>'+a.map(v=>`<li>${esc(v)}</li>`).join('')+'</ul>':'';
   const gl=(x.guias||[]).filter(id=>GUIAS[id]);
-  return `<article class="promo${x.alta?' destaque':''}" id="promo-${esc(slug(x))}" data-i="${todas.indexOf(x)}"><div class="ph"><img src="${esc((x.foto||x.imagem).replace('.jpg','.webp'))}" alt="${esc(x.foto?(x.foto_alt||x.titulo):x.alt)}" loading="lazy" decoding="async" width="${x.foto?(x.foto_w||1200):(x.img_w||720)}" height="${x.foto?(x.foto_h||800):(x.img_h||900)}">${x.foto?`<button type="button" class="cartaz" data-cartaz="${esc(x.imagem.replace('.jpg','.webp'))}" data-foto="${esc(x.foto.replace('.jpg','.webp'))}">Ver cartaz</button>`:''}</div><div class="body"><div class="tags">${novo(x)?'<span class="tag nv">Novidade</span>':''}${x.alta?'<span class="tag alta-t">Em alta</span>':''}<span class="tag">${esc(x.etiqueta)}</span>${cd?`<span class="tag cd">${cd}</span>`:''}${x.ultimos?'<span class="tag lt">Últimos lugares</span>':''}</div><h3>${esc(x.titulo)}</h3>${factos?`<p class="factos">${factos}</p>`:''}
+  return `<article class="promo${x.alta?' destaque':''}" id="promo-${esc(slug(x))}" data-i="${todas.indexOf(x)}"><div class="ph"><img src="${esc((x.foto||x.imagem).replace('.jpg','.webp'))}" alt="${esc(x.foto?(x.foto_alt||x.titulo):x.alt)}" loading="lazy" decoding="async" width="${x.foto?(x.foto_w||1200):(x.img_w||720)}" height="${x.foto?(x.foto_h||800):(x.img_h||900)}">${x.foto?`<button type="button" class="cartaz" data-cartaz="${esc(x.imagem.replace('.jpg','.webp'))}" data-foto="${esc(x.foto.replace('.jpg','.webp'))}">Ver cartaz</button>`:''}${x.video?`<button type="button" class="vid" data-video="${esc(x.video)}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver vídeo</button>`:''}</div><div class="body"><div class="tags">${novo(x)?'<span class="tag nv">Novidade</span>':''}${x.alta?'<span class="tag alta-t">Em alta</span>':''}<span class="tag">${esc(x.etiqueta)}</span>${cd?`<span class="tag cd">${cd}</span>`:''}${x.ultimos?'<span class="tag lt">Últimos lugares</span>':''}</div><h3>${esc(x.titulo)}</h3>${factos?`<p class="factos">${factos}</p>`:''}
   <div class="price">${preco}</div>${x.preco_nota?`<p class="pn">${esc(x.preco_nota)}</p>`:''}
   ${(x.icones||[]).length?`<ul class="inc">${x.icones.filter(k=>II[k]).map(k=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${II[k][1]}</svg>${II[k][0]}</li>`).join('')}</ul>`:''}
     <p>${esc(x.resumo)}</p>
@@ -651,6 +654,7 @@ const ev=(nome,x,extra)=>{try{const d=Object.assign(x?{promo:x.titulo,destino:x.
 const vistas=new Set();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const x=todas[+e.target.dataset.i];if(x&&!vistas.has(x.titulo)){vistas.add(x.titulo);ev('promo_vista',x)}io.unobserve(e.target)}),{threshold:.5});
 grid.addEventListener('toggle',e=>{const a=e.target.closest('.promo');if(a&&e.target.open){const x=todas[+a.dataset.i];if(e.target.classList.contains('gd')||e.target.classList.contains('gsub'))ev('guia_aberto',x,{guia:e.target.querySelector('summary').textContent});else ev('promo_detalhes',x)}},true);
+grid.addEventListener('click',e=>{const vb=e.target.closest('.vid');if(vb){const ph=vb.parentNode,x=todas[+vb.closest('.promo').dataset.i];ph.innerHTML=`<video src="${esc(vb.dataset.video)}" muted playsinline controls autoplay preload="none" width="1080" height="1920"></video>`;ev('promo_video',x);return}});
 grid.addEventListener('click',e=>{const cz=e.target.closest('.cartaz');if(cz){const im=cz.parentNode.querySelector('img'),c=im.getAttribute('src')===cz.dataset.cartaz;im.src=c?cz.dataset.foto:cz.dataset.cartaz;im.removeAttribute('width');im.removeAttribute('height');cz.textContent=c?'Ver cartaz':'Ver foto';return}});
 grid.addEventListener('click',e=>{const a=e.target.closest('.promo');if(!a)return;const x=todas[+a.dataset.i];if(e.target.closest('[data-d]'))ev('promo_pedido',x);else if(e.target.closest('[data-w]'))ev('promo_whatsapp',x);else if(e.target.closest('.hot a'))ev('hotel_fotos',x,{hotel:e.target.textContent});else if(e.target.closest('.glinks a'))ev('guia_aberto',x,{guia:e.target.textContent})});
 function draw(){
