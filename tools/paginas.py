@@ -66,7 +66,7 @@ def pagina(x):
 <meta property="og:locale" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<script>location.replace({json.dumps(destino)})</script>
+<script>(function(){{var q=location.search,r=document.referrer,h="";try{{h=r?new URL(r).hostname:""}}catch(_){{}}if(!/utm_source=/.test(q)){{var s=/facebook|fb\\./.test(h)?"facebook":/instagram/.test(h)?"instagram":/tiktok/.test(h)?"tiktok":/whatsapp|wa\\.me/.test(h)?"whatsapp":/google/.test(h)?"google":(h&&h.indexOf("rotadasviagens")<0?h:"");if(s)q=(q?q+"&":"?")+"utm_source="+encodeURIComponent(s)+"&utm_medium=partilha"}}location.replace("/"+q+{json.dumps("#promo-"+s)})}})()</script>
 <style>body{{font-family:system-ui,sans-serif;background:#231107;color:#f3e2bf;text-align:center;padding:40px 16px}}a{{color:#e3c48a}}img{{max-width:min(100%,420px);height:auto;border-radius:6px}}</style>
 </head>
 <body>
