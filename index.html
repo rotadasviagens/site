@@ -100,6 +100,7 @@ details p{font-size:15px;margin:8px 0!important}
 .chips{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;margin-inline:-2px;scroll-snap-type:x proximity}
 .chips::-webkit-scrollbar{display:none}
 @media(min-width:900px){.chips{flex-wrap:wrap;overflow:visible}}
+@media(max-width:899px){.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;overflow:visible;scroll-snap-type:none}.chips button{width:100%;min-height:44px;font-size:14px;line-height:1.15;text-align:left;padding:4px 9px;gap:7px}.chips button i{margin-left:auto}.chips button svg{width:20px;height:20px}}
 .chips button{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px 0 12px;border-radius:999px;background:light-dark(#fff,#1c130d);color:var(--ink);border:1.5px solid light-dark(#e3d3b8,#4a3726);font-weight:700;font-size:15px;box-shadow:0 1px 2px #0000000f;transition:background .15s,border-color .15s,transform .1s}
 .chips button svg{width:22px;height:22px;flex:none;color:light-dark(#a7741f,var(--gold2))}
 .chips button i{font-style:normal;font-size:12px;font-weight:700;min-width:22px;height:22px;display:inline-grid;place-items:center;border-radius:999px;background:light-dark(#f3e7d3,#3a2a1e);color:light-dark(#7a5418,var(--gold2));padding:0 6px}
