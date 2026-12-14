@@ -60,7 +60,37 @@
     "url": "https://santashotels.fi/en/hotels/rovaniemi-hotel-santa-claus/"
    }
   ],
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Sem voos",
+    "adulto": 2490,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 1020
+     },
+     {
+      "ate": 14,
+      "preco": 1170
+     }
+    ]
+   },
+   {
+    "nome": "Pacote completo com voos",
+    "adulto": 3435,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 1765
+     },
+     {
+      "ate": 14,
+      "preco": 2115
+     }
+    ]
+   }
+  ]
  },
  {
   "ref": "RV-BAL-1228",
@@ -131,7 +161,19 @@
   ],
   "img_w": 864,
   "img_h": 1080,
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Sem voos",
+    "adulto": 1325,
+    "single": 1675
+   },
+   {
+    "nome": "Pacote completo com voos",
+    "adulto": 2015,
+    "single": 2365
+   }
+  ]
  },
  {
   "titulo": "Réveillon em Porto de Galinhas, Brasil",
@@ -270,7 +312,31 @@
   ],
   "img_w": 864,
   "img_h": 1080,
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Sem voos",
+    "adulto": 2725,
+    "single": 3665,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 1835
+     }
+    ]
+   },
+   {
+    "nome": "Pacote completo com voos",
+    "adulto": 3865,
+    "single": 4805,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 2795
+     }
+    ]
+   }
+  ]
  },
  {
   "ref": "RV-CRU-1229",
@@ -334,7 +400,19 @@
   ],
   "img_w": 864,
   "img_h": 1080,
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Sem voos",
+    "adulto": 1580,
+    "single": 2635
+   },
+   {
+    "nome": "Pacote completo com voos",
+    "adulto": 2440,
+    "single": 3495
+   }
+  ]
  },
  {
   "ref": "RV-TRO-1229",
@@ -403,7 +481,29 @@
   "img_w": 864,
   "img_h": 1080,
   "id": "tromso-lofoten-e-auroras-boreais",
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Sem voos",
+    "adulto": 2210,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 1725
+     }
+    ]
+   },
+   {
+    "nome": "Pacote completo com voos",
+    "adulto": 3315,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 2675
+     }
+    ]
+   }
+  ]
  },
  {
   "ref": "RV-RIG-1230",
@@ -461,7 +561,19 @@
   ],
   "img_w": 864,
   "img_h": 1080,
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Sem voos",
+    "adulto": 720,
+    "single": 970
+   },
+   {
+    "nome": "Pacote completo com voos",
+    "adulto": 1605,
+    "single": 1855
+   }
+  ]
  },
  {
   "titulo": "Férias 2027 com upgrade grátis",
@@ -684,7 +796,14 @@
   "partidas": [
    "2026-12-24"
   ],
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Quarto duplo",
+    "adulto": 250,
+    "single": 275
+   }
+  ]
  },
  {
   "destaque": null,
@@ -739,7 +858,14 @@
   "partidas": [
    "2026-12-30"
   ],
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Quarto duplo",
+    "adulto": 655,
+    "single": 995
+   }
+  ]
  },
  {
   "destaque": null,
@@ -795,7 +921,14 @@
   "partidas": [
    "2026-12-30"
   ],
-  "adicionada": "2026-12-12"
+  "adicionada": "2026-12-12",
+  "opcoes": [
+   {
+    "nome": "Quarto duplo",
+    "adulto": 660,
+    "single": 765
+   }
+  ]
  },
  {
   "destaque": null,

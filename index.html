@@ -316,6 +316,23 @@ html.natal .boas-festas::before,html.natal .boas-festas::after{content:"❄";col
 
 fieldset.modo{border:1.5px solid var(--line);border-radius:6px;padding:16px 18px 18px;margin:6px 0 4px;display:grid;gap:14px}
 fieldset.modo legend{font-weight:700;padding:0 6px}
+#simulador{background:light-dark(#f6efe2,#1d140e)}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:28px;align-items:start}
+@media(max-width:820px){.sim{grid-template-columns:1fr}}
+.sim-f{display:grid;gap:14px}
+.sim-r{background:var(--card);border:1.5px solid var(--gold);border-radius:6px;padding:22px 24px}
+.sim-r h3{font-family:var(--serif);font-size:26px;margin:0 0 4px}
+.sim-r table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+.sim-r td{padding:7px 0;border-bottom:1px solid var(--line)}.sim-r td+td{text-align:right;white-space:nowrap;padding-left:12px}
+.sim-tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:8px 0 2px}
+.sim-tot b{font-size:34px;color:var(--red);font-variant-numeric:tabular-nums}
+.sim-pp{color:var(--soft);font-size:14px;margin:0 0 10px}
+.sim-n{font-size:14px;margin:10px 0;padding-left:18px}.sim-n li{margin:4px 0}
+.sim-r .aviso{font-size:13px;color:var(--soft)}
+.sim-r .btn{margin-top:12px}
+#simulador label[hidden]{display:none}
+.sim-vazio{color:var(--soft);margin:0}
+.btn.line2{border-color:var(--gold);color:var(--ink);background:transparent}
 fieldset.modo[hidden],#geral[hidden],#f label[hidden]{display:none}
 .chq-card{display:grid;gap:4px;justify-items:center;text-align:center;background:#231107;color:#f3e2bf;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px;border-radius:6px;padding:26px 20px 22px}
 .chq-card img{width:180px;height:auto}
@@ -341,6 +358,7 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
     <nav>
       <a href="#promocoes">Promoções</a>
       <a href="#guias">Guias</a>
+      <a href="#simulador">Simular preço</a>
       <a href="#servicos">Serviços</a>
       <a href="#sobre">Sobre nós</a>
       <a href="#faq">Perguntas</a>
@@ -482,6 +500,26 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
       <button type="submit">Inscrever-me</button>
       <p id="nl-msg" role="status"></p>
     </form>
+  </div>
+</section>
+
+<section class="band" id="simulador">
+  <div class="wrap">
+    <h2>Simule o seu orçamento</h2>
+    <p class="lead">Escolha a viagem e quem vai. Vê logo uma estimativa do preço e, se gostar, pede-nos o orçamento final num clique.</p>
+    <div class="sim">
+      <div class="sim-f">
+        <label for="sim-p">Viagem<select id="sim-p"><option value="">Escolha uma promoção</option></select></label>
+        <label for="sim-o" id="sim-o-w" hidden>Opção<select id="sim-o"></select></label>
+        <div class="three">
+          <label for="sim-a">Adultos<input id="sim-a" type="number" min="1" max="20" value="2" inputmode="numeric"></label>
+          <label for="sim-c">Crianças<input id="sim-c" type="number" min="0" max="10" value="0" inputmode="numeric"></label>
+        </div>
+        <div class="three" id="sim-id"></div>
+        <label class="flex" id="sim-s-w" hidden><input type="checkbox" id="sim-s"> Quarto individual (viajante sozinho)</label>
+      </div>
+      <div class="sim-r" id="sim-r" aria-live="polite"><p class="sim-vazio">Escolha uma viagem para ver a estimativa.</p></div>
+    </div>
   </div>
 </section>
 
@@ -657,7 +695,7 @@ function card(x){
   ${x.condicoes?`<div class="sec"><h4>Condições</h4><p>${esc(x.condicoes)}</p></div>`:''}
   <p class="aviso">Valores de caráter informativo, sujeitos a confirmação no ato da reserva.</p>
   </details>
-  <div class="acts"><a class="btn red" href="#f" data-d="${esc(x.titulo)}">${/^RV-CHE/.test(refDe(x))?'Pedir o cheque':'Pedir esta viagem'}</a><a class="btn wa" href="#f" data-d="${esc(x.titulo)}" data-w="1">WhatsApp</a></div></div></article>`;
+  <div class="acts"><a class="btn red" href="#f" data-d="${esc(x.titulo)}">${/^RV-CHE/.test(refDe(x))?'Pedir o cheque':'Pedir esta viagem'}</a><a class="btn wa" href="#f" data-d="${esc(x.titulo)}" data-w="1">WhatsApp</a>${x.preco_desde?`<a class="btn line2" href="#simulador" data-sim="${todas.indexOf(x)}">Simular preço</a>`:''}</div></div></article>`;
 }
 // Estatísticas: envia eventos para o Umami quando o site estiver alojado (sem cookies)
 const ev=(nome,x,extra)=>{try{const d=Object.assign(x?{promo:x.titulo,destino:x.paises.join(', '),categoria:x.tipos.join(', ')}:{},extra||{});window.umami?.track(nome,d)}catch(e){}};
@@ -750,7 +788,7 @@ fetch('avaliacoes.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>
   document.getElementById('av-resumo').textContent=d.media&&d.total?`${String(d.media).replace('.',',')} em 5 estrelas, com ${d.total} avaliações no Google.`:'Avaliações publicadas pelos nossos clientes no Google.';
   document.getElementById('av-l').innerHTML=l.map(a=>`<figure><div class="est" aria-label="${+a.estrelas} em 5 estrelas">${est(+a.estrelas||5)}</div><blockquote>${esc(a.texto)}</blockquote><figcaption>${esc(a.nome)}${a.data?' · '+esc(a.data):''} · Google</figcaption></figure>`).join('');
   document.getElementById('avaliacoes').hidden=false}).catch(()=>{});
-guiasOk.then(()=>fetch('tendencias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{ALTA=(d.destinos||[]).map(x=>({...x,nome:x.nome||x.destino,p:(x.paises||[x.pais]).filter(Boolean).map(nrm),w:(x.palavras||[x.destino]).filter(Boolean).map(nrm)}))}).catch(()=>{})).then(()=>fetch('promos.json',{cache:'no-store'})).then(r=>r.json()).then(d=>{todas=d.filter(x=>x.termina>=hoje).map(x=>({...x,alta:emAlta(x)})).sort((a,b)=>(b.alta?1:0)-(a.alta?1:0));setup();altaStrip();rota()}).catch(()=>{todas=[];setup()});
+guiasOk.then(()=>fetch('tendencias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{ALTA=(d.destinos||[]).map(x=>({...x,nome:x.nome||x.destino,p:(x.paises||[x.pais]).filter(Boolean).map(nrm),w:(x.palavras||[x.destino]).filter(Boolean).map(nrm)}))}).catch(()=>{})).then(()=>fetch('promos.json',{cache:'no-store'})).then(r=>r.json()).then(d=>{todas=d.filter(x=>x.termina>=hoje).map(x=>({...x,alta:emAlta(x)})).sort((a,b)=>(b.alta?1:0)-(a.alta?1:0));setup();altaStrip();simInit();rota()}).catch(()=>{todas=[];setup()});
 
 const nlT=document.getElementById('nl-tipos');
 nlT.innerHTML=['Todas',...TIPOS].map(t=>`<label><input type="checkbox" name="tipo" value="${esc(t)}">${esc(t)}</label>`).join('');
@@ -828,6 +866,53 @@ function ajustaIdades(){const n=Math.min(20,Math.max(0,+document.getElementById(
   box.innerHTML=Array.from({length:n},(_,k)=>`<label for="idade${k}">Criança ${k+1}<select id="idade${k}" required><option value="">Idade</option>${Array.from({length:18},(_,a)=>`<option value="${a}">${a<1?'Menos de 1 ano':a+(a==1?' ano':' anos')}</option>`).join('')}</select></label>`).join('');
   ant.forEach((v,k)=>{const el=document.getElementById('idade'+k);if(el)el.value=v})}
 document.getElementById('criancas').addEventListener('input',ajustaIdades);
+// Simulador de orçamento: estimativa a partir dos preços da promoção (promos.json opcoes[] ou preco_desde)
+const SIM={x:null};
+function simOps(x){return x.opcoes&&x.opcoes.length?x.opcoes:[{nome:'',adulto:+x.preco_desde}]}
+function simInit(){const sel=document.getElementById('sim-p');const l=todas.filter(x=>x.preco_desde).slice().sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt'));
+  sel.innerHTML='<option value="">Escolha uma promoção</option>'+l.map(x=>`<option value="${todas.indexOf(x)}">${esc(x.titulo)} · desde ${eur(x.preco_desde)}</option>`).join('');}
+function simIdades(){const n=Math.min(10,Math.max(0,+document.getElementById('sim-c').value||0)),box=document.getElementById('sim-id'),ant=[...box.querySelectorAll('select')].map(e=>e.value);
+  box.innerHTML=Array.from({length:n},(_,k)=>`<label for="sim-i${k}">Idade criança ${k+1}<select id="sim-i${k}"><option value="">Idade</option>${Array.from({length:18},(_,a)=>`<option value="${a}">${a<1?'Menos de 1 ano':a+(a==1?' ano':' anos')}</option>`).join('')}</select></label>`).join('');
+  ant.forEach((v,k)=>{const e=document.getElementById('sim-i'+k);if(e)e.value=v})}
+function simEscolhe(i){const x=todas[+i];SIM.x=x||null;document.getElementById('sim-p').value=x?String(i):'';
+  const o=document.getElementById('sim-o');const ops=x?simOps(x):[];document.getElementById('sim-o-w').hidden=ops.length<2;
+  o.innerHTML=ops.map((p,k)=>`<option value="${k}">${esc(p.nome)} · ${eur(p.adulto)} por adulto</option>`).join('');
+  o.value=String(ops.length>1?ops.length-1:0);if(x)ev('simulacao',x);simCalc()}
+function simCalc(){const r=document.getElementById('sim-r'),x=SIM.x;
+  if(!x){r.innerHTML='<p class="sim-vazio">Escolha uma viagem para ver a estimativa.</p>';return}
+  const op=simOps(x)[+document.getElementById('sim-o').value||0]||simOps(x)[0];
+  const A=Math.max(1,+document.getElementById('sim-a').value||1),ids=[...document.querySelectorAll('#sim-id select')].map(e=>e.value);
+  const sw=document.getElementById('sim-s-w');sw.hidden=!(op.single&&A===1&&!ids.length);const sg=!sw.hidden&&document.getElementById('sim-s').checked;
+  const lin=[],notas=[];let tot=0,conta=0,falta=false;
+  const pa=sg?op.single:op.adulto;lin.push([`${A} adulto${A>1?'s':''} × ${eur(pa)}${sg?' (quarto individual)':''}`,A*pa]);tot+=A*pa;conta+=A;
+  ids.forEach((v,k)=>{const n=`Criança ${k+1}`;if(v===''){lin.push([n+': indique a idade','—']);falta=true;return}
+    const a=+v;if(a<2){lin.push([`${n} (${a<1?'menos de 1 ano':'1 ano'}): bebé`,'a confirmar']);notas.push('O preço de bebé é confirmado no orçamento final.');return}
+    const t=(op.criancas||[]).find(c=>a<=c.ate);
+    if(t){lin.push([`${n} (${a} anos) × ${eur(t.preco)}`,t.preco]);tot+=t.preco;conta++}
+    else if(op.criancas&&op.criancas.length){lin.push([`${n} (${a} anos), preço de adulto`,op.adulto]);tot+=op.adulto;conta++}
+    else{lin.push([`${n} (${a} anos)`,'a confirmar']);notas.push('Esta promoção não publica preço de criança: confirmamos no orçamento final.')}});
+  if(op.single&&A>1&&A%2)notas.push('Com número ímpar de adultos pode haver suplemento de quarto individual ou triplo.');
+  if(!x.opcoes)notas.push('Estimativa feita com o preço "desde" por pessoa. Datas, quarto e época podem alterar o valor.');
+  const fx=n=>typeof n==='number'?eur(n):esc(n);
+  r.innerHTML=`<h3>${esc(x.titulo)}</h3>${op.nome?`<p class="sim-pp">${esc(op.nome)}</p>`:''}<table>${lin.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${fx(b)}</td></tr>`).join('')}</table>
+  <div class="sim-tot"><span>Total estimado${notas.length||falta?' desde':''}</span><b>${eur(tot)}</b></div><p class="sim-pp">${conta?'≈ '+eur(Math.round(tot/conta))+' por pessoa':''} · Ref. ${esc(refDe(x))}</p>
+  ${notas.length?`<ul class="sim-n">${[...new Set(notas)].map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}
+  <p class="aviso">Valores de caráter informativo, sujeitos a confirmação de disponibilidade e preço no ato da reserva. Esta simulação não constitui reserva.</p>
+  <a class="btn red" href="#f" id="sim-pedir">Pedir o orçamento final</a>`;
+  SIM.txt=`Simulação no site: ${x.titulo}${op.nome?' ('+op.nome+')':''}\n${lin.map(([a,b])=>`- ${a}: ${typeof b==='number'?eur(b):b}`).join('\n')}\nTotal estimado: ${eur(tot)}`;}
+document.getElementById('sim-p').addEventListener('change',e=>simEscolhe(e.target.value));
+document.getElementById('sim-o').addEventListener('change',simCalc);
+document.getElementById('sim-a').addEventListener('input',simCalc);
+document.getElementById('sim-s').addEventListener('change',simCalc);
+document.getElementById('sim-c').addEventListener('input',()=>{simIdades();simCalc()});
+document.getElementById('sim-id').addEventListener('change',simCalc);
+document.getElementById('promos').addEventListener('click',e=>{const a=e.target.closest('[data-sim]');if(a)simEscolhe(a.dataset.sim)});
+document.getElementById('sim-r').addEventListener('click',e=>{if(!e.target.closest('#sim-pedir')||!SIM.x)return;const x=SIM.x;promoSel=x;
+  document.getElementById('dest').value=x.titulo;document.getElementById('tipo').value=(x.tipos||[]).includes('Cruzeiros')?'Cruzeiro':'Viagem + estadia';ajustaTipo();mostraDatas(x);
+  document.getElementById('adultos').value=document.getElementById('sim-a').value;document.getElementById('criancas').value=document.getElementById('sim-c').value;ajustaIdades();
+  [...document.querySelectorAll('#sim-id select')].forEach((s,k)=>{const t=document.getElementById('idade'+k);if(t)t.value=s.value});
+  const m=document.getElementById('msg');m.value=SIM.txt+(m.value&&!m.value.startsWith('Simulação no site')?'\n\n'+m.value:'');ev('simulacao_pedido',x)});
+
 document.getElementById('dest').addEventListener('input',()=>{promoSel=null;mostraDatas(null)});
 document.getElementById('promos').addEventListener('click',e=>{const a=e.target.closest('[data-d]');if(a){promoSel=todas[+a.closest('.promo').dataset.i];document.getElementById('dest').value=a.dataset.d;{const px=todas[+a.closest('.promo').dataset.i];document.getElementById('tipo').value=/^RV-CHE/.test(refDe(px))?'Cheque-oferta':(px.tipos||[]).includes('Cruzeiros')?'Cruzeiro':'Viagem + estadia'}ajustaTipo();mostraDatas(todas[+a.closest('.promo').dataset.i]);document.getElementById('pref').value=a.dataset.w?'WhatsApp':document.getElementById('pref').value;document.querySelector('#f [data-via="wa"]').classList.toggle('realce',!!a.dataset.w)}});
 document.getElementById('svc').addEventListener('click',e=>{const a=e.target.closest('[data-tipo]');if(a){document.getElementById('tipo').value=a.dataset.tipo;ajustaTipo()}});
