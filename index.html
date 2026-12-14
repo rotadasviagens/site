@@ -543,7 +543,7 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
           <label for="volta"><span id="volta-l">Data de regresso</span><input id="volta" type="date"></label>
           <label for="aero" id="aero-w">Aeroporto de partida<select id="aero"><option>Lisboa</option><option>Porto</option><option>Faro</option><option>Indiferente</option></select></label>
         </div>
-        <label class="flex"><input type="checkbox" id="flex"> As datas são flexíveis</label>
+        <label class="flex" id="flex-w"><input type="checkbox" id="flex"> As datas são flexíveis</label>
         <div class="three">
           <label for="adultos">Adultos<input id="adultos" type="number" min="1" max="50" value="2" inputmode="numeric"></label>
           <label for="criancas">Crianças<input id="criancas" type="number" min="0" max="20" value="0" inputmode="numeric"></label>
@@ -838,6 +838,9 @@ function datasDe(x){
 function mostraDatas(x){
   const fs=document.getElementById('datas'),l=x?datasDe(x):[];
   fs.hidden=!l.length;
+  // Promoção com datas de partida fixas: esconder os campos de datas livres
+  ['label[for="ida"]','label[for="volta"]','#flex-w'].forEach(q=>{const e=document.querySelector(q);if(e)e.hidden=!!l.length});
+  if(l.length){document.getElementById('ida').value='';document.getElementById('volta').value='';document.getElementById('flex').checked=false}
   document.getElementById('datas-l').innerHTML=l.map(d=>`<label><input type="checkbox" name="partida" value="${esc(fdata(d))}">${esc(fdata(d))}</label>`).join('');
 }
 let promoSel=null;
@@ -931,7 +934,7 @@ f.addEventListener('submit',e=>{
   const body=modo==='rac'?`Pedido de rent-a-car\nLevantamento: ${v('rac-lev')} · ${dh(v('rac-lev-d'))}\nEntrega: ${v('rac-ent')||v('rac-lev')} · ${dh(v('rac-ent-d'))}\nCategoria: ${v('rac-cat')}\nIdade do condutor: ${v('rac-idade')}\nExtras: ${xs('rac-x')}\n${cont}`
    :modo==='prk'?`Pedido de parking no aeroporto\nAeroporto: ${v('prk-aero')}\nEntrada: ${dh(v('prk-in'))}\nSaída: ${dh(v('prk-out'))}\nCarro: ${v('prk-mod')||'-'}${v('prk-mat')?' · matrícula '+v('prk-mat').toUpperCase():''}\nPessoas: ${v('prk-pes')}\nParque: ${v('prk-tipo')}${document.getElementById('prk-valet').checked?' · com valet':''}\n${cont}`
    :modo==='chq'?`Pedido de Cheque-Oferta (Ref.: RV-CHE-1231)\nValor: ${eur(v('chq-valor'))}\nQuem oferece: ${v('chq-de')}\nQuem recebe: ${v('chq-para')}\nMensagem no cheque: ${v('chq-msg')||'-'}\nEntrega: ${v('chq-entrega')}\n${cont}`
-   :`Pedido de orçamento (${v('tipo')})\n${ps?`Promoção: ${ps.titulo}\nRef.: ${refDe(ps)}\n${ps.preco_desde?`Preço: desde ${eur(ps.preco_desde)} por pessoa\n`:''}Link: ${linkDe(ps)}\n`:`Destino: ${v('dest')||'-'}\n`}${(d=>d?`Datas de partida da promoção: ${d}\n`:'')([...document.querySelectorAll('#datas-l input:checked')].map(i=>i.value).join(', '))}${document.getElementById('ida-l').textContent}: ${v('ida')?fdata(v('ida')):'-'}\n${document.getElementById('volta-l').textContent}: ${v('volta')?fdata(v('volta')):'-'}${document.getElementById('flex').checked?' (datas flexíveis)':''}\n${document.getElementById('aero-w').hidden?'':`Partida: ${v('aero')}\n`}Adultos: ${v('adultos')} · Crianças: ${v('criancas')}${(l=>l.length?` (idades na data da viagem: ${l.join(', ')})`:'')([...document.querySelectorAll('#idades-l select')].map(x=>x.value===''?'?':x.value==='0'?'<1 ano':x.value+(x.value==='1'?' ano':' anos')))}\n${document.getElementById('regime-w').hidden?'':`Regime alimentar: ${v('regime')}\n`}Orçamento por pessoa: ${v('orcf')}\nNome: ${v('nome')}\nContacto: ${v('tel')} (prefere ${v('pref')})\n${v('msg')?'\n'+v('msg'):''}`;
+   :`Pedido de orçamento (${v('tipo')})\n${ps?`Promoção: ${ps.titulo}\nRef.: ${refDe(ps)}\n${ps.preco_desde?`Preço: desde ${eur(ps.preco_desde)} por pessoa\n`:''}Link: ${linkDe(ps)}\n`:`Destino: ${v('dest')||'-'}\n`}${(d=>d?`Datas de partida da promoção: ${d}\n`:'')([...document.querySelectorAll('#datas-l input:checked')].map(i=>i.value).join(', '))}${document.getElementById('flex-w').hidden?'':`${document.getElementById('ida-l').textContent}: ${v('ida')?fdata(v('ida')):'-'}\n${document.getElementById('volta-l').textContent}: ${v('volta')?fdata(v('volta')):'-'}${document.getElementById('flex').checked?' (datas flexíveis)':''}\n`}${document.getElementById('aero-w').hidden?'':`Partida: ${v('aero')}\n`}Adultos: ${v('adultos')} · Crianças: ${v('criancas')}${(l=>l.length?` (idades na data da viagem: ${l.join(', ')})`:'')([...document.querySelectorAll('#idades-l select')].map(x=>x.value===''?'?':x.value==='0'?'<1 ano':x.value+(x.value==='1'?' ano':' anos')))}\n${document.getElementById('regime-w').hidden?'':`Regime alimentar: ${v('regime')}\n`}Orçamento por pessoa: ${v('orcf')}\nNome: ${v('nome')}\nContacto: ${v('tel')} (prefere ${v('pref')})\n${v('msg')?'\n'+v('msg'):''}`;
   ev('orcamento_enviado',null,{destino:v('dest'),categoria:v('tipo'),via});
   const url=via==='wa'?'https://wa.me/351960173287?text='+encodeURIComponent(body):'mailto:geral@rotadasviagens.com?subject='+encodeURIComponent(modo?body.split('\n')[0]:'Pedido de orçamento: '+(ps?ps.titulo+' ('+refDe(ps)+')':(v('dest')||v('tipo'))))+'&body='+encodeURIComponent(body);
   const w=window.open(url,'_blank');if(!w)location.href=url;
