@@ -2232,6 +2232,92 @@
   ],
   "condicoes": "Preços desde, por pessoa em quarto duplo, sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "adicionada": "2026-12-13",
-  "video": "img/festa-da-flor-2027-na-madeira.mp4"
+  "video": "img/festa-da-flor-2027-na-madeira.mp4",
+  "opcoes": [
+   {
+    "nome": "Hotel Orquídea 3*",
+    "adulto": 802,
+    "partidas": [
+     "2027-04-29"
+    ]
+   },
+   {
+    "nome": "The Views Baía 4*",
+    "adulto": 1007,
+    "partidas": [
+     "2027-04-29"
+    ]
+   },
+   {
+    "nome": "The Editory Garden Funchal 3*",
+    "adulto": 1023,
+    "partidas": [
+     "2027-04-29"
+    ]
+   },
+   {
+    "nome": "Pestana Casino Park 5*",
+    "adulto": 1084,
+    "partidas": [
+     "2027-04-29"
+    ]
+   },
+   {
+    "nome": "Hotel Orquídea 3*",
+    "adulto": 802,
+    "partidas": [
+     "2027-05-13"
+    ]
+   },
+   {
+    "nome": "The Views Baía 4*",
+    "adulto": 879,
+    "partidas": [
+     "2027-05-13"
+    ]
+   },
+   {
+    "nome": "The Editory Garden Funchal 3*",
+    "adulto": 884,
+    "partidas": [
+     "2027-05-13"
+    ]
+   },
+   {
+    "nome": "Pestana Casino Park 5*",
+    "adulto": 1084,
+    "partidas": [
+     "2027-05-13"
+    ]
+   },
+   {
+    "nome": "Hotel Orquídea 3*",
+    "adulto": 755,
+    "partidas": [
+     "2027-05-20"
+    ]
+   },
+   {
+    "nome": "The Views Baía 4*",
+    "adulto": 832,
+    "partidas": [
+     "2027-05-20"
+    ]
+   },
+   {
+    "nome": "The Editory Garden Funchal 3*",
+    "adulto": 838,
+    "partidas": [
+     "2027-05-20"
+    ]
+   },
+   {
+    "nome": "Pestana Casino Park 5*",
+    "adulto": 888,
+    "partidas": [
+     "2027-05-20"
+    ]
+   }
+  ]
  }
 ]

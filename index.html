@@ -516,6 +516,7 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
     <div class="sim">
       <div class="sim-f">
         <label for="sim-p">Viagem<select id="sim-p"><option value="">Escolha uma promoção</option></select></label>
+        <label for="sim-d" id="sim-d-w" hidden>Data de partida<select id="sim-d"></select></label>
         <label for="sim-o" id="sim-o-w" hidden>Opção<select id="sim-o"></select></label>
         <div class="three">
           <label for="sim-a">Adultos<input id="sim-a" type="number" min="1" max="20" value="2" inputmode="numeric"></label>
@@ -889,16 +890,24 @@ function ajustaIdades(){const n=Math.min(20,Math.max(0,+document.getElementById(
 document.getElementById('criancas').addEventListener('input',ajustaIdades);
 // Simulador de orçamento: estimativa a partir dos preços da promoção (promos.json opcoes[] ou preco_desde)
 const SIM={x:null};
-function simOps(x){return x.opcoes&&x.opcoes.length?x.opcoes:[{nome:'',adulto:+x.preco_desde}]}
+// opcoes[].partidas (opcional): o preço só vale para essas datas de partida
+function simData(){const w=document.getElementById('sim-d-w');return w.hidden?'':document.getElementById('sim-d').value}
+function simOps(x){if(!(x.opcoes&&x.opcoes.length))return[{nome:'',adulto:+x.preco_desde}];const d=simData();const l=x.opcoes.filter(o=>!d||!o.partidas||o.partidas.includes(d));return l.length?l:x.opcoes}
+function simDatas(x){const h=new Date().toISOString().slice(0,10);return(x.partidas||[]).filter(d=>d>=h)}
+function dataPT(d){const[a,m,g]=d.split('-');return `${+g} ${['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][m-1]} ${a}`}
+function simOpcoes(){const x=SIM.x,o=document.getElementById('sim-o'),ant=o.selectedOptions[0]?o.selectedOptions[0].textContent.split(' · ')[0]:'';const ops=x?simOps(x):[];
+  document.getElementById('sim-o-w').hidden=ops.length<2;
+  o.innerHTML=ops.map((p,k)=>`<option value="${k}">${esc(p.nome)} · ${eur(p.adulto)} por adulto</option>`).join('');
+  const k=ops.findIndex(p=>p.nome===ant);o.value=String(k>=0?k:(ops.length>1?ops.length-1:0))}
 function simInit(){const sel=document.getElementById('sim-p');const l=todas.filter(x=>x.preco_desde).slice().sort((a,b)=>a.titulo.localeCompare(b.titulo,'pt'));
   sel.innerHTML='<option value="">Escolha uma promoção</option>'+l.map(x=>`<option value="${todas.indexOf(x)}">${esc(x.titulo)} · desde ${eur(x.preco_desde)}</option>`).join('');}
 function simIdades(){const n=Math.min(10,Math.max(0,+document.getElementById('sim-c').value||0)),box=document.getElementById('sim-id'),ant=[...box.querySelectorAll('select')].map(e=>e.value);
   box.innerHTML=Array.from({length:n},(_,k)=>`<label for="sim-i${k}">Idade criança ${k+1}<select id="sim-i${k}"><option value="">Idade</option>${Array.from({length:18},(_,a)=>`<option value="${a}">${a<1?'Menos de 1 ano':a+(a==1?' ano':' anos')}</option>`).join('')}</select></label>`).join('');
   ant.forEach((v,k)=>{const e=document.getElementById('sim-i'+k);if(e)e.value=v})}
 function simEscolhe(i){const x=todas[+i];SIM.x=x||null;document.getElementById('sim-p').value=x?String(i):'';
-  const o=document.getElementById('sim-o');const ops=x?simOps(x):[];document.getElementById('sim-o-w').hidden=ops.length<2;
-  o.innerHTML=ops.map((p,k)=>`<option value="${k}">${esc(p.nome)} · ${eur(p.adulto)} por adulto</option>`).join('');
-  o.value=String(ops.length>1?ops.length-1:0);if(x)ev('simulacao',x);simCalc()}
+  const ds=x?simDatas(x):[],dw=document.getElementById('sim-d-w');dw.hidden=ds.length<2;
+  document.getElementById('sim-d').innerHTML=ds.map(d=>`<option value="${d}">${dataPT(d)}</option>`).join('');
+  document.getElementById('sim-o').innerHTML='';simOpcoes();if(x)ev('simulacao',x);simCalc()}
 function simCalc(){const r=document.getElementById('sim-r'),x=SIM.x;
   if(!x){r.innerHTML='<p class="sim-vazio">Escolha uma viagem para ver a estimativa.</p>';return}
   const op=simOps(x)[+document.getElementById('sim-o').value||0]||simOps(x)[0];
@@ -913,16 +922,19 @@ function simCalc(){const r=document.getElementById('sim-r'),x=SIM.x;
     else if(op.criancas&&op.criancas.length){lin.push([`${n} (${a} anos), preço de adulto`,op.adulto]);tot+=op.adulto;conta++}
     else{lin.push([`${n} (${a} anos)`,'a confirmar']);notas.push('Esta promoção não publica preço de criança: confirmamos no orçamento final.')}});
   if(op.single&&A>1&&A%2)notas.push('Com número ímpar de adultos pode haver suplemento de quarto individual ou triplo.');
+  const dd=simData();
   if(!x.opcoes)notas.push('Estimativa feita com o preço "desde" por pessoa. Datas, quarto e época podem alterar o valor.');
+  else if(dd&&!x.opcoes.some(o=>o.partidas))notas.push('O preço pode variar consoante a data de partida: confirmamos no orçamento final.');
   const fx=n=>typeof n==='number'?eur(n):esc(n);
-  r.innerHTML=`<h3>${esc(x.titulo)}</h3>${op.nome?`<p class="sim-pp">${esc(op.nome)}</p>`:''}<table>${lin.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${fx(b)}</td></tr>`).join('')}</table>
+  r.innerHTML=`<h3>${esc(x.titulo)}</h3>${op.nome||dd?`<p class="sim-pp">${[dd?'Partida '+dataPT(dd):'',esc(op.nome||'')].filter(Boolean).join(' · ')}</p>`:''}<table>${lin.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${fx(b)}</td></tr>`).join('')}</table>
   <div class="sim-tot"><span>Total estimado${notas.length||falta?' desde':''}</span><b>${eur(tot)}</b></div><p class="sim-pp">${conta?'≈ '+eur(Math.round(tot/conta))+' por pessoa':''} · Ref. ${esc(refDe(x))}</p>
   ${notas.length?`<ul class="sim-n">${[...new Set(notas)].map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}
   <p class="aviso">Valores de caráter informativo, sujeitos a confirmação de disponibilidade e preço no ato da reserva. Esta simulação não constitui reserva.</p>
   <a class="btn red" href="#f" id="sim-pedir">Pedir o orçamento final</a>`;
-  SIM.txt=`Simulação no site: ${x.titulo}${op.nome?' ('+op.nome+')':''}\n${lin.map(([a,b])=>`- ${a}: ${typeof b==='number'?eur(b):b}`).join('\n')}\nTotal estimado: ${eur(tot)}`;}
+  SIM.txt=`Simulação no site: ${x.titulo}${op.nome?' ('+op.nome+')':''}${dd?'\nPartida: '+dataPT(dd):''}\n${lin.map(([a,b])=>`- ${a}: ${typeof b==='number'?eur(b):b}`).join('\n')}\nTotal estimado: ${eur(tot)}`;}
 document.getElementById('sim-p').addEventListener('change',e=>simEscolhe(e.target.value));
 document.getElementById('sim-o').addEventListener('change',simCalc);
+document.getElementById('sim-d').addEventListener('change',()=>{simOpcoes();simCalc()});
 document.getElementById('sim-a').addEventListener('input',simCalc);
 document.getElementById('sim-s').addEventListener('change',simCalc);
 document.getElementById('sim-c').addEventListener('input',()=>{simIdades();simCalc()});
