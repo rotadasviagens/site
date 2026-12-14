@@ -658,7 +658,7 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
 
 <script>
 {
-const TIPOS=['Praia','Cultura','Escapadas','Cruzeiros','Grupos','Neve','Grandes viagens','Viagens de Sonho','Noivos','Crianças grátis'];
+const TIPOS=['Praia','Cultura','Escapadas','Cruzeiros','Grupos','Neve','Grandes viagens','Viagens de Sonho','Noivos','Crianças grátis','Parques temáticos'];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const hoje=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
 const eur=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'€';
@@ -731,7 +731,8 @@ Neve:'<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 
 'Grandes viagens':'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>',
 'Viagens de Sonho':'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/>',
 Noivos:'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 5.5l2-2.5 2 2.5-2 2z"/>',
-'Crianças grátis':'<circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M7 10.5l5-1.5 5 1.5M9 21l3-6 3 6"/>'};
+'Crianças grátis':'<circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M7 10.5l5-1.5 5 1.5M9 21l3-6 3 6"/>',
+'Parques temáticos':'<circle cx="12" cy="10" r="6.5"/><path d="M12 3.5v13M5.5 10h13M7.4 5.4l9.2 9.2M16.6 5.4l-9.2 9.2M8 21l4-4.5 4 4.5M6 21h12"/>'};
 const ico=t=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[t]||ICO['']}</svg>`;
 let ALTA=[];
 const nrm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
