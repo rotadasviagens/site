@@ -136,6 +136,9 @@ details p{font-size:15px;margin:8px 0!important}
 .sos{background:var(--bg);border-radius:6px;padding:18px 20px;margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px 28px}
 .sos b{display:block;font:700 15px var(--serif);color:var(--red)}
 .fontes{font-size:13px;color:var(--soft);margin-top:18px}
+.gbusca{display:flex;align-items:center;gap:8px;max-width:420px;margin:18px 0 12px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card)}.gbusca svg{width:20px;height:20px;flex:none;color:var(--soft)}.gbusca input{border:0;background:transparent;min-height:46px;padding:0;flex:1;width:100%}.gbusca input:focus{outline:none}.gbusca:focus-within{border-color:var(--gold)}
+.gchips button[hidden]{display:none}
+.gmais{margin-top:6px;background:none;border:0;color:var(--red);font-weight:700;font-size:15px;padding:8px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .gdica{color:var(--soft);font-style:italic;margin:14px 0 0}
 .guia{position:relative}
 .gfechar{position:absolute;right:16px;top:16px;min-height:40px;padding:0 14px;background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -426,7 +429,9 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
   <div class="wrap">
     <h2>Guias de viagem</h2>
     <p class="lead">Tudo o que convém saber antes de partir: a melhor altura para ir, o clima, documentos, saúde, dinheiro, tomadas, contactos úteis e o que ver e comer.</p>
+    <label class="gbusca" for="gq"><span class="sr">Procurar destino</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gq" type="search" placeholder="Procurar destino (ex.: Islândia)" autocomplete="off"></label>
     <div class="chips gchips" id="gchips" role="tablist" aria-label="Destino"></div>
+    <button type="button" class="gmais" id="gmais" hidden></button>
     <p class="gdica">Escolha um destino para abrir o guia.</p>
     <article id="guia" class="guia" hidden></article>
     <p class="note">Informação indicativa, revista em dezembro de 2026. Regras de entrada e saúde podem mudar: confirme sempre antes de viajar, e marque a Consulta do Viajante 4 a 6 semanas antes da partida.</p>
@@ -782,6 +787,16 @@ function guiaHTML(g,mini){
 }
 function rota(){const h=location.hash.slice(1);if(h.startsWith('promo-')){let el=document.getElementById(h);if(!el&&(tipo||pais||document.getElementById('q').value||document.getElementById('orc').value||document.getElementById('mes').value)){tipo='';document.getElementById('mes').value='';pais='';selP.value='';document.getElementById('q').value='';document.getElementById('orc').value='';draw();el=document.getElementById(h)}if(el){el.classList.remove('chegou');void el.offsetWidth;el.classList.add('chegou');el.scrollIntoView({block:'start'});const x=todas[+el.dataset.i];if(x)ev('promo_link',x)}return}if(h.startsWith('guia-')&&GUIAS[h.slice(5)]){guia(h.slice(5));ev('guia_aberto',null,{guia:GUIAS[h.slice(5)].nome});document.getElementById('guias').scrollIntoView()}}
 gch.addEventListener('click',e=>{const b=e.target.closest('button');if(b){guia(b.dataset.g);ev('guia_aberto',null,{guia:GUIAS[b.dataset.g]?.nome})}});
+// Guias: mostrar só os destinos das promoções atuais (até 8); pesquisa e "Ver todos" para os restantes
+let gTodos=false;const GTOP=8;
+function gFiltra(){const q=nrm(document.getElementById('gq').value.trim()),bs=[...gch.querySelectorAll('button')],mais=document.getElementById('gmais');
+  const ord=[...new Set(todas.flatMap(x=>x.guias||[]))].filter(id=>GUIAS[id]),top=new Set((ord.length?ord:bs.map(b=>b.dataset.g)).slice(0,GTOP));
+  let vis=0;bs.forEach(b=>{const g=GUIAS[b.dataset.g],ok=q?nrm(g.nome+' '+g.id.replace(/-/g,' ')).includes(q):(gTodos||top.has(b.dataset.g)||b.getAttribute('aria-pressed')==='true');b.hidden=!ok;if(ok)vis++});
+  if(!gTodos&&!q){bs.sort((a,b)=>(top.has(b.dataset.g)?1:0)-(top.has(a.dataset.g)?1:0));bs.forEach(b=>gch.appendChild(b))}
+  mais.hidden=!!q||bs.length<=GTOP;mais.textContent=gTodos?'Mostrar menos':`Ver todos os destinos (${bs.length})`;
+  document.querySelector('.gdica').textContent=q&&!vis?'Ainda não temos guia para esse destino. Pergunte-nos!':'Escolha um destino para abrir o guia.'}
+document.getElementById('gq').addEventListener('input',gFiltra);
+document.getElementById('gmais').addEventListener('click',()=>{gTodos=!gTodos;gFiltra()});
 window.addEventListener('hashchange',rota);
 const guiasOk=fetch('guias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{gl=d;d.forEach(g=>GUIAS[g.id]=g);gch.innerHTML=d.map(g=>`<button type="button" data-g="${esc(g.id)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>${esc(g.nome.replace(/ \(.*\)/,''))}</button>`).join('')}).catch(()=>{});
 // Avaliações reais do Google, copiadas para avaliacoes.json: {media, total, avaliacoes:[{nome, estrelas, texto, data}]}
@@ -790,7 +805,7 @@ fetch('avaliacoes.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>
   document.getElementById('av-resumo').textContent=d.media&&d.total?`${String(d.media).replace('.',',')} em 5 estrelas, com ${d.total} avaliações no Google.`:'Avaliações publicadas pelos nossos clientes no Google.';
   document.getElementById('av-l').innerHTML=l.map(a=>`<figure><div class="est" aria-label="${+a.estrelas} em 5 estrelas">${est(+a.estrelas||5)}</div><blockquote>${esc(a.texto)}</blockquote><figcaption>${esc(a.nome)}${a.data?' · '+esc(a.data):''} · Google</figcaption></figure>`).join('');
   document.getElementById('avaliacoes').hidden=false}).catch(()=>{});
-guiasOk.then(()=>fetch('tendencias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{ALTA=(d.destinos||[]).map(x=>({...x,nome:x.nome||x.destino,p:(x.paises||[x.pais]).filter(Boolean).map(nrm),w:(x.palavras||[x.destino]).filter(Boolean).map(nrm)}))}).catch(()=>{})).then(()=>fetch('promos.json',{cache:'no-store'})).then(r=>r.json()).then(d=>{todas=d.filter(x=>x.termina>=hoje).map(x=>({...x,alta:emAlta(x)})).sort((a,b)=>(b.alta?1:0)-(a.alta?1:0));setup();altaStrip();simInit();rota()}).catch(()=>{todas=[];setup()});
+guiasOk.then(()=>fetch('tendencias.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{ALTA=(d.destinos||[]).map(x=>({...x,nome:x.nome||x.destino,p:(x.paises||[x.pais]).filter(Boolean).map(nrm),w:(x.palavras||[x.destino]).filter(Boolean).map(nrm)}))}).catch(()=>{})).then(()=>fetch('promos.json',{cache:'no-store'})).then(r=>r.json()).then(d=>{todas=d.filter(x=>x.termina>=hoje).map(x=>({...x,alta:emAlta(x)})).sort((a,b)=>(b.alta?1:0)-(a.alta?1:0));setup();altaStrip();simInit();gFiltra();rota()}).catch(()=>{todas=[];setup()});
 
 const nlT=document.getElementById('nl-tipos');
 nlT.innerHTML=['Todas',...TIPOS].map(t=>`<label><input type="checkbox" name="tipo" value="${esc(t)}">${esc(t)}</label>`).join('');
