@@ -1886,5 +1886,58 @@
     "https://www.ease.gov.cv/"
    ]
   ]
+ },
+ {
+  "id": "benidorm",
+  "nome": "Benidorm",
+  "pais": "Espanha",
+  "meses": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2
+  ],
+  "melhor": "Primavera e outono, com sol, temperaturas amenas e menos gente. Julho e agosto são muito quentes e concorridos.",
+  "clima": "Mediterrâneo, com mais de 300 dias de sol por ano. Em abril os dias rondam os 20 °C; leve um agasalho para a noite.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Praias de Levante e Poniente",
+   "Mirador del Castillo (Balcón del Mediterráneo) e a cidade velha",
+   "Parque Natural de Serra Gelada",
+   "Ilha de Benidorm, de barco",
+   "Guadalest e Altea, perto de Benidorm"
+  ],
+  "comer": [
+   "Arroz a banda e paella",
+   "Tapas na rua das tapas, na cidade velha",
+   "Turrón de Jijona",
+   "Horchata"
+  ],
+  "fontes": [
+   [
+    "Turismo de Benidorm",
+    "https://www.visitbenidorm.es/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Madrid (confirmar na lista oficial)",
+   "hospital": "Hospital Comarcal Marina Baixa, em Villajoyosa, perto de Benidorm."
+  }
  }
 ]

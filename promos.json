@@ -2319,5 +2319,156 @@
     ]
    }
   ]
+ },
+ {
+  "ref": "RV-BEN-0411",
+  "id": "benidorm-2027",
+  "titulo": "Benidorm em autocarro",
+  "imagem": "img/benidorm-2027.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Benidorm, 7 dias em autocarro com pensão completa e bebidas, saída a 11 de abril de 2027, 429€ por pessoa",
+  "etiqueta": "Autocarro • Pensão completa",
+  "preco_desde": 429,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [
+   {
+    "nome": "Hotéis Roleta Medina (Benidorm)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Roleta+Medina+Benidorm"
+   }
+  ],
+  "resumo": "7 dias / 6 noites em Benidorm em abril, com viagem em autocarro de turismo, hotel com pensão completa e bebidas, seguro de viagem e assistência 24h. Saída a 11 de abril de 2027.",
+  "detalhes_html": "<p><b>Saída a 11 de abril de 2027: 429€ por pessoa em quarto duplo.</b> Abril é uma ótima altura para uns dias de sol, praia e descanso na Costa Blanca.</p><p>Viagem em autocarro de turismo com serviço de bordo (kit snack durante a viagem). Alojamento nos hotéis Roleta Medina em pensão completa com bebidas. No último dia estão incluídos almoço e jantar.</p><p>Locais de embarque e horários a confirmar no ato da reserva.</p>",
+  "tipos": [
+   "Praia",
+   "Escapadas"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "termina": "2027-04-11",
+  "guias": [
+   "benidorm"
+  ],
+  "partidas": [
+   "2027-04-11"
+  ],
+  "noites": "6 noites",
+  "regime": "Pensão completa com bebidas",
+  "partida": "Autocarro (embarques a confirmar)",
+  "preco_nota": "por pessoa em quarto duplo",
+  "icones": [
+   "hotel",
+   "refeicoes",
+   "seguro"
+  ],
+  "inclui": [
+   "Viagem em autocarro de turismo",
+   "6 noites nos hotéis Roleta Medina",
+   "Pensão completa com bebidas",
+   "Almoço e jantar no último dia",
+   "Serviço de bordo (kit snack durante a viagem)",
+   "Seguro de viagem",
+   "Assistência 24h"
+  ],
+  "nao_inclui": [
+   "Taxa turística local, se aplicável",
+   "Despesas de caráter pessoal e serviços não mencionados"
+  ],
+  "condicoes": "Preço por pessoa em quarto duplo, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Quarto duplo, pensão completa com bebidas",
+    "adulto": 429
+   }
+  ],
+  "adicionada": "2026-12-15",
+  "video": "img/benidorm-2027.mp4"
+ },
+ {
+  "ref": "RV-CAR-0426",
+  "id": "caraibas-na-pascoa-2027",
+  "titulo": "Caraíbas na Páscoa 2027",
+  "imagem": "img/caraibas-na-pascoa-2027.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Caraíbas na Páscoa 2027 com voo direto de Lisboa: Punta Cana desde 1.505€ e Riviera Maya desde 1.572€",
+  "etiqueta": "Voo direto de Lisboa",
+  "preco_desde": 1505,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Férias nas Caraíbas entre março e abril de 2027 com voo direto de Lisboa: Punta Cana (República Dominicana) desde 1.505€ ou Riviera Maya (México) desde 1.572€.",
+  "detalhes_html": "<p><b>Punta Cana, desde 1.505€</b>: partidas às segundas-feiras, de 22 de março a 26 de abril de 2027.</p><p><b>Riviera Maya, desde 1.572€</b>: partidas aos domingos, de 21 de março a 25 de abril de 2027.</p><p>Voo direto de Lisboa. Inclui a Páscoa de 2027 (28 de março). Hotel, regime e número de noites conforme a opção escolhida: pedimos-lhe o orçamento à medida.</p>",
+  "tipos": [
+   "Praia",
+   "Grandes viagens"
+  ],
+  "paises": [
+   "República Dominicana",
+   "México"
+  ],
+  "termina": "2027-04-26",
+  "guias": [
+   "republica-dominicana",
+   "caraibas-mexicanas"
+  ],
+  "partidas": [
+   "2027-03-21",
+   "2027-03-22",
+   "2027-03-28",
+   "2027-03-29",
+   "2027-04-04",
+   "2027-04-05",
+   "2027-04-11",
+   "2027-04-12",
+   "2027-04-18",
+   "2027-04-19",
+   "2027-04-25",
+   "2027-04-26"
+  ],
+  "partida": "Lisboa (voo direto)",
+  "preco_nota": "por pessoa, preço desde; hotel, regime e noites a confirmar",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Voo direto de Lisboa",
+   "Alojamento no hotel escolhido (a confirmar no orçamento)"
+  ],
+  "nao_inclui": [
+   "Serviços não mencionados (confirmar no orçamento)"
+  ],
+  "condicoes": "Preços desde, por pessoa, sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Punta Cana",
+    "adulto": 1505,
+    "partidas": [
+     "2027-03-22",
+     "2027-03-29",
+     "2027-04-05",
+     "2027-04-12",
+     "2027-04-19",
+     "2027-04-26"
+    ]
+   },
+   {
+    "nome": "Riviera Maya",
+    "adulto": 1572,
+    "partidas": [
+     "2027-03-21",
+     "2027-03-28",
+     "2027-04-04",
+     "2027-04-11",
+     "2027-04-18",
+     "2027-04-25"
+    ]
+   }
+  ],
+  "adicionada": "2026-12-15",
+  "video": "img/caraibas-na-pascoa-2027.mp4"
  }
 ]
