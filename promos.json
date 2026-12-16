@@ -2544,5 +2544,96 @@
   ],
   "condicoes": "Partidas diárias até 31 de dezembro de 2027. Preços não válidos na Páscoa, Natal e Fim de Ano. Os alojamentos de Tortuguero ficam no meio do habitat natural e têm instalações simples. Na opção Guanacaste, voos de regresso antes das 16h00 têm suplemento de transfere. Preço desde, por pessoa, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "adicionada": "2026-12-16"
+ },
+ {
+  "ref": "RV-EGI-0731",
+  "id": "egito-com-guia-em-portugues",
+  "titulo": "Egito com guia em português",
+  "imagem": "img/egito-com-guia-em-portugues.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Camelo diante das pirâmides de Gizé, Egito com guia em português e cruzeiro no Nilo desde 2.065€",
+  "etiqueta": "4 programas • Partidas garantidas",
+  "preco_desde": 2065,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [
+   {
+    "nome": "Cairo: hotéis 5* (ex.: Steigenberger Pyramids, Hilton Ramses, Movenpick Media City ou similares)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Steigenberger+Pyramids+Cairo"
+   },
+   {
+    "nome": "Cruzeiro no Nilo 5* (ex.: Stephanie, King of Tebas, Royal Ruby, Nile Marquis ou similares)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Nile+cruise+Aswan"
+   },
+   {
+    "nome": "Hurghada (Egito Completo): Rewaya Inn, Sunny Days El Palacio ou similares",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hurghada"
+   }
+  ],
+  "resumo": "Quatro circuitos pelo Egito com partidas garantidas de Lisboa, Porto ou Faro, guia em português no Cairo e cruzeiro no Nilo em pensão completa: Glória do Egito, Egito Faraónico, Egito Eterno e Egito Completo (com Alexandria e Hurghada).",
+  "detalhes_html": "<p><b>Glória do Egito</b>, 8 dias, desde 2.065€: Cairo (pirâmides e Esfinge de Gizé, Grande Museu Egípcio) e cruzeiro de 3 noites no Nilo (Assuão, barragem e templo de Philae, Kom Ombo, Edfu, Luxor com Karnak, Vale dos Reis, templo de Hatshepsut e Colossos de Memnon). 4 noites no Cairo, 8 refeições.</p><p><b>Egito Faraónico</b>, 8 dias, desde 2.110€: Cairo e cruzeiro de 4 noites no Nilo, de Luxor a Assuão. 3 noites no Cairo, 9 refeições.</p><p><b>Egito Eterno</b>, 8 dias, desde 2.360€: Cairo e cruzeiro de 4 noites no Nilo, com visita a Abu Simbel incluída. 3 noites no Cairo, 10 refeições.</p><p><b>Egito Completo</b>, 10 dias, desde 2.530€: Cairo, excursão a Alexandria, cruzeiro de 3 noites no Nilo e 3 noites em Hurghada (Mar Vermelho) em tudo incluído. 14 refeições.</p><p>Excursões opcionais (conforme o programa): Memphis e Sakkara, Cairo Antigo, jantar no Nilo com espetáculo, aldeia núbia, Abu Simbel e passeio de balão ao amanhecer em Luxor.</p>",
+  "tipos": [
+   "Cultura",
+   "Cruzeiros",
+   "Grandes viagens"
+  ],
+  "paises": [
+   "Egito"
+  ],
+  "termina": "2027-07-31",
+  "guias": [
+   "egipto"
+  ],
+  "noites": "7 a 9 noites",
+  "regime": "Pensão completa no cruzeiro; pequeno-almoço no Cairo",
+  "partida": "Lisboa, Porto ou Faro",
+  "preco_nota": "por pessoa em quarto duplo, Glória do Egito; varia com a data de partida",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos internacionais em classe económica (via cidade de ligação) e voos domésticos no Egito",
+   "Hotel no Cairo com pequeno-almoço",
+   "Cruzeiro no Nilo em pensão completa",
+   "Visitas com guia local em português no Cairo e português/espanhol no cruzeiro",
+   "Transferes de chegada e saída",
+   "Visto e assistência na imigração",
+   "Taxas de aeroporto, segurança e combustível (409€; 286€ no Egito Completo, sujeitas a alteração)",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Bebidas às refeições (exceto no tudo incluído em Hurghada)",
+   "Taxas e gratificações obrigatórias no cruzeiro (50 USD)",
+   "Gratificações ao guia (valor indicativo 25 USD)",
+   "Resort fee em Hurghada, se aplicável",
+   "Despesas de reserva",
+   "Excursões opcionais"
+  ],
+  "condicoes": "Partidas garantidas. Preços desde, por pessoa em quarto duplo, variam com a data de partida e a categoria do hotel. A ordem das visitas pode ser alterada, mantendo o programa. Lugares sujeitos a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Glória do Egito (8 dias, 3 noites de cruzeiro)",
+    "adulto": 2065
+   },
+   {
+    "nome": "Egito Faraónico (8 dias, 4 noites de cruzeiro)",
+    "adulto": 2110
+   },
+   {
+    "nome": "Egito Eterno (8 dias, com Abu Simbel)",
+    "adulto": 2360
+   },
+   {
+    "nome": "Egito Completo (10 dias, com Alexandria e Hurghada)",
+    "adulto": 2530
+   }
+  ],
+  "adicionada": "2026-12-16",
+  "video": "img/egito-com-guia-em-portugues.mp4"
  }
 ]
