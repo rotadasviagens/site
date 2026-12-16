@@ -2470,5 +2470,79 @@
   ],
   "adicionada": "2026-12-15",
   "video": "img/caraibas-na-pascoa-2027.mp4"
+ },
+ {
+  "ref": "RV-ESS-1231",
+  "id": "essencias-da-costa-rica",
+  "titulo": "Essências da Costa Rica",
+  "imagem": "img/essencias-da-costa-rica.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Vulcão Arenal e floresta tropical na Costa Rica, circuito Essências da Costa Rica desde 2.385€",
+  "etiqueta": "Partidas diárias",
+  "preco_desde": 2385,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [
+   {
+    "nome": "San José: Crowne Plaza La Sabana (cat. C), Hotel Presidente (cat. B) ou InterContinental Costa Rica (cat. A)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Presidente+San+Jose+Costa+Rica"
+   },
+   {
+    "nome": "Tortuguero: Pachira Lodge (cat. C e B) ou Manatus Hotel (cat. A)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pachira+Lodge+Tortuguero"
+   },
+   {
+    "nome": "Arenal: Casa Luna Hotel & Spa (cat. C), Volcano Lodge (cat. B) ou Arenal Springs Resort & Spa (cat. A)",
+    "url": "https://www.google.com/maps/search/?api=1&query=Volcano+Lodge+Arenal"
+   },
+   {
+    "nome": "Monteverde: Monteverde Country Lodge (cat. C) ou El Establo Mountain Hotel (cat. B e A)",
+    "url": "https://www.google.com/maps/search/?api=1&query=El+Establo+Mountain+Hotel+Monteverde"
+   }
+  ],
+  "resumo": "9 dias / 7 noites pela natureza da Costa Rica: San José, os canais do Parque Nacional de Tortuguero, o vulcão Arenal e a floresta nublada de Monteverde. Partidas diárias até dezembro de 2027, com possibilidade de extensão de praia em Manuel Antonio ou Guanacaste.",
+  "detalhes_html": "<p><b>Programa</b></p><ul><li>Dia 1: Portugal › San José (voo com escala), transfere privado para o hotel e resto do dia livre</li><li>Dia 2: San José › Parque Nacional de Tortuguero, pelo P.N. Braulio Carrillo, pequeno-almoço típico em Guápiles, plantações de banana e cerca de hora e meia de barco até ao lodge; visita guiada à vila (pensão completa)</li><li>Dia 3: Tortuguero, caminhada guiada pelos trilhos do lodge e passeio de barco pelos canais do parque (pensão completa). A desova das tartarugas verdes decorre de julho a outubro</li><li>Dia 4: Tortuguero › Vulcão Arenal, barco até Guápiles, almoço e transfere para a Planície Norte (meia pensão)</li><li>Dia 5: Arenal, dia livre. Opcionais: tour de café e chocolate, Parque Nacional do Vulcão Arenal ou cavalgada à Cascata La Fortuna com visita ao centro cultural indígena Maleku</li><li>Dia 6: Arenal › Reserva Biológica de Monteverde</li><li>Dia 7: Monteverde, dia livre</li><li>Dia 8: Monteverde › San José › Portugal (voo com escala, noite a bordo)</li><li>Dia 9: Chegada a Portugal</li></ul><p><b>Extensão de praia</b>: pode acrescentar 3 noites em Manuel Antonio ou em Guanacaste (preço da extensão a confirmar no orçamento).</p><p><b>Hotéis</b> em três categorias (C, B e A) à escolha; o preço desde refere-se à categoria mais económica.</p>",
+  "tipos": [
+   "Grandes viagens",
+   "Viagens de Sonho"
+  ],
+  "paises": [
+   "Costa Rica"
+  ],
+  "termina": "2027-12-31",
+  "guias": [
+   "costa-rica"
+  ],
+  "partidas_diarias_ate": "2027-12-31",
+  "noites": "7 noites",
+  "regime": "Pequeno-almoço, 3 almoços e 2 jantares",
+  "partida": "Portugal (voo com escala)",
+  "preco_nota": "por pessoa, preço desde; extensão de praia a confirmar",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos em linha regular, classe económica, com taxas de aeroporto e combustível",
+   "Compensação de CO2 em todos os voos",
+   "7 noites na categoria de hotel escolhida, com pequeno-almoço",
+   "3 almoços e 2 jantares conforme o programa",
+   "Passeio de barco pelos canais de Tortuguero e entrada no Parque Nacional",
+   "Visitas em serviço regular em espanhol",
+   "Transferes em miniautocarro (máx. 16 pessoas) e transferes privados em San José",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Bebidas",
+   "Extensão de praia (opcional)",
+   "Visitas opcionais em Arenal e Monteverde",
+   "Despesas de caráter pessoal e serviços não mencionados"
+  ],
+  "condicoes": "Partidas diárias até 31 de dezembro de 2027. Preços não válidos na Páscoa, Natal e Fim de Ano. Os alojamentos de Tortuguero ficam no meio do habitat natural e têm instalações simples. Na opção Guanacaste, voos de regresso antes das 16h00 têm suplemento de transfere. Preço desde, por pessoa, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-16"
  }
 ]

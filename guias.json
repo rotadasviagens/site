@@ -1939,5 +1939,59 @@
    "embaixada": "Embaixada de Portugal em Madrid (confirmar na lista oficial)",
    "hospital": "Hospital Comarcal Marina Baixa, em Villajoyosa, perto de Benidorm."
   }
+ },
+ {
+  "id": "costa-rica",
+  "nome": "Costa Rica (Tortuguero, Arenal e Monteverde)",
+  "pais": "Costa Rica",
+  "meses": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   3
+  ],
+  "melhor": "Dezembro a abril é a estação seca, a melhor para o vulcão Arenal, Monteverde e as praias do Pacífico. De maio a novembro é a estação verde: mais chuva (sobretudo à tarde), natureza exuberante e menos gente.",
+  "clima": "Tropical. Quente e húmido na costa e em Tortuguero, mais fresco nas montanhas de Monteverde. Leve roupa leve, impermeável, calçado de caminhada, repelente e protetor solar.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para estadias de turismo de curta duração. Confirme as regras em vigor antes de viajar no Portal das Comunidades.",
+  "saude": "Fale com o seu médico ou consulta do viajante antes de partir. Use repelente de insetos. Viaje com seguro de viagem.",
+  "moeda": "Colón costa-riquenho (CRC). O dólar americano é muito aceite e os cartões funcionam bem nas zonas turísticas.",
+  "eletricidade": "120 V, tomadas tipo A e B (como nos EUA). Leve adaptador.",
+  "visitar": [
+   "Canais do Parque Nacional de Tortuguero, de barco",
+   "Vulcão Arenal e as águas termais de La Fortuna",
+   "Cascata La Fortuna",
+   "Pontes suspensas e floresta nublada de Monteverde",
+   "Praias de Manuel Antonio e Guanacaste"
+  ],
+  "comer": [
+   "Gallo pinto",
+   "Casado",
+   "Ceviche",
+   "Café da Costa Rica",
+   "Fruta tropical e batidos"
+  ],
+  "fontes": [
+   [
+    "Turismo oficial da Costa Rica",
+    "https://www.visitcostarica.com/"
+   ],
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto consular competente no Portal das Comunidades.",
+   "hospital": "Hospitais e clínicas privadas em San José; use os indicados pelo seguro de viagem."
+  }
  }
 ]
