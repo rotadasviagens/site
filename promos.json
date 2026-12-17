@@ -2635,5 +2635,109 @@
   ],
   "adicionada": "2026-12-16",
   "video": "img/egito-com-guia-em-portugues.mp4"
+ },
+ {
+  "ref": "RV-PAS-0330",
+  "id": "pascoa-2027-sol-e-circuito",
+  "titulo": "Páscoa 2027: sol e circuito",
+  "imagem": "img/pascoa-2027-sol-e-circuito.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Casas iluminadas na Capadócia, Páscoa 2027 com Ilha do Sal, Boa Vista, Turquia, Punta Cana e Riviera Maya desde 741€",
+  "etiqueta": "Páscoa 2027 • 5 destinos",
+  "preco_desde": 741,
+  "destaque": null,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Férias da Páscoa de 2027 com voo de Lisboa (e do Porto para Cabo Verde): Ilha do Sal e Boa Vista desde 741€, circuito Turquia Mágica desde 1.240€, Punta Cana desde 1.560€ e Riviera Maya desde 1.772€.",
+  "detalhes_html": "<p><b>Ilha do Sal (Cabo Verde)</b>, 7 noites desde 741€: voo direto de Lisboa e do Porto, às terças e quintas-feiras, partidas a 23, 25 e 30 de março de 2027.</p><p><b>Boa Vista (Cabo Verde)</b>, 7 noites desde 741€: voo direto de Lisboa e do Porto, às terças-feiras, partidas a 23 e 30 de março de 2027.</p><p><b>Turquia Mágica (circuito)</b>, desde 1.240€: voo desde Lisboa, partida no sábado, 20 de março de 2027.</p><p><b>Punta Cana (República Dominicana)</b>, 7 noites desde 1.560€: voo direto de Lisboa, às segundas-feiras, partidas a 22 e 29 de março de 2027.</p><p><b>Riviera Maya (México)</b>, 7 noites desde 1.772€: voo direto de Lisboa, aos domingos, partidas a 21 e 28 de março de 2027.</p><p>Domingo de Páscoa: 28 de março de 2027. Hotel e regime conforme a opção escolhida: pedimos-lhe o orçamento à medida.</p>",
+  "tipos": [
+   "Praia",
+   "Cultura",
+   "Grandes viagens"
+  ],
+  "paises": [
+   "Cabo Verde",
+   "Turquia",
+   "República Dominicana",
+   "México"
+  ],
+  "termina": "2027-03-30",
+  "guias": [
+   "cabo-verde-sal",
+   "turquia",
+   "republica-dominicana",
+   "caraibas-mexicanas"
+  ],
+  "partidas": [
+   "2027-03-20",
+   "2027-03-21",
+   "2027-03-22",
+   "2027-03-23",
+   "2027-03-25",
+   "2027-03-28",
+   "2027-03-29",
+   "2027-03-30"
+  ],
+  "noites": "7 noites (praia); circuito conforme programa",
+  "partida": "Lisboa (Cabo Verde também do Porto)",
+  "preco_nota": "por pessoa, preço desde; hotel e regime a confirmar",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Voo de Lisboa (Ilha do Sal e Boa Vista também do Porto); direto para Cabo Verde, Punta Cana e Riviera Maya",
+   "7 noites de alojamento nos destinos de praia",
+   "Circuito Turquia Mágica conforme programa"
+  ],
+  "nao_inclui": [
+   "Serviços não mencionados (confirmar no orçamento)"
+  ],
+  "condicoes": "Preços desde, por pessoa, sujeitos a disponibilidade e à data de partida. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Ilha do Sal (7 noites)",
+    "adulto": 741,
+    "partidas": [
+     "2027-03-23",
+     "2027-03-25",
+     "2027-03-30"
+    ]
+   },
+   {
+    "nome": "Boa Vista (7 noites)",
+    "adulto": 741,
+    "partidas": [
+     "2027-03-23",
+     "2027-03-30"
+    ]
+   },
+   {
+    "nome": "Turquia Mágica (circuito)",
+    "adulto": 1240,
+    "partidas": [
+     "2027-03-20"
+    ]
+   },
+   {
+    "nome": "Punta Cana (7 noites)",
+    "adulto": 1560,
+    "partidas": [
+     "2027-03-22",
+     "2027-03-29"
+    ]
+   },
+   {
+    "nome": "Riviera Maya (7 noites)",
+    "adulto": 1772,
+    "partidas": [
+     "2027-03-21",
+     "2027-03-28"
+    ]
+   }
+  ],
+  "adicionada": "2026-12-17",
+  "video": "img/pascoa-2027-sol-e-circuito.mp4"
  }
 ]
