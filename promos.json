@@ -3989,5 +3989,267 @@
   ],
   "condicoes": "Preço desde referente à partida de 17/03/2027, por pessoa em quarto duplo, com voos e taxas de aeroporto (501€) incluídos. Sujeito a disponibilidade e à data de partida; pode variar com oscilações cambiais, de combustível e taxas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "adicionada": "2026-12-19"
+ },
+ {
+  "ref": "RV-FER-0923",
+  "id": "ferias-em-familia-1-crianca-gratis",
+  "titulo": "Férias em família: 1.ª criança grátis",
+  "imagem": "img/ferias-em-familia-1-crianca-gratis.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Duas crianças a brincar na praia ao pôr do sol, férias em família com 1.ª criança grátis desde 2.181€ por adulto",
+  "etiqueta": "Família • 1.ª criança grátis",
+  "preco_desde": 2181,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Férias de praia em família com a 1.ª criança grátis (ou a preço muito especial) em hotéis escolhidos a pensar nos mais novos: Punta Cana, Bayahibe, Riviera Maya, Cancún, Jamaica e Zanzibar. Voo direto de Lisboa, 7 noites em tudo incluído e transferes.",
+  "detalhes_html": "<p><b>Exemplos de preço para 2 adultos + 1 criança de 4 anos</b> (7 noites, tudo incluído, voo direto de Lisboa):</p><ul><li><b>Riviera Maya</b> (México): 4.361€ por família, partida 11/04/2027, Catalonia Yucatan Beach. Domingos, 21 mar a 25 abr 2027.</li><li><b>Bayahibe e La Romana</b> (Rep. Dominicana): 4.610€ por família, partida 12/04/2027, Viva Dominicus Palace. Segundas, 15 mar a 26 abr 2027.</li><li><b>Cancún</b> (México): 4.708€ por família, partida 11/04/2027, Grand Oasis Palm. Domingos, 21 mar a 25 abr 2027.</li><li><b>Punta Cana</b> (Rep. Dominicana): 5.042€ por família, partida 22/03/2027 (Páscoa), Whala!Bávaro. Segundas, 15 mar a 26 abr 2027.</li><li><b>Jamaica</b> (Negril): 6.075€ por família, partida 07/07/2027, Riu Negril. Quartas, 2 jun a 22 set 2027.</li><li><b>Zanzibar</b>: 6.508€ por família, partida 08/07/2027, Iberostar Selection Zanzibar. Quintas, 17 jun a 23 set 2027.</li></ul><p><b>Incluído:</b></p><ul><li>1.ª criança grátis ou a preço muito especial</li><li>Voo direto de Lisboa com bagagem de porão</li><li>Lugares reservados juntos, check-in e embarque prioritário</li><li>Transferes diretos aeroporto-hotel-aeroporto (partilhados, sem paragens)</li><li>7 noites em tudo incluído</li><li>Seguro Plus e assistência no destino</li><li>Partidas a partir de 1 de janeiro de 2027: Fast Track no aeroporto de Lisboa e eSIM com dados por adulto</li><li>Vantagens Kids Friendly numa seleção de hotéis (atividades e clubes para crianças)</li></ul><p>Há outros hotéis em cada destino; dizemos-lhe o preço exato para a sua data, idades das crianças e hotel preferido. Opcional: seguro Premium, transferes privados, menu gourmet a bordo e excursões.</p>",
+  "tipos": [
+   "Praia",
+   "Crianças grátis",
+   "Grandes viagens"
+  ],
+  "paises": [
+   "República Dominicana",
+   "México",
+   "Jamaica",
+   "Tanzânia"
+  ],
+  "termina": "2027-09-23",
+  "guias": [
+   "republica-dominicana",
+   "caraibas-mexicanas",
+   "jamaica",
+   "zanzibar"
+  ],
+  "partidas": [
+   "2027-03-15",
+   "2027-03-21",
+   "2027-03-22",
+   "2027-03-28",
+   "2027-03-29",
+   "2027-04-04",
+   "2027-04-05",
+   "2027-04-11",
+   "2027-04-12",
+   "2027-04-18",
+   "2027-04-19",
+   "2027-04-25",
+   "2027-04-26",
+   "2027-06-02",
+   "2027-06-09",
+   "2027-06-16",
+   "2027-06-17",
+   "2027-06-23",
+   "2027-06-24",
+   "2027-06-30",
+   "2027-07-01",
+   "2027-07-07",
+   "2027-07-08",
+   "2027-07-14",
+   "2027-07-15",
+   "2027-07-21",
+   "2027-07-22",
+   "2027-07-28",
+   "2027-07-29",
+   "2027-08-04",
+   "2027-08-05",
+   "2027-08-11",
+   "2027-08-12",
+   "2027-08-18",
+   "2027-08-19",
+   "2027-08-25",
+   "2027-08-26",
+   "2027-09-01",
+   "2027-09-02",
+   "2027-09-08",
+   "2027-09-09",
+   "2027-09-15",
+   "2027-09-16",
+   "2027-09-22",
+   "2027-09-23"
+  ],
+  "noites": "7 noites",
+  "regime": "Tudo incluído",
+  "partida": "Lisboa (voo direto)",
+  "preco_nota": "por adulto em família de 2 adultos + 1 criança (criança grátis), partida 11/04/2027 para a Riviera Maya",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer"
+  ],
+  "inclui": [
+   "1.ª criança grátis ou a preço muito especial",
+   "Voo direto de Lisboa com bagagem de porão",
+   "Lugares reservados juntos, check-in e embarque prioritário",
+   "Transferes diretos aeroporto-hotel-aeroporto (partilhados, sem paragens)",
+   "7 noites em tudo incluído",
+   "Seguro Plus e assistência no destino",
+   "Partidas a partir de 1 de janeiro de 2027: Fast Track no aeroporto de Lisboa e eSIM com dados por adulto"
+  ],
+  "nao_inclui": [
+   "Vistos (Zanzibar)",
+   "Excursões e serviços opcionais",
+   "Despesas pessoais"
+  ],
+  "condicoes": "Preços consultados a 19/12/2026 para as datas indicadas, com voo direto de Lisboa, 7 noites em tudo incluído, transferes e taxas incluídos. A 1.ª criança (0-11 anos) viaja grátis ou a preço muito especial, conforme o hotel e a data; o preço varia com a data de partida e a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Riviera Maya (11/04/2027)",
+    "adulto": 2181,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   },
+   {
+    "nome": "Bayahibe e La Romana (12/04/2027)",
+    "adulto": 2305,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   },
+   {
+    "nome": "Cancún (11/04/2027)",
+    "adulto": 2354,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   },
+   {
+    "nome": "Punta Cana (22/03/2027)",
+    "adulto": 2521,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   },
+   {
+    "nome": "Jamaica (07/07/2027)",
+    "adulto": 3038,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   },
+   {
+    "nome": "Zanzibar (08/07/2027)",
+    "adulto": 3254,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   }
+  ],
+  "adicionada": "2026-12-19",
+  "video": "img/ferias-em-familia-1-crianca-gratis.mp4"
+ },
+ {
+  "ref": "RV-FER-0426",
+  "id": "ferias-so-com-os-filhos-1-crianca-gratis",
+  "titulo": "Férias só com os filhos: 1.ª criança grátis",
+  "imagem": "img/ferias-so-com-os-filhos-1-crianca-gratis.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Pai com o filho aos ombros na praia ao pôr do sol, férias só com os filhos desde 2.971€ para 1 adulto e 1 criança",
+  "etiqueta": "Monoparental • 1.ª criança grátis",
+  "preco_desde": 2971,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Viagem pensada para pai ou mãe que viajam sozinhos com os filhos: quarto monoparental, 1.ª criança grátis (ou a preço muito especial), carrinho de bebé e presente de boas-vindas para as crianças. Riviera Maya, Punta Cana, Cancún e Playa Mujeres, com voo direto de Lisboa e 7 noites em tudo incluído.",
+  "detalhes_html": "<p><b>Exemplos de preço para 1 adulto + 1 criança de 4 anos</b> (7 noites, tudo incluído, voo direto de Lisboa):</p><ul><li><b>Riviera Maya</b> (México): 2.971€, partida 11/04/2027, Grand Palladium Colonial Resort &amp; Spa (quarto Deluxe monoparental). Domingos, 21 mar a 25 abr 2027.</li><li><b>Punta Cana</b> (Rep. Dominicana): 3.720€, partida 22/03/2027 (Páscoa), Tropical ou Caribe Deluxe Princess (quarto monoparental). Segundas, 15 mar a 26 abr 2027.</li><li><b>Cancún</b> e <b>Playa Mujeres</b> (México): domingos, 21 mar a 25 abr 2027, preço sob consulta para a sua data.</li></ul><p><b>Incluído:</b></p><ul><li>1.ª criança grátis ou a preço muito especial</li><li>Voo direto de Lisboa com bagagem de porão</li><li>Lugares reservados juntos, check-in e embarque prioritário</li><li>Transferes diretos aeroporto-hotel-aeroporto (partilhados, sem paragens)</li><li>7 noites em tudo incluído</li><li>Seguro Plus e assistência no destino</li><li>Partidas a partir de 1 de janeiro de 2027: Fast Track no aeroporto de Lisboa e eSIM com dados por adulto</li><li>Carrinho de bebé no destino</li><li>Presente de boas-vindas para as crianças</li><li>Check-in direto no voo de regresso em hotéis selecionados</li></ul><p>Pode viajar com mais filhos: dizemos-lhe o preço exato para a sua data e idades. Opcional: seguro Premium, transferes privados, menu gourmet a bordo e excursões.</p>",
+  "tipos": [
+   "Praia",
+   "Crianças grátis",
+   "Grandes viagens"
+  ],
+  "paises": [
+   "México",
+   "República Dominicana"
+  ],
+  "termina": "2027-04-26",
+  "guias": [
+   "caraibas-mexicanas",
+   "republica-dominicana"
+  ],
+  "partidas": [
+   "2027-03-15",
+   "2027-03-21",
+   "2027-03-22",
+   "2027-03-28",
+   "2027-03-29",
+   "2027-04-04",
+   "2027-04-05",
+   "2027-04-11",
+   "2027-04-12",
+   "2027-04-18",
+   "2027-04-19",
+   "2027-04-25",
+   "2027-04-26"
+  ],
+  "noites": "7 noites",
+  "regime": "Tudo incluído",
+  "partida": "Lisboa (voo direto)",
+  "preco_nota": "total para 1 adulto + 1 criança, partida 11/04/2027 para a Riviera Maya",
+  "icones": [
+   "voo",
+   "hotel",
+   "refeicoes",
+   "transfer"
+  ],
+  "inclui": [
+   "1.ª criança grátis ou a preço muito especial",
+   "Voo direto de Lisboa com bagagem de porão",
+   "Lugares reservados juntos, check-in e embarque prioritário",
+   "Transferes diretos aeroporto-hotel-aeroporto (partilhados, sem paragens)",
+   "7 noites em tudo incluído",
+   "Seguro Plus e assistência no destino",
+   "Partidas a partir de 1 de janeiro de 2027: Fast Track no aeroporto de Lisboa e eSIM com dados por adulto",
+   "Carrinho de bebé e presente de boas-vindas para crianças"
+  ],
+  "nao_inclui": [
+   "Excursões e serviços opcionais",
+   "Despesas pessoais"
+  ],
+  "condicoes": "Preços consultados a 19/12/2026 para as datas indicadas, com voo direto de Lisboa, 7 noites em tudo incluído, transferes e taxas incluídos. A 1.ª criança (0-11 anos) viaja grátis ou a preço muito especial, conforme o hotel e a data; o preço varia com a data de partida e a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Riviera Maya (11/04/2027)",
+    "adulto": 2971,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   },
+   {
+    "nome": "Punta Cana (22/03/2027)",
+    "adulto": 3720,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 0
+     }
+    ]
+   }
+  ],
+  "adicionada": "2026-12-19",
+  "video": "img/ferias-so-com-os-filhos-1-crianca-gratis.mp4"
  }
 ]
