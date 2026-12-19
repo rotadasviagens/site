@@ -4488,5 +4488,200 @@
   ],
   "adicionada": "2026-12-19",
   "video": "img/jamaica-verao-2027.mp4"
+ },
+ {
+  "ref": "RV-DIS-0331",
+  "id": "disneyland-paris-com-voo",
+  "titulo": "Disneyland Paris com voo",
+  "imagem": "img/disneyland-paris-com-voo.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Mickey, Minnie e amigos na Disneyland Paris, pacote com voo desde 982€ por pessoa",
+  "etiqueta": "Parques temáticos • 4 dias / 3 noites",
+  "preco_desde": 982,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Magia em família na Disneyland Paris: voo de Lisboa, 3 noites num hotel Disney, entradas nos parques Disney e transferes aeroporto-hotel-aeroporto. Partidas todos os dias, também do Porto, Faro, Funchal e Açores.",
+  "detalhes_html": "<p><b>Preço por pessoa (2 adultos), 3 noites, partida de Lisboa a 10/03/2027, só alojamento, com voo, transferes e entradas:</b></p><ul><li>Disney Hotel Santa Fe (2*): 982€</li><li>Disney Hotel Cheyenne (3*): 1073€</li><li>Disney Hotel Newport Bay Club (4*): 1131€</li><li>Disney Hotel New York - The Art of Marvel (4*): 1359€</li></ul><p><b>Família 2 adultos + 2 crianças (8 e 5 anos)</b> no Disney Hotel Santa Fe, mesmas datas: <b>3.145€ no total</b>.</p><p><b>Programa (4 dias / 3 noites)</b></p><ol><li>Portugal › Paris (voo Air France, TAP ou Vueling). Transfer partilhado para o hotel Disney. Entrada nos parques.</li><li>Dia inteiro nos parques: Disneyland Park e Disney Adventure World (com a nova área World of Frozen).</li><li>Mais um dia de magia nos parques, paradas e espetáculo noturno.</li><li>Manhã livre no Disney Village. Transfer para o aeroporto e regresso a Portugal.</li></ol><p>Pode escolher 1 a 5 noites, outro hotel Disney (Sequoia Lodge, Disneyland Hotel) ou hotéis parceiros mais económicos, e juntar pequeno-almoço (+66€ por pessoa, 3 noites no Santa Fe), meia pensão ou pensão completa. Extras: Disney Express (bagagem), Photopass+, refeições com personagens, excursões a Paris e seguros com mais coberturas. Os quartos triplos e quádruplos têm 2 camas queen size; saída do quarto até às 11h. Crianças até 2 anos partilham a refeição dos adultos.</p><p><b>Cancelamento:</b> entre 7 e 3 dias antes, 75%; a menos de 3 dias, 100%; com avião acrescem os custos da passagem aérea e até 15% do preço da viagem.</p>",
+  "tipos": [
+   "Parques temáticos",
+   "Escapadas"
+  ],
+  "paises": [
+   "França"
+  ],
+  "termina": "2028-03-31",
+  "guias": [
+   "paris"
+  ],
+  "partidas_diarias_ate": "2028-04-02",
+  "noites": "3 noites (1 a 5)",
+  "regime": "Só alojamento (pequeno-almoço ou pensão opcionais)",
+  "partida": "Lisboa, Porto, Faro, Funchal e Açores",
+  "preco_nota": "por pessoa (2 adultos), voo + 3 noites + entradas + transferes",
+  "icones": [
+   "voo",
+   "hotel",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voo de ida e volta Portugal › Paris em classe económica",
+   "3 noites num hotel Disney (só alojamento)",
+   "Entradas nos parques Disney",
+   "Transferes partilhados aeroporto › hotel › aeroporto",
+   "Taxas de aeroporto",
+   "Seguro de viagem base"
+  ],
+  "nao_inclui": [
+   "Refeições (pequeno-almoço, meia pensão ou pensão completa opcionais)",
+   "Bagagem de porão, conforme a tarifa aérea",
+   "Taxa turística, paga no hotel",
+   "Extras e excursões"
+  ],
+  "condicoes": "Preços por pessoa (2 adultos no mesmo quarto), consultados a 19/12/2026 para as datas indicadas; variam com a data, o hotel, as idades e a disponibilidade (tarifas dinâmicas). Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Disney Hotel Santa Fe (2*) (10/03/2027)",
+    "adulto": 982,
+    "criancas": [
+     {
+      "ate": 11,
+      "preco": 591
+     }
+    ]
+   },
+   {
+    "nome": "Disney Hotel Cheyenne (3*) (10/03/2027)",
+    "adulto": 1073
+   },
+   {
+    "nome": "Disney Hotel Newport Bay Club (4*) (10/03/2027)",
+    "adulto": 1131
+   },
+   {
+    "nome": "Disney Hotel New York - The Art of Marvel (4*) (10/03/2027)",
+    "adulto": 1359
+   }
+  ],
+  "adicionada": "2026-12-19",
+  "video": "img/disneyland-paris-com-voo.mp4"
+ },
+ {
+  "ref": "RV-PAR-1230",
+  "id": "parque-warner-madrid-hotel-e-entrada",
+  "titulo": "Parque Warner Madrid: hotel + entrada",
+  "imagem": "img/parque-warner-madrid-hotel-e-entrada.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Personagens Looney Tunes no Parque Warner Madrid, hotel e entrada desde 103€ por pessoa",
+  "etiqueta": "Parques temáticos • 2 dias / 1 noite",
+  "preco_desde": 103,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Escapada ao Parque Warner Madrid: noite de hotel perto do parque (Getafe, Pinto ou centro de Madrid) e entrada no parque dos Looney Tunes, DC Super Heroes e montanhas-russas. Ideal para ir de carro e prolongar com Madrid.",
+  "detalhes_html": "<p><b>Exemplos de preço por pessoa (2 adultos), 1 noite + entrada de 1 dia:</b></p><ul><li>Hotel Exe Getafe (4*), sábado 17/04/2027, só alojamento: 103€</li><li>Holiday Inn Express Madrid-Getafe (3*), sábado 12/06/2027: 105€</li><li>Ramada by Wyndham Madrid Getafe (4*), sábado 10/07/2027: 135€</li></ul><p><b>Entrada de 2 dias consecutivos:</b> cerca de +10€ por pessoa. Pequeno-almoço buffet no Exe Getafe: +15€ por pessoa.</p><p>Outros hotéis disponíveis: B&B Hotel Getafe, Gran Hotel Los Angeles, Eurostars Arenas de Pinto, Hotel Indiana, Las Artes, NH Madrid Atocha, Pestana CR7 Gran Via, Princesa de Eboli e Vértice Roomspace. Até 7 noites. Quartos triplos e suites para famílias.</p><p><b>Entradas:</b> adultos a partir de 1,40 m; júnior de 1 m a 1,40 m; crianças com menos de 1 m não pagam. Tarifas dinâmicas, variam com o dia e o calendário de abertura do parque. Bilhetes não reembolsáveis depois de reservados.</p>",
+  "tipos": [
+   "Parques temáticos",
+   "Escapadas"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "termina": "2027-12-30",
+  "guias": [
+   "madrid"
+  ],
+  "partidas_diarias_ate": "2027-12-29",
+  "noites": "1 noite (até 7)",
+  "regime": "Só alojamento (pequeno-almoço opcional)",
+  "partida": "Sem transporte (ideal de carro)",
+  "preco_nota": "por pessoa (2 adultos), 1 noite + entrada",
+  "icones": [
+   "hotel",
+   "seguro"
+  ],
+  "inclui": [
+   "1 noite no hotel escolhido (só alojamento)",
+   "Entrada de 1 dia no Parque Warner Madrid (tarifa promocional)",
+   "Seguro de viagem base"
+  ],
+  "nao_inclui": [
+   "Transporte (podemos juntar voo, comboio ou carro de aluguer)",
+   "Refeições",
+   "Taxa turística, se aplicável",
+   "Estacionamento no parque"
+  ],
+  "condicoes": "Preços por pessoa (2 adultos no mesmo quarto), consultados a 19/12/2026 para as datas indicadas; variam com a data, o hotel, as idades e a disponibilidade (tarifas dinâmicas). Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Exe Getafe 4* (17/04/2027)",
+    "adulto": 103
+   },
+   {
+    "nome": "Holiday Inn Express Getafe 3* (12/06/2027)",
+    "adulto": 105
+   },
+   {
+    "nome": "Ramada Madrid Getafe 4* (10/07/2027)",
+    "adulto": 135
+   }
+  ],
+  "adicionada": "2026-12-19",
+  "video": "img/parque-warner-madrid-hotel-e-entrada.mp4"
+ },
+ {
+  "ref": "RV-ORL-1031",
+  "id": "orlando-walt-disney-world",
+  "titulo": "Orlando: Walt Disney World",
+  "imagem": "img/orlando-walt-disney-world.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Mickey, Minnie e amigos em frente ao castelo do Magic Kingdom, Orlando desde 1.956€ por pessoa",
+  "etiqueta": "Parques temáticos • 9 dias / 7 noites",
+  "preco_desde": 1956,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "A viagem de sonho a Orlando: voo de Lisboa, 7 noites num hotel do Walt Disney World Resort e transferes. Junte os bilhetes para Magic Kingdom, EPCOT, Hollywood Studios e Animal Kingdom.",
+  "detalhes_html": "<p><b>Exemplo:</b> partida de Lisboa a 05/05/2027, 7 noites no Disney's All-Star Movies Resort (só alojamento), voos com 1 escala (Lufthansa/Air Canada) e transferes: <b>1.956€ por pessoa</b> (2 adultos).</p><p><b>Bilhetes Walt Disney World (opcionais, preço por pessoa):</b></p><ul><li>1 dia Animal Kingdom: 190€; 1 dia Magic Kingdom: 226€</li><li>4 dias (um parque por dia): 695€</li><li>6 dias (um parque por dia): 770€</li><li>Park Hopper 4 dias (vários parques por dia): 786€</li></ul><p>Outros hotéis Disney: Pop Century, Art of Animation, Port Orleans, Coronado Springs, Animal Kingdom Lodge, Yacht Club, Contemporary, e hotéis fora do resort. Partidas todos os dias, também do Porto, Faro, Funchal e Ponta Delgada. Pode combinar com Universal ou Miami.</p><p><b>Documentos:</b> passaporte válido e autorização ESTA.</p>",
+  "tipos": [
+   "Parques temáticos",
+   "Grandes viagens",
+   "Viagens de Sonho"
+  ],
+  "paises": [
+   "Estados Unidos"
+  ],
+  "termina": "2027-10-31",
+  "guias": [
+   "orlando"
+  ],
+  "partidas_diarias_ate": "2027-10-24",
+  "noites": "7 noites",
+  "regime": "Só alojamento",
+  "partida": "Lisboa, Porto, Faro, Funchal e Ponta Delgada",
+  "preco_nota": "por pessoa (2 adultos), voo + 7 noites + transferes",
+  "icones": [
+   "voo",
+   "hotel",
+   "transfer",
+   "seguro"
+  ],
+  "inclui": [
+   "Voo de ida e volta Lisboa › Orlando com 1 escala, classe económica",
+   "7 noites num hotel do Walt Disney World Resort (só alojamento)",
+   "Transferes aeroporto › hotel › aeroporto",
+   "Taxas de aeroporto",
+   "Seguro de viagem"
+  ],
+  "nao_inclui": [
+   "Bilhetes dos parques (opcionais, ver preços)",
+   "Refeições",
+   "ESTA",
+   "Taxas de resort, gorjetas e despesas pessoais"
+  ],
+  "condicoes": "Preços por pessoa (2 adultos no mesmo quarto), consultados a 19/12/2026 para as datas indicadas; variam com a data, o hotel, as idades e a disponibilidade (tarifas dinâmicas). Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-19",
+  "video": "img/orlando-walt-disney-world.mp4"
  }
 ]
