@@ -141,7 +141,7 @@ details p{font-size:15px;margin:8px 0!important}
 .gmais{margin-top:6px;background:none;border:0;color:var(--red);font-weight:700;font-size:15px;padding:8px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .gdica{color:var(--soft);font-style:italic;margin:14px 0 0}
 .guia{position:relative}
-.gfechar{position:absolute;right:16px;top:16px;min-height:40px;padding:0 14px;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.gfechar{display:block;margin:0 0 10px auto;min-height:40px;padding:0 14px;background:transparent;color:var(--ink);border:1px solid var(--line)}
 .glinks{display:flex;flex-wrap:wrap;gap:6px}
 .glinks a{font-size:14px;font-weight:600;color:light-dark(#8a5a1c,var(--gold2))}
 .capa{position:relative}
@@ -608,7 +608,7 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
           <label for="nome">Nome<input id="nome" required autocomplete="name"></label>
           <label for="tel">Telefone ou email<input id="tel" required autocomplete="tel"></label>
         </div>
-        <label for="pref">Como prefere que o contactemos?<select id="pref"><option>WhatsApp</option><option>Telefone</option><option>Email</option></select></label>
+        <label for="pref">Como prefere que o contactemos?<select id="pref"><option>Email</option><option>WhatsApp</option><option>Telefone</option></select></label>
         <label for="msg">Mensagem (opcional)<textarea id="msg" placeholder="Tipo de quarto, ocasião especial..."></textarea></label>
         <label class="consent" for="f-ok"><input id="f-ok" type="checkbox" required><span>Aceito que a Rota das Viagens use estes dados para responder ao meu pedido. Ver a <a href="#privacidade">política de privacidade</a>.</span></label>
         <div class="send">
@@ -659,7 +659,7 @@ html.natal .loja-natal{display:grid;grid-template-columns:4fr 3fr;gap:12px;margi
 
 <script>
 {
-const TIPOS=['Praia','Cultura','Escapadas','Cruzeiros','Grupos','Neve','Grandes viagens','Viagens de Sonho','Noivos','Crianças grátis','Parques temáticos'];
+const TIPOS=['Praia','Cultura','Escapadas','Cruzeiros','Grupos','Neve','Grandes viagens','Viagens de Sonho','Noivos','Crianças grátis','Parques temáticos','Religioso','A dois','Relax & spa'];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const hoje=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
 const eur=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'€';
@@ -733,7 +733,10 @@ Neve:'<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 
 'Viagens de Sonho':'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/>',
 Noivos:'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 5.5l2-2.5 2 2.5-2 2z"/>',
 'Crianças grátis':'<circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M7 10.5l5-1.5 5 1.5M9 21l3-6 3 6"/>',
-'Parques temáticos':'<circle cx="12" cy="10" r="6.5"/><path d="M12 3.5v13M5.5 10h13M7.4 5.4l9.2 9.2M16.6 5.4l-9.2 9.2M8 21l4-4.5 4 4.5M6 21h12"/>'};
+'Parques temáticos':'<circle cx="12" cy="10" r="6.5"/><path d="M12 3.5v13M5.5 10h13M7.4 5.4l9.2 9.2M16.6 5.4l-9.2 9.2M8 21l4-4.5 4 4.5M6 21h12"/>',
+Religioso:'<path d="M12 2.5v6M9 5h6M6 21V12l6-3.5 6 3.5v9M4 21h16M10 21v-4a2 2 0 0 1 4 0v4"/>',
+'A dois':'<path d="M12 20s-7-4.4-7-9.5A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 2.5C19 15.6 12 20 12 20z"/>',
+'Relax & spa':'<path d="M12 3c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7zM3 15c3 0 3 2 6 2s3-2 6-2 3 2 6 2M3 20c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/>'};
 const ico=t=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[t]||ICO['']}</svg>`;
 let ALTA=[];
 const nrm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');

@@ -1993,5 +1993,750 @@
    "embaixada": "Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto consular competente no Portal das Comunidades.",
    "hospital": "Hospitais e clínicas privadas em San José; use os indicados pelo seguro de viagem."
   }
+ },
+ {
+  "id": "japao",
+  "nome": "Japão",
+  "pais": "Japão",
+  "meses": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   2
+  ],
+  "melhor": "Primavera (final de março e abril, flor de cerejeira) e outono (outubro e novembro, folhas vermelhas). O verão é quente e húmido e junho é chuvoso.",
+  "clima": "Temperado, com quatro estações bem marcadas: cerca de 15 a 20 °C na primavera e no outono, verões perto de 30 °C e húmidos, invernos frios (neve nos Alpes Japoneses e em Takayama).",
+  "documentos": "Passaporte válido para toda a estadia. Os portugueses não precisam de visto para turismo até 90 dias.",
+  "saude": "Não há vacinas obrigatórias. Excelentes cuidados de saúde, mas caros: leve seguro de viagem. Alguns medicamentos comuns na Europa são proibidos no Japão: confirme antes de levar.",
+  "moeda": "Iene (JPY). Ainda se usa muito dinheiro vivo; levante nas lojas de conveniência (7-Eleven) e nos correios.",
+  "eletricidade": "Tomadas tipo A (fichas planas), 100 V: leve adaptador e confirme se os aparelhos aceitam 100 V.",
+  "visitar": [
+   "Santuário Fushimi Inari, em Quioto",
+   "Templos e bairro de Gion, em Quioto",
+   "Nara e os seus veados",
+   "Aldeia de Shirakawago",
+   "Hakone, onsen e vista do Monte Fuji",
+   "Tóquio: Asakusa, Shibuya e Shinjuku"
+  ],
+  "comer": [
+   "Sushi e sashimi",
+   "Ramen",
+   "Tempura",
+   "Wagyu de Hida (Takayama)",
+   "Okonomiyaki (Osaka)"
+  ],
+  "fontes": [
+   [
+    "Japan National Tourism Organization",
+    "https://www.japan.travel/pt/"
+   ],
+   [
+    "Portal das Comunidades – Conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Polícia 110 · Ambulância e bombeiros 119",
+   "embaixada": "Embaixada de Portugal em Tóquio (confirmar na lista oficial)",
+   "hospital": "St. Luke’s International Hospital (Tóquio), com atendimento em inglês."
+  }
+ },
+ {
+  "id": "italia",
+  "nome": "Itália clássica",
+  "pais": "Itália",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril a junho e setembro a outubro: temperaturas agradáveis e menos calor que em julho e agosto.",
+  "clima": "Mediterrânico: verões quentes (30 °C ou mais em Roma e Florença), invernos frescos e húmidos no norte (Milão e Veneza perto de 0 a 8 °C).",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo F e L, 230 V (as fichas portuguesas normais costumam encaixar).",
+  "visitar": [
+   "Coliseu, Fórum Romano e Fontana di Trevi, em Roma",
+   "Museus do Vaticano e Basílica de São Pedro",
+   "Praça de São Marcos e passeio de gôndola, em Veneza",
+   "Duomo e Ponte Vecchio, em Florença",
+   "Torre de Pisa",
+   "Basílica de São Francisco, em Assis"
+  ],
+  "comer": [
+   "Pizza e massa fresca",
+   "Gelado artesanal",
+   "Bistecca alla fiorentina",
+   "Tiramisù"
+  ],
+  "fontes": [
+   [
+    "Italia.it (turismo oficial)",
+    "https://www.italia.it/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Roma (confirmar na lista oficial)",
+   "hospital": "Policlinico Umberto I (Roma); em Florença, Ospedale di Careggi."
+  }
+ },
+ {
+  "id": "europa-central",
+  "nome": "Praga, Viena e Budapeste",
+  "pais": "Chéquia, Áustria e Hungria",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3
+  ],
+  "melhor": "Maio a setembro para passear; dezembro pelos mercados de Natal (mais frio).",
+  "clima": "Continental: verões quentes (25 °C), invernos frios, muitas vezes abaixo de 0 °C. Leve calçado confortável: os centros históricos visitam-se a pé.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Coroa checa (CZK) em Praga, euro em Viena e Bratislava, forint (HUF) em Budapeste. Cartões aceites quase em todo o lado.",
+  "eletricidade": "Tomadas tipo E e F, 230 V (as fichas portuguesas encaixam).",
+  "visitar": [
+   "Ponte Carlos e Relógio Astronómico, em Praga",
+   "Castelo de Praga e Ruela de Ouro",
+   "Palácio de Schönbrunn e Ópera de Viena",
+   "Bastião dos Pescadores e Parlamento, em Budapeste",
+   "Banhos termais de Budapeste",
+   "Cruzeiro no Danúbio"
+  ],
+  "comer": [
+   "Goulash",
+   "Wiener Schnitzel",
+   "Sachertorte",
+   "Trdelník",
+   "Cerveja checa"
+  ],
+  "fontes": [
+   [
+    "Visit Czechia",
+    "https://www.visitczechia.com/"
+   ],
+   [
+    "Wien.info",
+    "https://www.wien.info/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral nos três países)",
+   "embaixada": "Embaixadas de Portugal em Praga, Viena e Budapeste (confirmar na lista oficial)",
+   "hospital": "Hospital Na Homolce (Praga), AKH Wien (Viena), Semmelweis (Budapeste)."
+  }
+ },
+ {
+  "id": "grecia",
+  "nome": "Grécia continental",
+  "pais": "Grécia",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril a junho e setembro a outubro, para visitar os sítios arqueológicos sem o calor forte de julho e agosto.",
+  "clima": "Mediterrânico: verões quentes e secos (30 a 35 °C em Atenas), invernos amenos. Leve chapéu, água e calçado para pedra irregular.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo F, 230 V (as fichas portuguesas encaixam).",
+  "visitar": [
+   "Acrópole e Pártenon, em Atenas",
+   "Museu da Acrópole",
+   "Micenas e o teatro de Epidauro",
+   "Olímpia, berço dos Jogos Olímpicos",
+   "Santuário de Delfos",
+   "Mosteiros de Meteora"
+  ],
+  "comer": [
+   "Moussaka",
+   "Souvlaki e gyros",
+   "Salada grega",
+   "Tzatziki",
+   "Baklava"
+  ],
+  "fontes": [
+   [
+    "Visit Greece (turismo oficial)",
+    "https://www.visitgreece.gr/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Atenas (confirmar na lista oficial)",
+   "hospital": "Hospital Evangelismos (Atenas)."
+  }
+ },
+ {
+  "id": "malta",
+  "nome": "Malta e Gozo",
+  "pais": "Malta",
+  "meses": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "melhor": "Abril a junho e setembro a novembro. Julho e agosto são muito quentes, bons para praia.",
+  "clima": "Mediterrânico, ameno no inverno (12 a 16 °C) e quente no verão (30 °C). Mar agradável de junho a outubro.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo G (britânicas), 230 V: leve adaptador.",
+  "visitar": [
+   "Valletta e a Co-Catedral de São João",
+   "Mdina, a cidade silenciosa",
+   "Ilha de Gozo e a Cidadela de Victoria",
+   "Gruta Azul",
+   "Marsaxlokk e os barcos luzzu",
+   "Templos megalíticos de Hagar Qim"
+  ],
+  "comer": [
+   "Pastizzi",
+   "Coelho estufado (stuffat tal-fenek)",
+   "Ftira de Gozo",
+   "Lampuki (peixe)"
+  ],
+  "fontes": [
+   [
+    "Visit Malta (turismo oficial)",
+    "https://www.visitmalta.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Valletta (confirmar na lista oficial)",
+   "hospital": "Mater Dei Hospital (Msida)."
+  }
+ },
+ {
+  "id": "escocia",
+  "nome": "Escócia",
+  "pais": "Reino Unido",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Maio a setembro: dias longos e temperaturas mais amenas. Agosto é o mês dos festivais em Edimburgo.",
+  "clima": "Fresco e instável todo o ano: 15 a 20 °C no verão, chuva frequente e vento nas Highlands. Leve impermeável, camadas e repelente para os mosquitos (midges) no verão.",
+  "documentos": "Passaporte válido (o Cartão de Cidadão já não serve) e autorização eletrónica de viagem ETA do Reino Unido, pedida online antes da partida.",
+  "saude": "Leve seguro de viagem; o Cartão Europeu de Seguro de Doença ainda é aceite no Reino Unido para cuidados necessários durante a estadia.",
+  "moeda": "Libra esterlina (GBP). Cartões aceites quase em todo o lado.",
+  "eletricidade": "Tomadas tipo G (britânicas), 230 V: leve adaptador.",
+  "visitar": [
+   "Castelo de Edimburgo e Royal Mile",
+   "St. Andrews",
+   "Lago Ness e Castelo de Urquhart",
+   "Castelo Eilean Donan",
+   "Ilha de Skye",
+   "Vale de Glencoe"
+  ],
+  "comer": [
+   "Haggis",
+   "Salmão fumado",
+   "Fish and chips",
+   "Shortbread",
+   "Whisky de malte"
+  ],
+  "fontes": [
+   [
+    "VisitScotland (turismo oficial)",
+    "https://www.visitscotland.com/"
+   ],
+   [
+    "GOV.UK – Electronic Travel Authorisation",
+    "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "999 ou 112",
+   "embaixada": "Embaixada de Portugal em Londres e consulado em Manchester (confirmar na lista oficial)",
+   "hospital": "Royal Infirmary of Edinburgh; em Inverness, Raigmore Hospital."
+  }
+ },
+ {
+  "id": "coreia-do-sul",
+  "nome": "Coreia do Sul",
+  "pais": "Coreia do Sul",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   2,
+   1,
+   1,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril e maio (cerejeiras) e setembro a novembro (outono). Julho e agosto são quentes e chuvosos (monção).",
+  "clima": "Quatro estações: invernos frios e secos (abaixo de 0 °C em Seul), verões quentes e húmidos (30 °C), primavera e outono amenos.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para turismo até 90 dias e estão isentos de K-ETA até ao fim de 2027; à chegada preenche-se o cartão de entrada (e-Arrival Card).",
+  "saude": "Não há vacinas obrigatórias. Bons hospitais; leve seguro de viagem.",
+  "moeda": "Won sul-coreano (KRW). Cartões aceites quase em todo o lado.",
+  "eletricidade": "Tomadas tipo C e F, 220 V (as fichas portuguesas encaixam).",
+  "visitar": [
+   "Palácio Gyeongbokgung, em Seul",
+   "Aldeia Bukchon Hanok",
+   "Mercado de Myeongdong",
+   "Templo Haedong Yonggungsa, em Busan",
+   "Praia de Haeundae",
+   "Gyeongju, antiga capital"
+  ],
+  "comer": [
+   "Bibimbap",
+   "Churrasco coreano",
+   "Kimchi",
+   "Tteokbokki",
+   "Marisco de Busan"
+  ],
+  "fontes": [
+   [
+    "Visit Korea (turismo oficial)",
+    "https://english.visitkorea.or.kr/"
+   ],
+   [
+    "K-ETA (isenção até 2027)",
+    "https://www.k-eta.go.kr/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Polícia 112 · Ambulância e bombeiros 119 · Linha turística 1330",
+   "embaixada": "Embaixada de Portugal em Seul (confirmar na lista oficial)",
+   "hospital": "Severance Hospital (Seul), com clínica internacional."
+  }
+ },
+ {
+  "id": "tailandia",
+  "nome": "Tailândia",
+  "pais": "Tailândia",
+  "meses": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "melhor": "Novembro a fevereiro: estação seca e menos calor. De maio a outubro há monção (chuvas fortes mas curtas).",
+  "clima": "Tropical, quente todo o ano (30 a 35 °C). O norte (Chiang Mai) é mais fresco à noite entre dezembro e fevereiro.",
+  "documentos": "Passaporte válido pelo menos 6 meses. Os portugueses entram sem visto até 30 dias (regra desde 15 de setembro de 2026). Antes da chegada preenche-se online o cartão de chegada digital (TDAC).",
+  "saude": "Consulte uma consulta do viajante. Use repelente (dengue) e beba água engarrafada. Nos templos cubra ombros e joelhos.",
+  "moeda": "Baht tailandês (THB). Leve algum dinheiro para mercados e tuk-tuks.",
+  "eletricidade": "Tomadas tipo A, B, C e O, 220 V: leve adaptador universal.",
+  "visitar": [
+   "Palácio Real e Wat Pho, em Banguecoque",
+   "Templo Branco, em Chiang Rai",
+   "Wat Doi Suthep, em Chiang Mai",
+   "Santuário de elefantes (sem montar)",
+   "Praias e ilhas de Krabi",
+   "Mercados noturnos"
+  ],
+  "comer": [
+   "Pad thai",
+   "Caril verde",
+   "Tom yum",
+   "Khao soi (Chiang Mai)",
+   "Arroz doce com manga"
+  ],
+  "fontes": [
+   [
+    "Tourism Authority of Thailand",
+    "https://www.tatnews.org/"
+   ],
+   [
+    "Portal das Comunidades – Conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Polícia 191 · Ambulância 1669 · Polícia turística 1155",
+   "embaixada": "Embaixada de Portugal em Banguecoque (confirmar na lista oficial)",
+   "hospital": "Bumrungrad International (Banguecoque); Chiang Mai Ram Hospital."
+  }
+ },
+ {
+  "id": "vietname",
+  "nome": "Vietname",
+  "pais": "Vietname",
+  "meses": [
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3,
+   2
+  ],
+  "melhor": "Fevereiro a abril para o país todo. O norte (Hanói, Halong) é fresco de dezembro a fevereiro; o centro (Hue, Hoi An) tem chuvas e tufões de setembro a novembro.",
+  "clima": "Tropical, com diferenças de norte a sul: Hanói fresco no inverno (15 °C), Ho Chi Minh quente todo o ano (30 °C).",
+  "documentos": "Passaporte válido pelo menos 6 meses. Os portugueses precisam de visto eletrónico (e-visa), pedido online no portal oficial antes da partida (até 90 dias).",
+  "saude": "Consulte uma consulta do viajante. Use repelente e beba água engarrafada.",
+  "moeda": "Dong vietnamita (VND). Dinheiro vivo muito usado; cartões em hotéis e restaurantes maiores.",
+  "eletricidade": "Tomadas tipo A, C e F, 220 V (as fichas portuguesas costumam encaixar; leve adaptador).",
+  "visitar": [
+   "Bairro antigo de Hanói",
+   "Cruzeiro na Baía de Halong",
+   "Cidadela imperial de Hue",
+   "Hoi An e as suas lanternas",
+   "Delta do Mekong",
+   "Túneis de Cu Chi"
+  ],
+  "comer": [
+   "Pho",
+   "Banh mi",
+   "Rolinhos frescos",
+   "Bun cha",
+   "Café vietnamita"
+  ],
+  "fontes": [
+   [
+    "Portal oficial do visto eletrónico",
+    "https://evisa.gov.vn/"
+   ],
+   [
+    "Vietnam Tourism",
+    "https://vietnam.travel/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Polícia 113 · Bombeiros 114 · Ambulância 115",
+   "embaixada": "Representação de Portugal no Vietname (confirmar na lista oficial)",
+   "hospital": "Vinmec International (Hanói e Ho Chi Minh)."
+  }
+ },
+ {
+  "id": "seicheles",
+  "nome": "Seicheles",
+  "pais": "Seicheles",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2
+  ],
+  "melhor": "Abril, maio, outubro e novembro: mar calmo e transparente entre as monções. Bom destino todo o ano.",
+  "clima": "Tropical, entre 26 e 31 °C todo o ano. De dezembro a março é mais húmido e chuvoso; de junho a setembro há mais vento.",
+  "documentos": "Passaporte válido. É obrigatória a autorização de viagem eletrónica (Seychelles Travel Authorisation), pedida online antes da partida, e é cobrada uma taxa turística.",
+  "saude": "Use repelente e protetor solar. Se vier de um país com febre-amarela (como o Quénia), confirme se é pedido certificado de vacinação.",
+  "moeda": "Rupia das Seicheles (SCR). Euros e cartões aceites em hotéis.",
+  "eletricidade": "Tomadas tipo G (britânicas), 240 V: leve adaptador.",
+  "visitar": [
+   "Anse Source d’Argent (La Digue)",
+   "Beau Vallon, em Mahé",
+   "Vallée de Mai e o coco-de-mar (Praslin)",
+   "Anse Lazio (Praslin)",
+   "Victoria e o mercado",
+   "Snorkelling no parque marinho de Sainte Anne"
+  ],
+  "comer": [
+   "Caril de polvo",
+   "Peixe grelhado com molho crioulo",
+   "Ladob (sobremesa de banana)",
+   "Frutas tropicais"
+  ],
+  "fontes": [
+   [
+    "Seychelles Travel Authorisation (oficial)",
+    "https://seychelles.govtas.com/"
+   ],
+   [
+    "Seychelles Tourism Board",
+    "https://www.seychelles.travel/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "999",
+   "embaixada": "Representação de Portugal para as Seicheles (confirmar na lista oficial)",
+   "hospital": "Seychelles Hospital (Victoria, Mahé)."
+  }
+ },
+ {
+  "id": "nepal",
+  "nome": "Nepal",
+  "pais": "Nepal",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   2
+  ],
+  "melhor": "Outubro e novembro (céu limpo e vista dos Himalaias) e março e abril (rododendros em flor). Junho a setembro é monção.",
+  "clima": "Varia com a altitude: Kathmandu e Pokhara amenas (10 a 25 °C), Chitwan quente e húmido, noites frias nas montanhas.",
+  "documentos": "Passaporte válido pelo menos 6 meses. Visto de turismo pedido à chegada ao aeroporto de Kathmandu (ou online antes), pago em dinheiro.",
+  "saude": "Consulte uma consulta do viajante. Beba água engarrafada; em Chitwan use repelente.",
+  "moeda": "Rupia nepalesa (NPR). Dinheiro vivo muito usado; leve dólares ou euros para trocar.",
+  "eletricidade": "Tomadas tipo C, D e M, 230 V: leve adaptador universal. Há cortes de energia frequentes.",
+  "visitar": [
+   "Praça Durbar e estupa de Boudhanath, em Kathmandu",
+   "Bhaktapur",
+   "Parque Nacional de Chitwan",
+   "Lago Phewa, em Pokhara",
+   "Nascer do sol em Sarangkot",
+   "Voo panorâmico sobre os Himalaias"
+  ],
+  "comer": [
+   "Dal bhat",
+   "Momos",
+   "Thukpa",
+   "Chá masala"
+  ],
+  "fontes": [
+   [
+    "Nepal Tourism Board",
+    "https://ntb.gov.np/"
+   ],
+   [
+    "Portal das Comunidades – Conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "Polícia 100 · Polícia turística 1144",
+   "embaixada": "Representação de Portugal para o Nepal (confirmar na lista oficial)",
+   "hospital": "CIWEC Hospital (Kathmandu)."
+  }
+ },
+ {
+  "id": "lourdes",
+  "nome": "Lourdes",
+  "pais": "França",
+  "meses": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   1
+  ],
+  "melhor": "Abril a outubro, época das grandes peregrinações e das procissões das velas. No inverno a maioria dos hotéis fecha.",
+  "clima": "Clima de montanha (Pirenéus): verões amenos (25 °C), primavera e outono frescos e chuvosos. Leve impermeável e agasalho para as procissões à noite.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo E, 230 V (as fichas portuguesas encaixam).",
+  "visitar": [
+   "Gruta de Massabielle",
+   "Basílica do Rosário e Basílica da Imaculada Conceição",
+   "Procissão das velas (à noite)",
+   "Piscinas do Santuário",
+   "Casa natal de Santa Bernadette",
+   "Castelo-forte de Lourdes"
+  ],
+  "comer": [
+   "Garbure (sopa dos Pirenéus)",
+   "Queijo de ovelha dos Pirenéus",
+   "Gâteau à la broche"
+  ],
+  "fontes": [
+   [
+    "Santuário de Lourdes (oficial)",
+    "https://www.lourdes-france.com/pt/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Consulado-Geral de Portugal em Bordéus (confirmar na lista oficial)",
+   "hospital": "Centre Hospitalier de Lourdes; Hospital de Tarbes."
+  }
+ },
+ {
+  "id": "eua-oeste",
+  "nome": "Oeste dos EUA (Los Angeles, parques nacionais e Las Vegas)",
+  "pais": "Estados Unidos",
+  "meses": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   2,
+   1
+  ],
+  "melhor": "A primavera (março a maio) e o outono (setembro e outubro) têm temperaturas amenas para os parques. No verão faz muito calor no deserto e em Las Vegas; no inverno pode nevar no Grand Canyon e em Bryce Canyon.",
+  "clima": "Desértico e de montanha: dias quentes e noites frescas, com grandes diferenças entre Los Angeles, os planaltos dos parques (acima de 2.000 m) e Las Vegas. Leve roupa por camadas, calçado de caminhada, chapéu e protetor solar.",
+  "documentos": "Passaporte válido e autorização ESTA (Programa de Isenção de Vistos), pedida online antes da viagem. Quem tenha estado em certos países (por exemplo Síria, Iraque, Irão) desde 2011 pode precisar de visto. Confirme as regras em vigor no Portal das Comunidades e no site oficial do ESTA.",
+  "saude": "Não são exigidas vacinas. Os cuidados de saúde são excelentes mas muito caros: viaje sempre com seguro de viagem com boas coberturas de despesas médicas.",
+  "moeda": "Dólar americano (USD). Os cartões são aceites em quase todo o lado. É habitual dar gorjeta em restaurantes, a guias e a motoristas.",
+  "eletricidade": "120 V / 60 Hz, tomadas tipo A e B. Leve adaptador.",
+  "visitar": [
+   "Hollywood, Avenida das Estrelas e Beverly Hills",
+   "Grand Canyon (South Rim)",
+   "Monument Valley, na reserva Navajo",
+   "Horseshoe Bend e Antelope Canyon",
+   "Bryce Canyon e Parque Nacional de Zion",
+   "A Strip e a Fremont Street em Las Vegas"
+  ],
+  "comer": [
+   "Hambúrguer e batatas fritas num diner da Route 66",
+   "Tacos e cozinha mexicana da Califórnia",
+   "Churrasco (BBQ)",
+   "Pequeno-almoço americano com panquecas",
+   "Buffets de Las Vegas"
+  ],
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "ESTA (site oficial)",
+    "https://esta.cbp.dhs.gov/"
+   ],
+   [
+    "Parques nacionais dos EUA",
+    "https://www.nps.gov/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Embaixada de Portugal em Washington e rede consular nos EUA; Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto competente no Portal das Comunidades.",
+   "hospital": "Use os hospitais e clínicas indicados pelo seguro de viagem."
+  }
  }
 ]
