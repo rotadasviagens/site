@@ -2679,5 +2679,64 @@
    "embaixada": "Consulado-Geral de Portugal em Bordéus (confirmar na lista oficial)",
    "hospital": "Centre Hospitalier de Lourdes; Hospital de Tarbes."
   }
+ },
+ {
+  "id": "eua-oeste",
+  "nome": "Oeste dos EUA (Los Angeles, parques nacionais e Las Vegas)",
+  "pais": "Estados Unidos",
+  "meses": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   2,
+   1
+  ],
+  "melhor": "A primavera (março a maio) e o outono (setembro e outubro) têm temperaturas amenas para os parques. No verão faz muito calor no deserto e em Las Vegas; no inverno pode nevar no Grand Canyon e em Bryce Canyon.",
+  "clima": "Desértico e de montanha: dias quentes e noites frescas, com grandes diferenças entre Los Angeles, os planaltos dos parques (acima de 2.000 m) e Las Vegas. Leve roupa por camadas, calçado de caminhada, chapéu e protetor solar.",
+  "documentos": "Passaporte válido e autorização ESTA (Programa de Isenção de Vistos), pedida online antes da viagem. Quem tenha estado em certos países (por exemplo Síria, Iraque, Irão) desde 2011 pode precisar de visto. Confirme as regras em vigor no Portal das Comunidades e no site oficial do ESTA.",
+  "saude": "Não são exigidas vacinas. Os cuidados de saúde são excelentes mas muito caros: viaje sempre com seguro de viagem com boas coberturas de despesas médicas.",
+  "moeda": "Dólar americano (USD). Os cartões são aceites em quase todo o lado. É habitual dar gorjeta em restaurantes, a guias e a motoristas.",
+  "eletricidade": "120 V / 60 Hz, tomadas tipo A e B. Leve adaptador.",
+  "visitar": [
+   "Hollywood, Avenida das Estrelas e Beverly Hills",
+   "Grand Canyon (South Rim)",
+   "Monument Valley, na reserva Navajo",
+   "Horseshoe Bend e Antelope Canyon",
+   "Bryce Canyon e Parque Nacional de Zion",
+   "A Strip e a Fremont Street em Las Vegas"
+  ],
+  "comer": [
+   "Hambúrguer e batatas fritas num diner da Route 66",
+   "Tacos e cozinha mexicana da Califórnia",
+   "Churrasco (BBQ)",
+   "Pequeno-almoço americano com panquecas",
+   "Buffets de Las Vegas"
+  ],
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "ESTA (site oficial)",
+    "https://esta.cbp.dhs.gov/"
+   ],
+   [
+    "Parques nacionais dos EUA",
+    "https://www.nps.gov/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Embaixada de Portugal em Washington e rede consular nos EUA; Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto competente no Portal das Comunidades.",
+   "hospital": "Use os hospitais e clínicas indicados pelo seguro de viagem."
+  }
  }
 ]
