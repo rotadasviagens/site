@@ -2738,5 +2738,59 @@
    "embaixada": "Embaixada de Portugal em Washington e rede consular nos EUA; Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto competente no Portal das Comunidades.",
    "hospital": "Use os hospitais e clínicas indicados pelo seguro de viagem."
   }
+ },
+ {
+  "id": "canarias-baleares",
+  "nome": "Canárias e Baleares",
+  "pais": "Espanha",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "melhor": "As Canárias têm bom tempo todo o ano (primavera eterna); as Baleares são ideais de maio a outubro, com julho e agosto mais quentes e concorridos.",
+  "clima": "Canárias: subtropical, 20 a 28 °C na maior parte do ano, mar fresco. Baleares: mediterrâneo, verões quentes e secos, invernos amenos.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (espaço Schengen).",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V, iguais às portuguesas.",
+  "visitar": [
+   "Dunas de Maspalomas (Gran Canaria)",
+   "Parque Nacional do Teide (Tenerife)",
+   "Parque Nacional de Timanfaya e César Manrique (Lanzarote)",
+   "Praias de Corralejo (Fuerteventura)",
+   "Palma, Serra de Tramuntana e calas (Maiorca)",
+   "Ciutadella e calas de água turquesa (Menorca)"
+  ],
+  "comer": [
+   "Papas arrugadas com mojo",
+   "Queijos e gofio canários",
+   "Ensaïmada e sobrasada (Maiorca)",
+   "Caldereta de lagosta (Menorca)"
+  ],
+  "fontes": [
+   [
+    "Turismo de Espanha",
+    "https://www.spain.info/pt/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal em Madrid; Consulado de Portugal nas Canárias (confirmar na lista oficial)",
+   "hospital": "Hospitais públicos em cada ilha; o seguro de viagem indica a rede de assistência."
+  }
  }
 ]
