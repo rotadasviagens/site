@@ -2792,5 +2792,64 @@
    "embaixada": "Embaixada de Portugal em Madrid; Consulado de Portugal nas Canárias (confirmar na lista oficial)",
    "hospital": "Hospitais públicos em cada ilha; o seguro de viagem indica a rede de assistência."
   }
+ },
+ {
+  "id": "orlando",
+  "nome": "Orlando e Walt Disney World (Flórida)",
+  "pais": "Estados Unidos",
+  "meses": [
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "melhor": "Março a maio e outubro a dezembro: temperaturas agradáveis e menos chuva. No verão (junho a setembro) faz muito calor e há trovoadas à tarde; é também a época de furacões (junho a novembro).",
+  "clima": "Subtropical húmido: invernos amenos (15 a 23 °C) e verões quentes e húmidos (acima de 32 °C). Leve roupa leve, protetor solar, chapéu, impermeável fino e calçado confortável para muitos quilómetros nos parques.",
+  "documentos": "Passaporte válido e autorização ESTA (Programa de Isenção de Vistos), pedida online antes da viagem. Crianças precisam de passaporte e ESTA próprios. Confirme as regras em vigor no Portal das Comunidades e no site oficial do ESTA.",
+  "saude": "Não são exigidas vacinas. Os cuidados de saúde são excelentes mas muito caros: viaje sempre com seguro de viagem com boas coberturas de despesas médicas. Beba muita água nos parques.",
+  "moeda": "Dólar americano (USD). Os cartões são aceites em todo o lado. É habitual dar gorjeta em restaurantes (15 a 20%), a motoristas e no hotel.",
+  "eletricidade": "120 V / 60 Hz, tomadas tipo A e B. Leve adaptador.",
+  "visitar": [
+   "Magic Kingdom e o Castelo da Cinderela",
+   "EPCOT e o World Showcase",
+   "Disney's Hollywood Studios (Star Wars: Galaxy's Edge)",
+   "Disney's Animal Kingdom e Pandora",
+   "Universal Orlando e o mundo de Harry Potter",
+   "Kennedy Space Center, a uma hora de carro"
+  ],
+  "comer": [
+   "Refeições com personagens Disney",
+   "Turkey leg e Dole Whip nos parques",
+   "Churrasco (BBQ) do Sul",
+   "Marisco e key lime pie da Flórida",
+   "Pequeno-almoço americano com panquecas"
+  ],
+  "fontes": [
+   [
+    "Portal das Comunidades (MNE)",
+    "https://portaldascomunidades.mne.gov.pt/"
+   ],
+   [
+    "ESTA (site oficial)",
+    "https://esta.cbp.dhs.gov/"
+   ],
+   [
+    "Walt Disney World",
+    "https://disneyworld.disney.go.com/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911 (geral)",
+   "embaixada": "Embaixada de Portugal em Washington e rede consular nos EUA; Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto competente no Portal das Comunidades.",
+   "hospital": "Use os hospitais e clínicas indicados pelo seguro de viagem."
+  }
  }
 ]
