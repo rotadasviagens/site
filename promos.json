@@ -4683,5 +4683,417 @@
   "condicoes": "Preços por pessoa (2 adultos no mesmo quarto), consultados a 19/12/2026 para as datas indicadas; variam com a data, o hotel, as idades e a disponibilidade (tarifas dinâmicas). Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
   "adicionada": "2026-12-19",
   "video": "img/orlando-walt-disney-world.mp4"
+ },
+ {
+  "ref": "RV-FIM-1231",
+  "id": "fim-de-ano-no-norte",
+  "titulo": "Fim de Ano no Norte",
+  "imagem": "img/fim-de-ano-no-norte.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Fogo de artifício sobre uma cidade à noite, Fim de Ano no Norte em hotéis de 4* desde 365€",
+  "etiqueta": "Hotel 4* • Jantar e festa",
+  "preco_desde": 365,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Passagem de Ano no Minho em hotéis de 4*: Viana do Castelo, Arcos de Valdevez ou Braga, com alojamento e pequeno-almoço, jantar de Fim de Ano com bebidas, espumante e passas à meia-noite, música ao vivo ou DJ e bar aberto até às 4h.",
+  "detalhes_html": "<p><b>Escolha o hotel (estadias desde):</b></p><ul><li><b>Axis Viana 4*</b>, Viana do Castelo: 2 a 4 noites, desde 365€</li><li><b>Ribeira Collection 4*</b>, Arcos de Valdevez: 2 noites, desde 415€</li><li><b>Innside Braga Centro 4*</b>, Braga: 2 a 4 noites, desde 529€</li></ul><p>Todos incluem alojamento com pequeno-almoço buffet, tratamento VIP no quarto à chegada, jantar de Fim de Ano com bebidas, espumante e uvas passas à meia-noite, animação com DJ ou música ao vivo e bar aberto até às 04h00.</p><p>Preços desde, por estadia; confirmamos se o valor é por pessoa ou por quarto, a ocupação e as noites disponíveis no momento do pedido. Viagem por conta própria.</p>",
+  "tipos": [
+   "Escapadas"
+  ],
+  "paises": [
+   "Portugal"
+  ],
+  "termina": "2026-12-31",
+  "guias": [
+   "minho-norte"
+  ],
+  "partidas": [
+   "2026-12-31"
+  ],
+  "noites": "2 a 4 noites",
+  "regime": "Alojamento e pequeno-almoço + jantar de Fim de Ano",
+  "partida": "Viagem por conta própria",
+  "preco_nota": "desde, estadia de 2 noites (por pessoa ou por quarto, a confirmar)",
+  "icones": [
+   "hotel",
+   "refeicoes"
+  ],
+  "inclui": [
+   "Alojamento em hotel de 4* com pequeno-almoço buffet",
+   "Tratamento VIP no quarto à chegada",
+   "Jantar de Fim de Ano com bebidas",
+   "Espumante e uvas passas à meia-noite",
+   "Animação com DJ ou música ao vivo",
+   "Bar aberto até às 04h00"
+  ],
+  "nao_inclui": [
+   "Transporte até ao hotel",
+   "Taxa turística municipal, se aplicável",
+   "Extras de caráter pessoal"
+  ],
+  "condicoes": "Preços desde, por estadia, sujeitos a disponibilidade (Fim de Ano, últimos lugares). Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-21",
+  "video": "img/fim-de-ano-no-norte.mp4"
+ },
+ {
+  "ref": "RV-ROT-0920",
+  "id": "rota-da-musica-eua",
+  "titulo": "Rota da Música nos EUA",
+  "imagem": "img/rota-da-musica-eua.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Rua de Nova Orleães com varandas de ferro forjado, Rota da Música nos EUA desde 3.929€",
+  "etiqueta": "Circuito • 10 dias / 8 noites",
+  "preco_desde": 3929,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Circuito de 10 dias pela música americana: Chicago, Indianapolis, Nashville (country), Memphis (blues, rock and roll e Graceland) e Nova Orleães (jazz), com plantação Oak Alley e pântanos da Luisiana. Voos de Lisboa ou Porto, hotéis de 4* com pequeno-almoço, guia e seguro incluídos.",
+  "detalhes_html": "<p><b>Programa (10 dias / 8 noites)</b></p><ol><li>Lisboa ou Porto › Chicago, em voos regulares via cidade de ligação. Alojamento.</li><li>Chicago: visita panorâmica da cidade (Willis Tower, Loop, Millennium Park, Magnificent Mile). Tarde livre.</li><li>Chicago › Indianapolis: Capitólio e o circuito \"Brick Yard\", casa das 500 Milhas.</li><li>Indianapolis › Nashville: Universidade Vanderbilt, Bicentennial Park e Country Music Hall of Fame. À noite, bares de música ao vivo.</li><li>Nashville › Memphis: Sun Studio e Museu Nacional dos Direitos Civis.</li><li>Memphis: Graceland, a casa de Elvis Presley, e viagem até Nova Orleães (passando por Natchez).</li><li>Nova Orleães: plantação Oak Alley e passeio pelos pântanos da Luisiana.</li><li>Nova Orleães: passeio a pé pelo Bairro Francês. Tarde livre.</li><li>Nova Orleães › Portugal, em voos regulares via cidade de ligação. Noite a bordo.</li><li>Chegada a Portugal ao final da manhã.</li></ol><p><b>Partidas às segundas-feiras em 2027:</b> 5 e 19 de julho, 9 e 23 de agosto, 6 e 20 de setembro, de Lisboa ou do Porto. Voos American Airlines (ou similar) com 20 kg de bagagem. Hotéis de 4* como Hampton Inn Chicago Downtown/Magnificent Mile, Hampton Inn Indianapolis Downtown e Holiday Inn Nashville Downtown, ou similares. Guia local em espanhol e/ou português.</p><p><b>Obrigatório:</b> passaporte válido e autorização ESTA (não incluída).</p>",
+  "tipos": [
+   "Grandes viagens",
+   "Cultura"
+  ],
+  "paises": [
+   "Estados Unidos"
+  ],
+  "termina": "2027-09-20",
+  "guias": [
+   "eua-musica"
+  ],
+  "partidas": [
+   "2027-07-05",
+   "2027-07-19",
+   "2027-08-09",
+   "2027-08-23",
+   "2027-09-06",
+   "2027-09-20"
+  ],
+  "noites": "8 noites",
+  "regime": "Alojamento e pequeno-almoço",
+  "partida": "Lisboa ou Porto",
+  "preco_nota": "por pessoa em quarto duplo, com voos e taxas",
+  "icones": [
+   "voo",
+   "hotel",
+   "guia",
+   "seguro"
+  ],
+  "inclui": [
+   "Voos em classe económica de Lisboa ou Porto, via cidade de ligação, com 20 kg de bagagem",
+   "8 noites em hotéis de 4* (ou similares) com pequeno-almoço",
+   "Autocarro de turismo em todo o circuito",
+   "Visitas do programa",
+   "Guia local (espanhol e/ou português)",
+   "Taxas de aeroporto e combustível (498€) e impostos",
+   "Seguro multiviagem"
+  ],
+  "nao_inclui": [
+   "Transferes aeroporto › hotel › aeroporto (suplemento, consulte)",
+   "Autorização ESTA (obrigatória)",
+   "Gorjetas",
+   "Extras de caráter pessoal"
+  ],
+  "condicoes": "Preço desde referente à partida de 20/09/2027, por pessoa em quarto duplo, com voos e taxas de aeroporto (498€) incluídos. Pode variar com a data, oscilações cambiais, combustível e taxas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Quarto duplo (partida de 20/09/2027)",
+    "adulto": 3929
+   }
+  ],
+  "adicionada": "2026-12-21",
+  "video": "img/rota-da-musica-eua.mp4"
+ },
+ {
+  "ref": "RV-BEN-0702",
+  "id": "benidorm-julho-2027",
+  "titulo": "Benidorm em julho, de autocarro",
+  "imagem": "img/benidorm-julho-2027.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Praia e marginal de Benidorm, 10 dias de autocarro com pensão completa desde 796€",
+  "etiqueta": "Autocarro • Pensão completa",
+  "preco_desde": 796,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "10 dias / 7 noites em Benidorm no início do verão, com viagem em autocarro de turismo, Hotel Olympus em pensão completa com bebidas, seguro de viagem e assistência 24h. Saída a 2 de julho de 2027.",
+  "detalhes_html": "<p><b>Saída a 2 de julho de 2027: 796€ por pessoa em quarto duplo.</b> Sol, praia e animação na Costa Blanca, sem preocupações com a condução.</p><p>Viagem em autocarro de turismo. 7 noites no Hotel Olympus, em pensão completa com bebidas. Seguro de viagem e assistência 24 horas.</p><p>Locais de embarque e horários a confirmar no ato da reserva.</p>",
+  "tipos": [
+   "Praia",
+   "Escapadas"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "termina": "2027-07-02",
+  "guias": [
+   "benidorm"
+  ],
+  "partidas": [
+   "2027-07-02"
+  ],
+  "noites": "7 noites",
+  "regime": "Pensão completa com bebidas",
+  "partida": "Autocarro (embarques a confirmar)",
+  "preco_nota": "por pessoa em quarto duplo",
+  "icones": [
+   "hotel",
+   "refeicoes",
+   "seguro"
+  ],
+  "inclui": [
+   "Viagem em autocarro de turismo",
+   "7 noites no Hotel Olympus",
+   "Pensão completa com bebidas",
+   "Seguro de viagem",
+   "Assistência 24h"
+  ],
+  "nao_inclui": [
+   "Taxa turística local, se aplicável",
+   "Despesas de caráter pessoal e serviços não mencionados"
+  ],
+  "condicoes": "Preço por pessoa em quarto duplo, sujeito a disponibilidade. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Quarto duplo, pensão completa com bebidas",
+    "adulto": 796
+   }
+  ],
+  "adicionada": "2026-12-21",
+  "video": "img/benidorm-julho-2027.mp4"
+ },
+ {
+  "ref": "RV-CRU-0807",
+  "id": "cruzeiros-verao-2027-tudo-incluido",
+  "titulo": "Cruzeiros de verão 2027 com tudo incluído",
+  "imagem": "img/cruzeiros-verao-2027-tudo-incluido.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Navio de cruzeiro em mar turquesa, cruzeiros de verão 2027 com tudo incluído desde 1.582€",
+  "etiqueta": "Cruzeiro • 7 noites tudo incluído",
+  "preco_desde": 1582,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Dois cruzeiros de 7 noites no verão de 2027, com tudo incluído (bebidas e WiFi), taxas e encargos portuários: França e Itália a partir de Barcelona (novidade) e a volta à Islândia a partir de Reiquiavique.",
+  "detalhes_html": "<p><b>França e Itália (novidade), 7 noites, 10 de julho de 2027</b><br>Barcelona › Nice › Portofino › Civitavecchia (Roma) › Nápoles › Barcelona.<br>Cabine interior desde 1.598€ · Cabine exterior desde 1.984€.</p><p><b>Islândia, 7 noites, 7 de agosto de 2027</b><br>Reiquiavique › Seydisfjordur › Akureyri › Isafjordur › Reiquiavique.<br>Cabine interior desde 1.582€ · Cabine com varanda desde 1.645€.</p><p>Preços por pessoa em cabine dupla, com tudo incluído: refeições, bebidas, WiFi, espetáculos e atividades a bordo, taxas e encargos portuários. Voos até ao porto de embarque não incluídos (podemos juntar, consulte).</p>",
+  "tipos": [
+   "Cruzeiros"
+  ],
+  "paises": [
+   "Espanha",
+   "França",
+   "Itália",
+   "Islândia"
+  ],
+  "termina": "2027-08-07",
+  "guias": [
+   "barcelona",
+   "italia",
+   "islandia"
+  ],
+  "partidas": [
+   "2027-07-10",
+   "2027-08-07"
+  ],
+  "noites": "7 noites",
+  "regime": "Tudo incluído",
+  "partida": "Barcelona ou Reiquiavique",
+  "preco_nota": "por pessoa em cabine dupla, tudo incluído",
+  "icones": [
+   "refeicoes"
+  ],
+  "inclui": [
+   "Cruzeiro de 7 noites na cabine escolhida",
+   "Pensão completa a bordo",
+   "Pacote de bebidas e WiFi (tudo incluído)",
+   "Espetáculos e atividades a bordo",
+   "Taxas e encargos portuários"
+  ],
+  "nao_inclui": [
+   "Voos e transferes até ao porto de embarque",
+   "Gratificações a bordo",
+   "Excursões em terra",
+   "Seguro de viagem (recomendado)"
+  ],
+  "condicoes": "Preços desde, por pessoa em cabine dupla, com tudo incluído, taxas e encargos portuários. Gratificações não incluídas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Islândia, 7 ago, cabine interior",
+    "adulto": 1582
+   },
+   {
+    "nome": "Islândia, 7 ago, cabine com varanda",
+    "adulto": 1645
+   },
+   {
+    "nome": "França e Itália, 10 jul, cabine interior",
+    "adulto": 1598
+   },
+   {
+    "nome": "França e Itália, 10 jul, cabine exterior",
+    "adulto": 1984
+   }
+  ],
+  "adicionada": "2026-12-21",
+  "video": "img/cruzeiros-verao-2027-tudo-incluido.mp4"
+ },
+ {
+  "ref": "RV-CAR-1021",
+  "id": "caraibas-verao-2027-voo-direto",
+  "titulo": "Caraíbas no verão 2027, voo direto de Lisboa",
+  "imagem": "img/caraibas-verao-2027-voo-direto.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Palmeira numa praia de areia branca e mar turquesa, Caraíbas no verão 2027 desde 1.444€",
+  "etiqueta": "Voo direto • 7 noites",
+  "preco_desde": 1444,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "7 noites nas Caraíbas com voo direto de Lisboa: Punta Cana, Samaná, La Romana (República Dominicana) ou Riviera Maya (México), com partidas semanais de março a outubro de 2027.",
+  "detalhes_html": "<p><b>7 noites com voo direto de Lisboa, preços desde:</b></p><ul><li><b>Punta Cana</b>: 1.444€, às segundas-feiras, de 22/03 a 21/10/2027</li><li><b>Samaná</b>: 1.487€, às quartas-feiras, de 02/06 a 01/09/2027</li><li><b>Riviera Maya</b>: 1.537€, aos domingos, de 21/03 a 17/10/2027</li><li><b>La Romana</b>: 1.667€, às terças-feiras, de 01/06 a 07/09/2027</li></ul><p>Hotel, regime e transferes conforme a opção escolhida: confirmamos tudo no orçamento, com o preço exato para a sua data.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "República Dominicana",
+   "México"
+  ],
+  "termina": "2027-10-21",
+  "guias": [
+   "republica-dominicana",
+   "caraibas-mexicanas"
+  ],
+  "partidas": [
+   "2027-03-21",
+   "2027-03-22",
+   "2027-03-28",
+   "2027-03-29",
+   "2027-04-04",
+   "2027-04-05",
+   "2027-04-11",
+   "2027-04-12",
+   "2027-04-18",
+   "2027-04-19",
+   "2027-04-25",
+   "2027-04-26",
+   "2027-05-02",
+   "2027-05-03",
+   "2027-05-09",
+   "2027-05-10",
+   "2027-05-16",
+   "2027-05-17",
+   "2027-05-23",
+   "2027-05-24",
+   "2027-05-30",
+   "2027-05-31",
+   "2027-06-01",
+   "2027-06-02",
+   "2027-06-06",
+   "2027-06-07",
+   "2027-06-08",
+   "2027-06-09",
+   "2027-06-13",
+   "2027-06-14",
+   "2027-06-15",
+   "2027-06-16",
+   "2027-06-20",
+   "2027-06-21",
+   "2027-06-22",
+   "2027-06-23",
+   "2027-06-27",
+   "2027-06-28",
+   "2027-06-29",
+   "2027-06-30",
+   "2027-07-04",
+   "2027-07-05",
+   "2027-07-06",
+   "2027-07-07",
+   "2027-07-11",
+   "2027-07-12",
+   "2027-07-13",
+   "2027-07-14",
+   "2027-07-18",
+   "2027-07-19",
+   "2027-07-20",
+   "2027-07-21",
+   "2027-07-25",
+   "2027-07-26",
+   "2027-07-27",
+   "2027-07-28",
+   "2027-08-01",
+   "2027-08-02",
+   "2027-08-03",
+   "2027-08-04",
+   "2027-08-08",
+   "2027-08-09",
+   "2027-08-10",
+   "2027-08-11",
+   "2027-08-15",
+   "2027-08-16",
+   "2027-08-17",
+   "2027-08-18",
+   "2027-08-22",
+   "2027-08-23",
+   "2027-08-24",
+   "2027-08-25",
+   "2027-08-29",
+   "2027-08-30",
+   "2027-08-31",
+   "2027-09-01",
+   "2027-09-05",
+   "2027-09-06",
+   "2027-09-07",
+   "2027-09-12",
+   "2027-09-13",
+   "2027-09-19",
+   "2027-09-20",
+   "2027-09-26",
+   "2027-09-27",
+   "2027-10-03",
+   "2027-10-04",
+   "2027-10-10",
+   "2027-10-11",
+   "2027-10-17",
+   "2027-10-18"
+  ],
+  "noites": "7 noites",
+  "regime": "Conforme o hotel escolhido",
+  "partida": "Lisboa (voo direto)",
+  "preco_nota": "por pessoa, 7 noites com voo direto",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Voo direto Lisboa › destino › Lisboa",
+   "7 noites de alojamento",
+   "Taxas de aeroporto (conforme a oferta)"
+  ],
+  "nao_inclui": [
+   "Regime, transferes e seguro conforme a opção (confirmar no orçamento)",
+   "Taxas locais de entrada/saída, se aplicáveis",
+   "Extras de caráter pessoal"
+  ],
+  "condicoes": "Preços desde, por pessoa em quarto duplo, para 7 noites com voo direto de Lisboa, sujeitos a disponibilidade e à data de partida. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Punta Cana (segundas)",
+    "adulto": 1444
+   },
+   {
+    "nome": "Samaná (quartas)",
+    "adulto": 1487
+   },
+   {
+    "nome": "Riviera Maya (domingos)",
+    "adulto": 1537
+   },
+   {
+    "nome": "La Romana (terças)",
+    "adulto": 1667
+   }
+  ],
+  "adicionada": "2026-12-21",
+  "video": "img/caraibas-verao-2027-voo-direto.mp4"
  }
 ]
