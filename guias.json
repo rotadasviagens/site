@@ -2851,5 +2851,219 @@
    "embaixada": "Embaixada de Portugal em Washington e rede consular nos EUA; Gabinete de Emergência Consular (MNE): gec@mne.pt. Confirme o posto competente no Portal das Comunidades.",
    "hospital": "Use os hospitais e clínicas indicados pelo seguro de viagem."
   }
+ },
+ {
+  "id": "rio-de-janeiro",
+  "nome": "Rio de Janeiro",
+  "pais": "Brasil",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2
+  ],
+  "melhor": "Março a outubro: menos calor e menos chuva. Dezembro a fevereiro é verão, muito quente e com aguaceiros, mas com Réveillon e Carnaval.",
+  "clima": "Tropical: verões quentes e húmidos (30 a 35 °C), invernos amenos (cerca de 20 a 26 °C). O mar ronda os 22 a 26 °C.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para estadias de turismo até 90 dias.",
+  "saude": "O Brasil recomenda a vacina contra a febre amarela a quem viaja para o país, tomada pelo menos 10 dias antes. Há dengue: use repelente. Beba água engarrafada.",
+  "moeda": "Real brasileiro (BRL). Cartões aceites em quase todo o lado. Na praia e nos transportes, leve pouco dinheiro e poucos objetos de valor.",
+  "eletricidade": "Tomadas tipo N (e C), 127 V no Rio de Janeiro. Leve adaptador e confirme se os carregadores aceitam 110 a 240 V.",
+  "visitar": [
+   "Cristo Redentor, no Corcovado",
+   "Pão de Açúcar, de teleférico",
+   "Praias de Copacabana e Ipanema",
+   "Escadaria Selarón e bairro de Santa Teresa",
+   "Jardim Botânico e Lagoa Rodrigo de Freitas",
+   "Maracanã"
+  ],
+  "comer": [
+   "Feijoada",
+   "Picanha num rodízio",
+   "Pão de queijo",
+   "Açaí",
+   "Caipirinha"
+  ],
+  "fontes": [
+   [
+    "Visit Rio (turismo oficial)",
+    "https://visit.rio/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "190 (polícia), 192 (ambulância), 193 (bombeiros)",
+   "embaixada": "Consulado-Geral de Portugal no Rio de Janeiro (confirmar na lista oficial)",
+   "hospital": "Hospital Copa D'Or ou Hospital Samaritano Botafogo (privados)."
+  }
+ },
+ {
+  "id": "barcelona",
+  "nome": "Barcelona",
+  "pais": "Espanha",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril a junho e setembro a outubro: bom tempo para passear e praia sem o calor e as multidões de julho e agosto.",
+  "clima": "Mediterrânico: verões quentes e húmidos (28 a 30 °C), invernos suaves (cerca de 10 a 15 °C).",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V (iguais às portuguesas).",
+  "visitar": [
+   "Sagrada Família (reserve bilhete com antecedência)",
+   "Park Güell",
+   "Casa Batlló e La Pedrera, no Passeig de Gràcia",
+   "Bairro Gótico e Catedral",
+   "Las Ramblas e Mercado da Boqueria",
+   "Montjuïc e a Barceloneta"
+  ],
+  "comer": [
+   "Tapas",
+   "Paella e arroz negro",
+   "Pa amb tomàquet",
+   "Crema catalana"
+  ],
+  "fontes": [
+   [
+    "Barcelona Turisme (oficial)",
+    "https://www.barcelonaturisme.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Consulado-Geral de Portugal em Barcelona (confirmar na lista oficial)",
+   "hospital": "Hospital Clínic de Barcelona; Hospital del Mar."
+  }
+ },
+ {
+  "id": "amesterdao",
+  "nome": "Amesterdão",
+  "pais": "Países Baixos",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Abril e maio, na época das tulipas, e de junho a setembro para os dias mais longos e amenos.",
+  "clima": "Oceânico: fresco e chuvoso todo o ano. Verões amenos (cerca de 20 a 23 °C), invernos frios (0 a 7 °C) e com vento.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença.",
+  "moeda": "Euro. Muitos sítios só aceitam cartão.",
+  "eletricidade": "Tomadas tipo C e F, 230 V (iguais às portuguesas).",
+  "visitar": [
+   "Passeio de barco nos canais",
+   "Rijksmuseum e Museu Van Gogh",
+   "Casa de Anne Frank (bilhetes só online, com antecedência)",
+   "Bairro Jordaan",
+   "Jardins de Keukenhof (só na primavera)",
+   "Zaanse Schans, com os moinhos"
+  ],
+  "comer": [
+   "Stroopwafels",
+   "Arenque fresco",
+   "Bitterballen",
+   "Panquecas holandesas"
+  ],
+  "fontes": [
+   [
+    "I amsterdam (turismo oficial)",
+    "https://www.iamsterdam.com/"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Embaixada de Portugal na Haia (confirmar na lista oficial)",
+   "hospital": "Amsterdam UMC; OLVG."
+  }
+ },
+ {
+  "id": "acores",
+  "nome": "Açores",
+  "pais": "Portugal",
+  "meses": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "melhor": "Maio a setembro: mais sol, mar mais quente e hortênsias em flor de junho a agosto. O tempo muda depressa em qualquer altura.",
+  "clima": "Temperado e húmido, ameno todo o ano: cerca de 14 a 17 °C no inverno e 22 a 26 °C no verão. Chove com frequência, sobretudo de outubro a março.",
+  "documentos": "Cartão de Cidadão (voo doméstico).",
+  "saude": "Serviço Nacional de Saúde, como no continente.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo F, 230 V.",
+  "visitar": [
+   "Lagoa das Sete Cidades e Lagoa do Fogo, em São Miguel",
+   "Furnas: caldeiras, cozido e Parque Terra Nostra",
+   "Observação de baleias e golfinhos",
+   "Plantações de chá da Gorreana",
+   "Angra do Heroísmo (património mundial), na Terceira",
+   "Montanha do Pico e vinhas, no Pico"
+  ],
+  "comer": [
+   "Cozido das Furnas",
+   "Lapas grelhadas",
+   "Queijo de São Jorge",
+   "Ananás dos Açores",
+   "Bolos lêvedos"
+  ],
+  "fontes": [
+   [
+    "Visit Azores (turismo oficial)",
+    "https://www.visitazores.com/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Não aplicável (Portugal)",
+   "hospital": "Hospital do Divino Espírito Santo (Ponta Delgada); Hospital de Santo Espírito (Angra do Heroísmo)."
+  }
  }
 ]
