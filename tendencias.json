@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-14",
-  "semana": "2026-12-14",
-  "categoria_top": "Praia",
+  "atualizado": "2026-12-21",
+  "semana": "2026-12-21",
+  "categoria_top": "Cidades",
   "destinos": [
-    {"nome": "Brasil", "paises": ["Brasil"], "palavras": ["brasil", "maceió", "salvador", "recife", "porto de galinhas"], "tipos": ["Praia"], "porque": "Lidera o sol no fim de ano"},
-    {"nome": "Cabo Verde", "paises": ["Cabo Verde"], "palavras": ["cabo verde", "boa vista"], "tipos": ["Praia"], "porque": "N.º 1 da Black Friday"},
-    {"nome": "Madeira, Açores e escapadinhas", "paises": ["Portugal"], "palavras": ["madeira", "funchal", "açores", "ponta delgada", "minho", "alentejo", "tomar"], "tipos": ["Escapadas"], "porque": "Escapadinhas nacionais quase a duplicar"},
-    {"nome": "Caraíbas", "paises": ["República Dominicana", "México", "Jamaica"], "palavras": ["caraíbas", "punta cana", "riviera maya", "jamaica"], "tipos": ["Praia"], "porque": "Fortes para Páscoa e 2027"},
-    {"nome": "Cidades europeias", "paises": ["França", "Espanha", "Itália", "Áustria", "Chéquia"], "palavras": ["paris", "disneyland", "madrid", "toledo", "barcelona", "roma", "viena", "praga", "mercados de natal"], "tipos": ["Cultura"], "porque": "Escapadas e mercados de Natal"},
-    {"nome": "Turquia e Egito", "paises": ["Turquia", "Egito"], "palavras": ["turquia", "capadócia", "egito", "egipto", "nilo", "cairo"], "tipos": ["Cultura"], "porque": "Muitas promoções para 2027"},
-    {"nome": "Grécia, Itália e Marrocos", "paises": ["Grécia", "Marrocos"], "palavras": ["creta", "corfu", "santorini", "sardenha", "saïdia", "saidia", "marrocos"], "tipos": ["Praia"], "porque": "Médio curso a bom preço"},
-    {"nome": "Longo curso em crescimento", "paises": ["Quénia", "Peru", "Sri Lanka", "Colômbia", "Japão"], "palavras": ["quénia", "safari", "peru", "machu picchu", "sri lanka", "colômbia", "japão"], "tipos": ["Circuitos"], "porque": "Interesse a crescer"}
+    {"nome": "Brasil", "paises": ["Brasil"], "palavras": ["brasil", "rio de janeiro", "são paulo", "salvador", "maceió", "porto de galinhas"], "tipos": ["Praia"], "porque": "Rio é o mais pesquisado para 2027"},
+    {"nome": "Paris e Disneyland", "paises": ["França"], "palavras": ["paris", "disneyland"], "tipos": ["Cultura", "Parques temáticos"], "porque": "N.º 1 nas reservas para 2027"},
+    {"nome": "Madeira e Açores", "paises": ["Portugal"], "palavras": ["madeira", "funchal", "açores", "ponta delgada", "festa da flor"], "tipos": ["Escapadas"], "porque": "Funchal é o n.º 2 nas reservas"},
+    {"nome": "Barcelona, Madrid e Roma", "paises": ["Espanha", "Itália"], "palavras": ["barcelona", "madrid", "roma", "toledo"], "tipos": ["Cultura"], "porque": "Top 6 das reservas para 2027"},
+    {"nome": "Cabo Verde", "paises": ["Cabo Verde"], "palavras": ["cabo verde", "boa vista"], "tipos": ["Praia"], "porque": "Sal no top 10 das reservas"},
+    {"nome": "Caraíbas", "paises": ["República Dominicana", "México", "Jamaica"], "palavras": ["caraíbas", "punta cana", "riviera maya", "jamaica"], "tipos": ["Praia"], "porque": "Páscoa com voo direto"},
+    {"nome": "Amesterdão", "paises": ["Países Baixos"], "palavras": ["amesterdão", "holanda"], "tipos": ["Cultura"], "porque": "Top 10 de reservas e pesquisas"},
+    {"nome": "Aventura e natureza", "paises": ["Islândia", "Quénia", "Costa Rica"], "palavras": ["islândia", "ártico", "aurora", "quénia", "safari", "costa rica"], "tipos": ["Circuitos"], "porque": "Muito alcance nas nossas redes"}
   ]
 }
