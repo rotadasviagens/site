@@ -3065,5 +3065,114 @@
    "embaixada": "Não aplicável (Portugal)",
    "hospital": "Hospital do Divino Espírito Santo (Ponta Delgada); Hospital de Santo Espírito (Angra do Heroísmo)."
   }
+ },
+ {
+  "id": "minho-norte",
+  "nome": "Minho e Norte de Portugal",
+  "pais": "Portugal",
+  "meses": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2
+  ],
+  "melhor": "Primavera e verão para passeios e praias; o fim de ano é ótimo para escapadinhas com festa, gastronomia e o centro histórico iluminado.",
+  "clima": "Atlântico, invernos frescos e chuvosos (5 a 14 °C) e verões amenos. Leve agasalho e guarda-chuva entre outubro e abril.",
+  "documentos": "Cartão de Cidadão.",
+  "saude": "Sem requisitos especiais.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V.",
+  "visitar": [
+   "Santuário de Santa Luzia e centro histórico de Viana do Castelo",
+   "Bom Jesus do Monte, Sé e centro de Braga",
+   "Arcos de Valdevez e Ponte da Barca, junto ao rio Lima",
+   "Parque Nacional da Peneda-Gerês",
+   "Ponte de Lima, a vila mais antiga de Portugal",
+   "Guimarães, berço da nacionalidade"
+  ],
+  "comer": [
+   "Bacalhau à Minhota",
+   "Rojões e arroz de sarrabulho",
+   "Cabrito assado",
+   "Vinho Verde",
+   "Doces conventuais (pudim Abade de Priscos)"
+  ],
+  "fontes": [
+   [
+    "Visit Portugal",
+    "https://www.visitportugal.com/pt-pt"
+   ],
+   [
+    "Turismo Porto e Norte",
+    "https://www.portoenorte.pt/pt/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112",
+   "embaixada": "Não aplicável (viagem em Portugal)",
+   "hospital": "Hospital de Braga e Hospital de Santa Luzia (Viana do Castelo); SNS 24: 808 24 24 24."
+  }
+ },
+ {
+  "id": "eua-musica",
+  "nome": "Rota da Música (Chicago a Nova Orleães)",
+  "pais": "Estados Unidos",
+  "meses": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Primavera e outono são as épocas mais agradáveis; julho e agosto são quentes e húmidos no Sul (Memphis e Nova Orleães), com festivais de música.",
+  "clima": "Chicago: verões quentes e invernos muito frios. Tennessee e Luisiana: verões quentes e húmidos (30 a 35 °C), época de furacões de junho a novembro na costa.",
+  "documentos": "Passaporte eletrónico válido e autorização ESTA aprovada antes da viagem (obrigatória).",
+  "saude": "Cuidados de saúde muito caros: seguro de viagem com despesas médicas elevadas é essencial.",
+  "moeda": "Dólar americano (USD). Gorjetas de 15 a 20% são habituais em restaurantes.",
+  "eletricidade": "Tomadas tipo A e B, 120 V: leve adaptador.",
+  "visitar": [
+   "Willis Tower e Millennium Park (Chicago)",
+   "Indianapolis Motor Speedway, casa das 500 Milhas",
+   "Country Music Hall of Fame e bares de música ao vivo da Broadway (Nashville)",
+   "Sun Studio, Graceland e Beale Street (Memphis)",
+   "Bairro Francês e jazz na Frenchmen Street (Nova Orleães)",
+   "Plantação Oak Alley e pântanos da Luisiana"
+  ],
+  "comer": [
+   "Deep dish pizza de Chicago",
+   "Hot chicken de Nashville",
+   "Costeletas barbecue de Memphis",
+   "Gumbo, jambalaya e beignets em Nova Orleães"
+  ],
+  "fontes": [
+   [
+    "Visit The USA",
+    "https://www.visittheusa.com/"
+   ],
+   [
+    "Portal Consular (EUA)",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes/paises-e-territorios/estados-unidos-da-america"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "911",
+   "embaixada": "Embaixada de Portugal em Washington; Consulado-Geral em Nova Iorque (confirmar na lista oficial)",
+   "hospital": "Hospitais privados; o seguro de viagem indica a rede de assistência."
+  }
  }
 ]
