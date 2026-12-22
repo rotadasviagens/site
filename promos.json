@@ -5156,5 +5156,89 @@
   ],
   "adicionada": "2026-12-22",
   "video": "img/cruzeiro-mediterraneo-agosto-2027.mp4"
+ },
+ {
+  "ref": "RV-CAB-0429",
+  "id": "cabo-verde-inverno-2027-voo-direto",
+  "titulo": "Cabo Verde no inverno, voo direto de Lisboa e Porto",
+  "imagem": "img/cabo-verde-inverno-2027-voo-direto.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Pontão de madeira sobre mar azul-turquesa em Cabo Verde, 7 noites com voo direto desde 620€",
+  "etiqueta": "7 noites • voo direto",
+  "preco_desde": 620,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "7 noites em Cabo Verde no inverno, com voo direto de Lisboa e do Porto: Boa Vista desde 620€ (às terças, de 9 de fevereiro a 27 de abril de 2027) ou Ilha do Sal desde 657€ (às terças e quintas, de 2 de fevereiro a 29 de abril de 2027).",
+  "detalhes_html": "<p><b>Inverno 2026/27, 7 noites com voo direto de Lisboa e do Porto</b>, preços desde:</p><ul><li><b>Boa Vista: 620€</b>, partidas às terças-feiras, de 09/02 a 27/04/2027</li><li><b>Ilha do Sal: 657€</b>, partidas às terças e quintas-feiras, de 02/02 a 29/04/2027</li></ul><p>Hotel, regime e transferes conforme a opção escolhida: confirmamos tudo no orçamento, com o preço exato para a sua data e cidade de partida.</p>",
+  "tipos": [
+   "Praia"
+  ],
+  "paises": [
+   "Cabo Verde"
+  ],
+  "termina": "2027-04-29",
+  "guias": [
+   "cabo-verde-sal"
+  ],
+  "partidas": [
+   "2027-02-02",
+   "2027-02-04",
+   "2027-02-09",
+   "2027-02-11",
+   "2027-02-16",
+   "2027-02-18",
+   "2027-02-23",
+   "2027-02-25",
+   "2027-03-02",
+   "2027-03-04",
+   "2027-03-09",
+   "2027-03-11",
+   "2027-03-16",
+   "2027-03-18",
+   "2027-03-23",
+   "2027-03-25",
+   "2027-03-30",
+   "2027-04-01",
+   "2027-04-06",
+   "2027-04-08",
+   "2027-04-13",
+   "2027-04-15",
+   "2027-04-20",
+   "2027-04-22",
+   "2027-04-27",
+   "2027-04-29"
+  ],
+  "noites": "7 noites",
+  "regime": "Conforme o hotel escolhido",
+  "partida": "Lisboa ou Porto (voo direto)",
+  "preco_nota": "por pessoa, 7 noites com voo direto",
+  "icones": [
+   "voo",
+   "hotel"
+  ],
+  "inclui": [
+   "Voo direto de Lisboa ou do Porto",
+   "7 noites de alojamento",
+   "Taxas de aeroporto (conforme a oferta)"
+  ],
+  "nao_inclui": [
+   "Regime, transferes e seguro conforme a opção (confirmar no orçamento)",
+   "Taxa turística local",
+   "Extras de caráter pessoal"
+  ],
+  "condicoes": "Preços desde, por pessoa em quarto duplo, para 7 noites com voo direto de Lisboa ou do Porto, sujeitos a disponibilidade e à data de partida. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Boa Vista (terças)",
+    "adulto": 620
+   },
+   {
+    "nome": "Ilha do Sal (terças e quintas)",
+    "adulto": 657
+   }
+  ],
+  "adicionada": "2026-12-22",
+  "video": "img/cabo-verde-inverno-2027-voo-direto.mp4"
  }
 ]
