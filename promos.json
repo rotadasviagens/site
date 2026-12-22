@@ -5095,5 +5095,66 @@
   ],
   "adicionada": "2026-12-21",
   "video": "img/caraibas-verao-2027-voo-direto.mp4"
+ },
+ {
+  "ref": "RV-CRU-0829",
+  "id": "cruzeiro-mediterraneo-agosto-2027",
+  "titulo": "Cruzeiro no Mediterrâneo em agosto",
+  "imagem": "img/cruzeiro-mediterraneo-agosto-2027.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Navio de cruzeiro em mar azul-turquesa, cruzeiro de 7 noites no Mediterrâneo desde 1.409€",
+  "etiqueta": "Cruzeiro • 7 noites pensão completa",
+  "preco_desde": 1409,
+  "ultimos": false,
+  "hoteis": [],
+  "resumo": "Cruzeiro de 7 noites num navio novo de última geração, a partir de Barcelona: Palma de Maiorca, Marselha, La Spezia, Civitavecchia (Roma) e Nápoles. Pensão completa, espetáculos e taxas portuárias incluídos. Saída a 29 de agosto de 2027.",
+  "detalhes_html": "<p><b>Itinerário (7 noites), saída a 29 de agosto de 2027:</b> Barcelona › Palma de Maiorca › Marselha › La Spezia › Civitavecchia (Roma) › Nápoles › Barcelona.</p><p><b>O navio:</b> um dos navios mais recentes do mundo, com 28 opções gastronómicas (incluindo um restaurante que recria uma viagem de comboio pela Rota da Seda e um supper club inspirado na época dourada de Hollywood), musical da Broadway \"Charlie e a Fábrica de Chocolate\" pela primeira vez no mar, sete piscinas, seis escorregas aquáticos e oito bairros temáticos.</p><p><b>Desde 1.409€ por pessoa</b> em cabine dupla, pensão completa, com taxas de cruzeiro incluídas. Gratificações não incluídas. Voos até Barcelona não incluídos (podemos juntar, consulte).</p>",
+  "tipos": [
+   "Cruzeiros"
+  ],
+  "paises": [
+   "Espanha",
+   "França",
+   "Itália"
+  ],
+  "termina": "2027-08-29",
+  "guias": [
+   "barcelona",
+   "italia"
+  ],
+  "partidas": [
+   "2027-08-29"
+  ],
+  "noites": "7 noites",
+  "regime": "Pensão completa",
+  "partida": "Barcelona",
+  "preco_nota": "por pessoa em cabine dupla, pensão completa, taxas incluídas",
+  "icones": [
+   "refeicoes"
+  ],
+  "inclui": [
+   "Cruzeiro de 7 noites em cabine dupla",
+   "Pensão completa (todas as refeições)",
+   "Bebidas a copo no buffet (limonada, sumos), café de saco e chá",
+   "Todos os espetáculos e atividades a bordo",
+   "Taxas de cruzeiro e portuárias"
+  ],
+  "nao_inclui": [
+   "Gratificações a bordo",
+   "Voos e transferes até Barcelona",
+   "Bebidas fora das incluídas",
+   "Excursões em terra",
+   "Seguro de viagem (recomendado)"
+  ],
+  "condicoes": "Preço desde, por pessoa em ocupação dupla na categoria indicada, pensão completa, taxas de cruzeiro incluídas; gratificações não incluídas. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "Cabine dupla, pensão completa (29/08/2027)",
+    "adulto": 1409
+   }
+  ],
+  "adicionada": "2026-12-22",
+  "video": "img/cruzeiro-mediterraneo-agosto-2027.mp4"
  }
 ]
