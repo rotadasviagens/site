@@ -3174,5 +3174,119 @@
    "embaixada": "Embaixada de Portugal em Washington; Consulado-Geral em Nova Iorque (confirmar na lista oficial)",
    "hospital": "Hospitais privados; o seguro de viagem indica a rede de assistência."
   }
+ },
+ {
+  "id": "andaluzia",
+  "nome": "Andaluzia",
+  "pais": "Espanha",
+  "meses": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   2,
+   3,
+   3,
+   2,
+   2
+  ],
+  "melhor": "Março a junho e setembro a outubro: temperaturas agradáveis para cidades e praia. Em julho e agosto o interior (Sevilha, Córdoba) passa facilmente os 40 °C. A 2 de agosto de 2027 há eclipse solar total visível em Cádis e Málaga.",
+  "clima": "Mediterrânico quente: verões muito quentes no interior e amenos na costa, invernos suaves (cerca de 15 a 18 °C de dia). Pouca chuva, sobretudo entre outubro e março.",
+  "documentos": "Cartão de Cidadão ou passaporte válido (União Europeia). Menores a viajar sem os pais precisam de autorização.",
+  "saude": "Leve o Cartão Europeu de Seguro de Doença. No verão, proteja-se do sol e beba muita água.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V (iguais às portuguesas).",
+  "visitar": [
+   "Alhambra e Generalife, em Granada (reserve bilhete com antecedência)",
+   "Catedral, Giralda e Real Alcázar de Sevilha",
+   "Mesquita-Catedral de Córdoba",
+   "Ronda e a ponte sobre o desfiladeiro",
+   "Cádis e as praias da Costa de la Luz",
+   "Málaga e a Costa del Sol"
+  ],
+  "comer": [
+   "Gaspacho e salmorejo",
+   "Presunto ibérico",
+   "Peixe frito (pescaíto frito)",
+   "Tapas",
+   "Churros com chocolate"
+  ],
+  "fontes": [
+   [
+    "Andalucía.org (turismo oficial)",
+    "https://www.andalucia.org/"
+   ],
+   [
+    "ESA – eclipse total de 2 de agosto de 2027",
+    "https://www.esa.int/ESA_Multimedia/Images/2026/05/Total_solar_eclipse_2_August_2027_Map_of_totality_in_Spain"
+   ],
+   [
+    "Postos consulares de Portugal",
+    "https://www.gov.pt/servicos/pedir-informacao-sobre-postos-consulares-e-embaixadas"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112 (geral)",
+   "embaixada": "Consulado de Portugal em Sevilha (confirmar na lista oficial)",
+   "hospital": "Hospital Universitario Virgen del Rocío (Sevilha); Hospital Regional de Málaga."
+  }
+ },
+ {
+  "id": "tunisia",
+  "nome": "Tunísia",
+  "pais": "Tunísia",
+  "meses": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   2,
+   1
+  ],
+  "melhor": "Abril a junho e setembro a outubro: praia e passeios sem o calor forte de julho e agosto. O deserto (Douz, Tozeur) é melhor de outubro a abril. A 2 de agosto de 2027 há eclipse solar total visível no país.",
+  "clima": "Mediterrânico na costa, com verões quentes (30 a 35 °C) e invernos amenos (cerca de 15 a 18 °C). No sul, desértico, com noites frias no inverno.",
+  "documentos": "Passaporte válido. Os portugueses não precisam de visto para estadias de turismo até 90 dias. Confirme a validade mínima exigida antes de viajar.",
+  "saude": "Não há vacinas obrigatórias para quem viaja a partir de Portugal. Beba água engarrafada e faça seguro de viagem.",
+  "moeda": "Dinar tunisino (TND), que não se pode levar para fora do país. Troque à chegada e guarde os recibos. Hotéis e lojas maiores aceitam cartão.",
+  "eletricidade": "Tomadas tipo C e E, 230 V (as fichas portuguesas normais costumam encaixar).",
+  "visitar": [
+   "Medina de Tunes (património mundial)",
+   "Ruínas de Cartago",
+   "Sidi Bou Said, a aldeia azul e branca",
+   "Anfiteatro romano de El Jem",
+   "Ilha de Djerba",
+   "Deserto do Sara em Douz e oásis de Tozeur"
+  ],
+  "comer": [
+   "Cuscuz",
+   "Brik (folhado com ovo)",
+   "Tajine tunisino",
+   "Harissa",
+   "Chá de menta com pinhões"
+  ],
+  "fontes": [
+   [
+    "Discover Tunisia (turismo oficial)",
+    "https://www.discovertunisia.com/"
+   ],
+   [
+    "Portal das Comunidades – conselhos aos viajantes",
+    "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "197 (polícia), 190 (ambulância), 198 (proteção civil)",
+   "embaixada": "Embaixada de Portugal em Tunes (confirmar na lista oficial)",
+   "hospital": "Hospital Charles Nicolle (Tunes); em Djerba e Sousse há clínicas privadas."
+  }
  }
 ]

@@ -1,15 +1,124 @@
 {
-  "atualizado": "2026-12-21",
-  "semana": "2026-12-21",
-  "categoria_top": "Cidades",
+  "atualizado": "2026-12-28",
+  "semana": "2026-12-28",
+  "categoria_top": "Praia e cruzeiros",
   "destinos": [
-    {"nome": "Brasil", "paises": ["Brasil"], "palavras": ["brasil", "rio de janeiro", "são paulo", "salvador", "maceió", "porto de galinhas"], "tipos": ["Praia"], "porque": "Rio é o mais pesquisado para 2027"},
-    {"nome": "Paris e Disneyland", "paises": ["França"], "palavras": ["paris", "disneyland"], "tipos": ["Cultura", "Parques temáticos"], "porque": "N.º 1 nas reservas para 2027"},
-    {"nome": "Madeira e Açores", "paises": ["Portugal"], "palavras": ["madeira", "funchal", "açores", "ponta delgada", "festa da flor"], "tipos": ["Escapadas"], "porque": "Funchal é o n.º 2 nas reservas"},
-    {"nome": "Barcelona, Madrid e Roma", "paises": ["Espanha", "Itália"], "palavras": ["barcelona", "madrid", "roma", "toledo"], "tipos": ["Cultura"], "porque": "Top 6 das reservas para 2027"},
-    {"nome": "Cabo Verde", "paises": ["Cabo Verde"], "palavras": ["cabo verde", "boa vista"], "tipos": ["Praia"], "porque": "Sal no top 10 das reservas"},
-    {"nome": "Caraíbas", "paises": ["República Dominicana", "México", "Jamaica"], "palavras": ["caraíbas", "punta cana", "riviera maya", "jamaica"], "tipos": ["Praia"], "porque": "Páscoa com voo direto"},
-    {"nome": "Amesterdão", "paises": ["Países Baixos"], "palavras": ["amesterdão", "holanda"], "tipos": ["Cultura"], "porque": "Top 10 de reservas e pesquisas"},
-    {"nome": "Aventura e natureza", "paises": ["Islândia", "Quénia", "Costa Rica"], "palavras": ["islândia", "ártico", "aurora", "quénia", "safari", "costa rica"], "tipos": ["Circuitos"], "porque": "Muito alcance nas nossas redes"}
+    {
+      "nome": "Brasil",
+      "paises": [
+        "Brasil"
+      ],
+      "palavras": [
+        "brasil",
+        "rio de janeiro",
+        "são paulo",
+        "salvador",
+        "maceió",
+        "porto de galinhas"
+      ],
+      "tipos": [
+        "Praia"
+      ],
+      "porque": "O mais pesquisado para 2027"
+    },
+    {
+      "nome": "Cabo Verde",
+      "paises": [
+        "Cabo Verde"
+      ],
+      "palavras": [
+        "cabo verde",
+        "boa vista"
+      ],
+      "tipos": [
+        "Praia"
+      ],
+      "porque": "Sol de inverno e top 10 de reservas"
+    },
+    {
+      "nome": "Caraíbas",
+      "paises": [
+        "República Dominicana",
+        "México",
+        "Jamaica"
+      ],
+      "palavras": [
+        "caraíbas",
+        "punta cana",
+        "riviera maya",
+        "jamaica"
+      ],
+      "tipos": [
+        "Praia"
+      ],
+      "porque": "Verão 2027 com voo direto"
+    },
+    {
+      "nome": "Cruzeiros no Mediterrâneo",
+      "paises": [],
+      "palavras": [
+        "cruzeiro",
+        "cruzeiros"
+      ],
+      "tipos": [
+        "Cruzeiros"
+      ],
+      "porque": "Os mais partilhados da semana"
+    },
+    {
+      "nome": "Eclipse 2027: Andaluzia, Marrocos e Egito",
+      "paises": [
+        "Marrocos",
+        "Egito",
+        "Egipto",
+        "Tunísia"
+      ],
+      "palavras": [
+        "eclipse",
+        "andaluzia",
+        "benidorm",
+        "málaga",
+        "cádis",
+        "luxor"
+      ],
+      "tipos": [
+        "Cultura"
+      ],
+      "porque": "Eclipse total a 2 de agosto de 2027"
+    },
+    {
+      "nome": "Paris, Barcelona, Roma e Madrid",
+      "paises": [
+        "França"
+      ],
+      "palavras": [
+        "paris",
+        "disneyland",
+        "barcelona",
+        "roma",
+        "madrid"
+      ],
+      "tipos": [
+        "Cultura"
+      ],
+      "porque": "Os mais reservados para 2027"
+    },
+    {
+      "nome": "Madeira e Norte de Portugal",
+      "paises": [
+        "Portugal"
+      ],
+      "palavras": [
+        "madeira",
+        "funchal",
+        "minho",
+        "festa da flor",
+        "açores"
+      ],
+      "tipos": [
+        "Escapadas"
+      ],
+      "porque": "Escapadas nacionais em alta"
+    }
   ]
 }
