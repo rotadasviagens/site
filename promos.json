@@ -2649,8 +2649,8 @@
   "destaque": null,
   "ultimos": false,
   "hoteis": [],
-  "resumo": "Férias da Páscoa de 2027 com voo de Lisboa (e do Porto para Cabo Verde): Ilha do Sal e Boa Vista desde 741€, circuito Turquia Mágica desde 1.240€, Punta Cana desde 1.560€ e Riviera Maya desde 1.772€.",
-  "detalhes_html": "<p><b>Ilha do Sal (Cabo Verde)</b>, 7 noites desde 741€: voo direto de Lisboa e do Porto, às terças e quintas-feiras, partidas a 23, 25 e 30 de março de 2027.</p><p><b>Boa Vista (Cabo Verde)</b>, 7 noites desde 741€: voo direto de Lisboa e do Porto, às terças-feiras, partidas a 23 e 30 de março de 2027.</p><p><b>Turquia Mágica (circuito)</b>, desde 1.240€: voo desde Lisboa, partida no sábado, 20 de março de 2027.</p><p><b>Punta Cana (República Dominicana)</b>, 7 noites desde 1.560€: voo direto de Lisboa, às segundas-feiras, partidas a 22 e 29 de março de 2027.</p><p><b>Riviera Maya (México)</b>, 7 noites desde 1.772€: voo direto de Lisboa, aos domingos, partidas a 21 e 28 de março de 2027.</p><p>Domingo de Páscoa: 28 de março de 2027. Hotel e regime conforme a opção escolhida: pedimos-lhe o orçamento à medida.</p>",
+  "resumo": "Férias da Páscoa de 2027 com voo de Lisboa (e do Porto para Cabo Verde): Ilha do Sal desde 741€, Boa Vista desde 742€, circuito Turquia Mágica desde 1.240€, Punta Cana desde 1.602€ e Riviera Maya desde 1.772€.",
+  "detalhes_html": "<p><b>Ilha do Sal (Cabo Verde)</b>, 7 noites desde 741€: voo direto de Lisboa e do Porto, às terças e quintas-feiras, partidas a 23, 25 e 30 de março de 2027.</p><p><b>Boa Vista (Cabo Verde)</b>, 7 noites desde 742€: voo direto de Lisboa e do Porto, às terças-feiras, partidas a 23 e 30 de março de 2027.</p><p><b>Turquia Mágica (circuito)</b>, desde 1.240€: voo desde Lisboa, partida no sábado, 20 de março de 2027.</p><p><b>Punta Cana (República Dominicana)</b>, 7 noites desde 1.602€: voo direto de Lisboa, às segundas-feiras, partidas a 22 e 29 de março de 2027.</p><p><b>Riviera Maya (México)</b>, 7 noites desde 1.772€: voo direto de Lisboa, aos domingos, partidas a 21 e 28 de março de 2027.</p><p>Domingo de Páscoa: 28 de março de 2027. Hotel e regime conforme a opção escolhida: pedimos-lhe o orçamento à medida.</p>",
   "tipos": [
    "Praia",
    "Cultura",
@@ -2707,7 +2707,7 @@
    },
    {
     "nome": "Boa Vista (7 noites)",
-    "adulto": 741,
+    "adulto": 742,
     "partidas": [
      "2027-03-23",
      "2027-03-30"
@@ -2722,7 +2722,7 @@
    },
    {
     "nome": "Punta Cana (7 noites)",
-    "adulto": 1560,
+    "adulto": 1602,
     "partidas": [
      "2027-03-22",
      "2027-03-29"
