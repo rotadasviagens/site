@@ -3288,5 +3288,60 @@
    "embaixada": "Embaixada de Portugal em Tunes (confirmar na lista oficial)",
    "hospital": "Hospital Charles Nicolle (Tunes); em Djerba e Sousse há clínicas privadas."
   }
+ },
+ {
+  "id": "algarve",
+  "nome": "Algarve",
+  "pais": "Portugal",
+  "meses": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "melhor": "Da primavera ao outono para praia; no inverno o clima ameno é ótimo para escapadinhas, golfe e passagens de ano junto ao mar.",
+  "clima": "Mediterrânico, o mais ameno de Portugal: invernos suaves (8 a 17 °C) e verões quentes e secos.",
+  "documentos": "Cartão de Cidadão.",
+  "saude": "Sem requisitos especiais.",
+  "moeda": "Euro.",
+  "eletricidade": "Tomadas tipo C e F, 230 V.",
+  "visitar": [
+   "Centro histórico e Praia dos Pescadores em Albufeira",
+   "Ponta da Piedade e Lagos",
+   "Algar de Benagil",
+   "Sagres e o Cabo de São Vicente",
+   "Cidade velha de Faro e Ria Formosa",
+   "Silves e o seu castelo"
+  ],
+  "comer": [
+   "Cataplana de marisco",
+   "Peixe grelhado e sardinhas",
+   "Arroz de lingueirão",
+   "Doces de amêndoa e figo",
+   "Medronho"
+  ],
+  "fontes": [
+   [
+    "Visit Portugal",
+    "https://www.visitportugal.com/pt-pt"
+   ],
+   [
+    "Turismo do Algarve",
+    "https://www.visitalgarve.pt/"
+   ]
+  ],
+  "contactos": {
+   "emergencia": "112",
+   "embaixada": "Não aplicável (viagem em Portugal)",
+   "hospital": "Hospitais da ULS do Algarve (Faro e Portimão); SNS 24: 808 24 24 24."
+  }
  }
 ]
