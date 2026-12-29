@@ -5316,5 +5316,59 @@
   ],
   "adicionada": "2026-12-29",
   "video": "img/cruzeiros-ultima-hora-janeiro-2027.mp4"
+ },
+ {
+  "ref": "RV-REV-1231",
+  "id": "reveillon-em-portugal-ultimos-lugares",
+  "titulo": "Réveillon em Portugal: últimos lugares",
+  "imagem": "img/reveillon-em-portugal-ultimos-lugares.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Fogo de artifício na Passagem de Ano, Réveillon em Portugal desde 495€",
+  "etiqueta": "Jantar de Gala • Festa de Réveillon",
+  "preco_desde": 495,
+  "ultimos": true,
+  "hoteis": [],
+  "resumo": "Últimas disponibilidades para a Passagem de Ano em Portugal: Albufeira, S. João da Madeira ou Ílhavo, com alojamento e pequeno-almoço, Jantar de Gala, festa de Réveillon com animação, brinde de Ano Novo e bar aberto.",
+  "detalhes_html": "<p><b>Escolha o hotel (estadias desde):</b></p><ul><li><b>Auramar Beach Resort 3*</b>, Albufeira: 3 noites, desde 495€</li><li><b>Meliá S. João da Madeira 4*</b>, S. João da Madeira: 2 a 4 noites, desde 549€</li><li><b>Montebelo Vista Alegre Ílhavo 5*</b>, Ílhavo: 2 a 3 noites, desde 571€</li></ul><p>Inclui 1 a 4 noites (conforme o hotel) com alojamento e pequeno-almoço, welcome cocktail, Jantar de Gala, festa de Réveillon com animação, brinde de Ano Novo e bar aberto.</p><p>Preços desde, por estadia; confirmamos se o valor é por pessoa ou por quarto, a ocupação e as noites disponíveis no momento do pedido. Viagem por conta própria.</p>",
+  "tipos": [
+   "Escapadas",
+   "Praia"
+  ],
+  "paises": [
+   "Portugal"
+  ],
+  "termina": "2026-12-31",
+  "guias": [
+   "algarve",
+   "minho-norte"
+  ],
+  "partidas": [
+   "2026-12-31"
+  ],
+  "noites": "1 a 4 noites",
+  "regime": "Alojamento e pequeno-almoço + Jantar de Gala",
+  "partida": "Viagem por conta própria",
+  "preco_nota": "estadia (por pessoa ou por quarto, a confirmar)",
+  "icones": [
+   "hotel",
+   "refeicoes"
+  ],
+  "inclui": [
+   "Alojamento com pequeno-almoço",
+   "Welcome cocktail",
+   "Jantar de Gala",
+   "Festa de Réveillon com animação",
+   "Brinde de Ano Novo",
+   "Bar aberto"
+  ],
+  "nao_inclui": [
+   "Transporte até ao hotel",
+   "Taxa turística municipal, se aplicável",
+   "Extras de caráter pessoal"
+  ],
+  "condicoes": "Preços desde, por estadia, sujeitos a disponibilidade (últimas disponibilidades). Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "adicionada": "2026-12-29",
+  "video": "img/reveillon-em-portugal-ultimos-lugares.mp4"
  }
 ]
