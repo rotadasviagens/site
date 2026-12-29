@@ -5240,5 +5240,81 @@
   ],
   "adicionada": "2026-12-22",
   "video": "img/cabo-verde-inverno-2027-voo-direto.mp4"
+ },
+ {
+  "ref": "RV-CRU-0201",
+  "id": "cruzeiros-ultima-hora-janeiro-2027",
+  "titulo": "Cruzeiros de última hora em janeiro",
+  "imagem": "img/cruzeiros-ultima-hora-janeiro-2027.jpg",
+  "img_w": 864,
+  "img_h": 1080,
+  "alt": "Navio de cruzeiro em mar azul-turquesa, cruzeiros de última hora desde 299€",
+  "etiqueta": "Última hora • Cruzeiros",
+  "preco_desde": 299,
+  "destaque": null,
+  "ultimos": true,
+  "hoteis": [],
+  "resumo": "Cruzeiros de última hora com partidas em janeiro e fevereiro de 2027: 7 noites a partir de Las Palmas (Gran Canaria) desde 299€, 7 noites a partir de Barcelona desde 379€ e 11 noites a partir de Barcelona desde 539€.",
+  "detalhes_html": "<p><b>Partidas de última hora:</b></p><ul><li><b>7 noites a partir de Las Palmas</b> (Gran Canaria): partida a 15 de janeiro de 2027, desde 299€.</li><li><b>7 noites a partir de Barcelona</b>: partidas a 18 de janeiro e 1 de fevereiro de 2027, desde 379€.</li><li><b>11 noites a partir de Barcelona</b>: partida a 20 de janeiro de 2027, desde 539€.</li></ul><p>Preços desde, por pessoa, só cruzeiro. Lugares limitados: confirmamos o itinerário completo, a cabine e o preço final no orçamento. Podemos juntar voos e transferes até ao porto de embarque.</p>",
+  "tipos": [
+   "Cruzeiros"
+  ],
+  "paises": [
+   "Espanha"
+  ],
+  "termina": "2027-02-01",
+  "guias": [
+   "canarias-baleares",
+   "barcelona"
+  ],
+  "partidas": [
+   "2027-01-15",
+   "2027-01-18",
+   "2027-01-20",
+   "2027-02-01"
+  ],
+  "noites": "7 ou 11 noites",
+  "partida": "Las Palmas (Gran Canaria) ou Barcelona",
+  "preco_nota": "por pessoa, só cruzeiro, preço desde",
+  "icones": [
+   "refeicoes"
+  ],
+  "inclui": [
+   "Cruzeiro de 7 ou 11 noites na cabine indicada no orçamento",
+   "Refeições e entretenimento a bordo conforme a tarifa"
+  ],
+  "nao_inclui": [
+   "Voos e transferes até ao porto de embarque",
+   "Taxas e gratificações (a confirmar no orçamento)",
+   "Excursões em terra",
+   "Seguro de viagem (recomendado)"
+  ],
+  "condicoes": "Preços desde, por pessoa, sujeitos a disponibilidade, à cabine e à data de partida. Itinerário e taxas confirmados no orçamento. Valores de caráter informativo, sujeitos a confirmação no ato da reserva.",
+  "opcoes": [
+   {
+    "nome": "7 noites desde Las Palmas (15/01/2027)",
+    "adulto": 299,
+    "partidas": [
+     "2027-01-15"
+    ]
+   },
+   {
+    "nome": "7 noites desde Barcelona (18/01 ou 01/02/2027)",
+    "adulto": 379,
+    "partidas": [
+     "2027-01-18",
+     "2027-02-01"
+    ]
+   },
+   {
+    "nome": "11 noites desde Barcelona (20/01/2027)",
+    "adulto": 539,
+    "partidas": [
+     "2027-01-20"
+    ]
+   }
+  ],
+  "adicionada": "2026-12-29",
+  "video": "img/cruzeiros-ultima-hora-janeiro-2027.mp4"
  }
 ]
